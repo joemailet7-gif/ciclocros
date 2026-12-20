@@ -11,14 +11,18 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - uses: android-actions/setup-android@v3
-      - run: sdkmanager "platforms;android-36" "build-tools;35.0.0"
+      - name: Prepara la plataforma Android amb l’SDK del servidor
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-36" "build-tools;35.0.0"
       - run: node publish.cjs --check
+      - run: bash gradlew testDebugUnitTest assembleDebug assembleRelease -Prepo="$GITHUB_REPOSITORY"
       - run: node check-public.cjs
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-      - run: bash gradlew testDebugUnitTest assembleDebug assembleRelease -Prepo="$GITHUB_REPOSITORY"
+      - name: Prova la sincronització pública amb el client Android
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: bash gradlew testDebugUnitTest --tests cat.cx.SyncTest.publicGitHub -Prepo="$GITHUB_REPOSITORY"
         env:
-          CX_TEST_REPO: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository || '' }}
+          CX_TEST_REPO: ${{ github.repository }}
       - uses: actions/upload-artifact@v4
         with:
           name: apks

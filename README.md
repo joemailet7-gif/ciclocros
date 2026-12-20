@@ -36,7 +36,7 @@ Les fitxes mostren les curses disputades, resultats filtrables, classificacions 
 
 A riders.json el camp opcional birth admet una data ISO completa o només quatre xifres per a l’any. Si és present cal birthUrl amb la font HTTPS. Amb l’any sol no es calcula cap edat. La verificació es registra a checked. El camp team identifica l’equip o club segons l’acta consultada. No acredita que el contracte continuï vigent. Els recomptes utilitzen els resultats coneguts.
 
-Obre design/galeria.html per comparar les propostes d’inici i les captures reals de les fitxes. Consulta PROPOSTES.md per a les millores pendents.
+Les propostes de disseny i les captures es conserven a la còpia local del projecte.
 
 ## Versió 1.1
 
