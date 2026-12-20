@@ -34,7 +34,13 @@ class SyncTest {
   assertTrue(Season(legacy).news.isEmpty())
  }
  @Test fun calendarAndAlarms(){
-  val s=Season(bundle())
+  // Reprodueix l'estat anterior a la publicació dels resultats del cap de setmana.
+  val snapshot=bundle()
+  val results=snapshot.getJSONArray("results")
+  for(i in results.length()-1 downTo 0){
+   if(results.getJSONObject(i).s("race") in setOf("cup1219M","cup1220M"))results.remove(i)
+  }
+  val s=Season(snapshot)
   val now=java.time.ZonedDateTime.parse("2026-12-18T12:00:00+01:00[Europe/Madrid]")
   val rows=s.races.values.filter{it.cat=="M"}.sortedBy{it.start()}
   val next=rows[calendarIndex(rows,s,now)]

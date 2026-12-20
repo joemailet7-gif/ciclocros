@@ -10,7 +10,8 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.*
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.*
-import androidx.compose.ui.graphics.drawscope.*
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.*
 import java.time.*
@@ -29,33 +30,6 @@ val sprintLight=lightColorScheme(
  primary=Color(0xFF006453),onPrimary=Color.White,secondary=petrol,secondaryContainer=lime,
  onSecondaryContainer=deep,outline=Color(0xFF688986),outlineVariant=Color(0xFFC9DAD7))
 
-@Composable private fun Cyclist(modifier:Modifier){
- Canvas(modifier){
-  val k=minOf(size.width/250f,size.height/140f)
-  translate(size.width-250*k,(size.height-140*k)/2){
-   scale(k,k,Offset.Zero){
-    fun line(x:Int,y:Int,u:Int,v:Int,w:Int=5,c:Color=petrol){
-     drawLine(c,Offset(x.toFloat(),y.toFloat()),Offset(u.toFloat(),v.toFloat()),w.toFloat(),StrokeCap.Round)
-    }
-    for(x in listOf(53f,201f)){
-     val center=Offset(x,94f)
-     drawCircle(petrol,39f,center,style=Stroke(5f))
-     drawCircle(petrol,4f,center)
-     repeat(8){rotate(45f*it,center){drawLine(petrol.copy(.25f),center,center+Offset(37f,0f),1f)}}
-    }
-    line(53,94,112,96);line(112,96,164,51);line(164,51,84,54)
-    line(84,54,53,94);line(112,96,78,43);line(70,43,90,43)
-    line(201,94,155,35);line(155,35,176,35);line(176,35,173,44)
-    line(90,41,61,70,10);line(61,70,94,89,9)
-    line(95,33,86,46,15);line(86,46,123,61,13);line(123,61,113,99,10);line(113,99,126,99,7)
-    drawPath(Path().apply{moveTo(84f,38f);quadraticBezierTo(98f,3f,141f,5f);quadraticBezierTo(158f,12f,140f,25f);lineTo(104f,43f);close()},petrol)
-    line(139,15,149,38,8);line(149,38,172,36,8)
-    drawCircle(petrol,10f,Offset(160f,16f));line(151,10,170,11,6)
-    line(17,26,70,26,3);line(4,37,56,37,3);line(9,48,38,48,3);line(99,133,151,133,3)
-   }
-  }
- }
-}
 @Composable fun SprintHero(event:Row,starts:List<Row>,now:ZonedDateTime,stars:Set<String>,toggle:(String)->Unit,open:(String)->Unit){
  val first=starts.first()
  val remaining=Duration.between(now,first.start()).seconds.coerceAtLeast(0)
@@ -79,7 +53,13 @@ val sprintLight=lightColorScheme(
        Text("%02d:%02d:%02d".format(remaining/3600%24,remaining/60%60,remaining%60),fontSize=19.sp,fontWeight=FontWeight.Black)
       }else Text("Hora pendent",fontSize=13.sp)
      }
-     Cyclist(Modifier.weight(1.7f).height(95.dp).clickable{open(first.id)})
+     Image(
+      painter=painterResource(R.drawable.ciclista_sprint),
+      contentDescription="Obre la cursa de "+event.s("place"),
+      contentScale=ContentScale.Fit,
+      alignment=Alignment.CenterEnd,
+      modifier=Modifier.weight(1.7f).height(120.dp).clickable{open(first.id)}.padding(vertical=4.dp)
+     )
     }
     HorizontalDivider(color=petrol.copy(.2f))
     Row(Modifier.fillMaxWidth().padding(top=6.dp),horizontalArrangement=Arrangement.spacedBy(8.dp)){

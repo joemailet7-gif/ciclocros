@@ -214,8 +214,8 @@ fun Row.mark()=if(optInt("pos")==0)"DNF" else s("pos")+"."
      if(rows.isEmpty()){
       title("Participants · "+r.statusText())
       if(r.entries.isEmpty())note("Llista pendent") else {
-       note("Inscripcions amb fitxa · "+r.entries.size+" de "+r.optString("total","—")+". La inscripció no garanteix la sortida.")
-       if(r.has("entryUrl"))item{Link("Llista completa",r.s("entryUrl"))}
+       note(if(r.has("total"))"Inscripcions amb fitxa · "+r.entries.size+" de "+r.s("total")+". La inscripció no garanteix la sortida." else "Participants anunciats per l’organització · Llista parcial subjecta a canvis.")
+       if(r.has("entryUrl"))item{Link("Font de les inscripcions",r.s("entryUrl"))}
        val entrants=r.entries.map{s.riders.getValue(it)}.sortedByDescending{"p"+it.id in stars}
        cyclists(entrants)
       }
@@ -259,7 +259,7 @@ fun Row.mark()=if(optInt("pos")==0)"DNF" else s("pos")+"."
       }
      }
      item{TextButton({tab=3}){Text("Últimes notícies  →")}}
-     items(s.news.sortedByDescending{it.s("race").endsWith(gender)}.take(2)){n->NewsCard(n){open("n"+n.id)}}
+     items(s.news.sortedWith(compareByDescending<Row>{it.date}.thenByDescending{it.s("race").endsWith(gender)}).take(2)){n->NewsCard(n){open("n"+n.id)}}
      val lastRaces=races.filter{it.id in records&&it.cat==gender}.sortedByDescending{it.date}.take(1)
      lastRaces.forEach{r->
       item{

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 6,
-  "changes": "Prèvies de Gavere i Namur amb els horaris i els guanyadors de 2025. Fonts revisades el 20 de desembre de 2026.",
+  "version": 7,
+  "changes": "20/12/2026 · Anvers, 167 resultats i generals d’elit després de la quarta jornada. Podi femení de Koksijde. Sis notícies noves, participants anunciats de l’X²O i horaris de Hofstade, Loenhout i Zolder.",
   "calendar": [
     {
       "id": "cup1127",
@@ -905,18 +905,20 @@
       "event": "sp1225",
       "cat": "F",
       "date": "2026-12-25",
-      "url": "https://www.superprestigecyclocross.be/nl/kalender",
-      "checked": "2026-12-18",
-      "status": "confirmed"
+      "url": "https://www.superprestigecyclocross.be/nl/kalender/2026-2027/heusden-zolder",
+      "checked": "2026-12-20",
+      "status": "confirmed",
+      "time": "13:40"
     },
     {
       "id": "sp1225M",
       "event": "sp1225",
       "cat": "M",
       "date": "2026-12-25",
-      "url": "https://www.superprestigecyclocross.be/nl/kalender",
-      "checked": "2026-12-18",
-      "status": "confirmed"
+      "url": "https://www.superprestigecyclocross.be/nl/kalender/2026-2027/heusden-zolder",
+      "checked": "2026-12-20",
+      "status": "confirmed",
+      "time": "15:10"
     },
     {
       "id": "sp1230F",
@@ -1013,36 +1015,71 @@
       "event": "x1222",
       "cat": "F",
       "date": "2026-12-22",
-      "url": "https://x2otrofee.be/",
-      "checked": "2026-12-18",
-      "status": "confirmed"
+      "url": "https://plagecross.be/programma/",
+      "checked": "2026-12-20",
+      "status": "confirmed",
+      "time": "13:45",
+      "entries": [
+        "10010998972",
+        "10006605680",
+        "10009857305",
+        "Fannemarieworst",
+        "10009521643"
+      ],
+      "entryUrl": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/"
     },
     {
       "id": "x1222M",
       "event": "x1222",
       "cat": "M",
       "date": "2026-12-22",
-      "url": "https://x2otrofee.be/",
-      "checked": "2026-12-18",
-      "status": "confirmed"
+      "url": "https://plagecross.be/programma/",
+      "checked": "2026-12-20",
+      "status": "confirmed",
+      "time": "15:00",
+      "entries": [
+        "10065004835",
+        "10007155651",
+        "10016327609",
+        "10023574923"
+      ],
+      "entryUrl": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/"
     },
     {
       "id": "x1223F",
       "event": "x1223",
       "cat": "F",
       "date": "2026-12-23",
-      "url": "https://x2otrofee.be/",
-      "checked": "2026-12-18",
-      "status": "confirmed"
+      "url": "https://azencross.be/programma/",
+      "checked": "2026-12-20",
+      "status": "confirmed",
+      "time": "13:45",
+      "entries": [
+        "10006605680",
+        "10010998972",
+        "10009521643",
+        "10007654694",
+        "Fannemarieworst",
+        "10066772861"
+      ],
+      "entryUrl": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/"
     },
     {
       "id": "x1223M",
       "event": "x1223",
       "cat": "M",
       "date": "2026-12-23",
-      "url": "https://x2otrofee.be/",
-      "checked": "2026-12-18",
-      "status": "confirmed"
+      "url": "https://azencross.be/programma/",
+      "checked": "2026-12-20",
+      "status": "confirmed",
+      "time": "15:00",
+      "entries": [
+        "10065004835",
+        "10007155651",
+        "Memielverstrynge",
+        "Mtimerlier"
+      ],
+      "entryUrl": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/"
     },
     {
       "id": "x0101F",
@@ -4151,6 +4188,631 @@
       "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/591/591.pdf?t=1797330814",
       "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/591/591.pdf?t=1797330814",
       "checked": "2026-12-18",
+      "status": "confirmed"
+    },
+    {
+      "id": "Felizabethgunsalus",
+      "name": "Elizabeth Gunsalus",
+      "nation": "USA",
+      "cat": "F",
+      "birth": "2003",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Frebekkaestermann",
+      "name": "Rebekka Estermann",
+      "nation": "SUI",
+      "cat": "F",
+      "birth": "1999",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Ftomkewindelband",
+      "name": "Tomke Windelband",
+      "nation": "GER",
+      "cat": "F",
+      "birth": "2006",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Fsaracuetovega",
+      "name": "Sara Cueto Vega",
+      "nation": "ESP",
+      "cat": "F",
+      "birth": "1994",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Femelinedetilleux",
+      "name": "Emeline Detilleux",
+      "nation": "BEL",
+      "cat": "F",
+      "birth": "1999",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Flaraliehner",
+      "name": "Lara Liehner",
+      "nation": "SUI",
+      "cat": "F",
+      "birth": "2006",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Falexandravalade",
+      "name": "Alexandra Valade",
+      "nation": "FRA",
+      "cat": "F",
+      "birth": "2005",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Fbeatricefontana",
+      "name": "Beatrice Fontana",
+      "nation": "ITA",
+      "cat": "F",
+      "birth": "2004",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Flaurenzoerner",
+      "name": "Lauren Zoerner",
+      "nation": "USA",
+      "cat": "F",
+      "birth": "2003",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Flylliesonnemann",
+      "name": "Lyllie Sonnemann",
+      "nation": "USA",
+      "cat": "F",
+      "birth": "2007",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Fcarmelasolaresgonzalez",
+      "name": "Carmela Solares Gonzalez",
+      "nation": "ESP",
+      "cat": "F",
+      "birth": "2007",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Fsiobhankelly",
+      "name": "Siobhan Kelly",
+      "nation": "CAN",
+      "cat": "F",
+      "birth": "1996",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Flunacarriohernandez",
+      "name": "Luna Carrio Hernandez",
+      "nation": "ESP",
+      "cat": "F",
+      "birth": "2007",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Fgaiasantin",
+      "name": "Gaia Santin",
+      "nation": "ITA",
+      "cat": "F",
+      "birth": "2005",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Femilyshields",
+      "name": "Emily Shields",
+      "nation": "USA",
+      "cat": "F",
+      "birth": "1993",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Fkaijabudde",
+      "name": "Kaija Budde",
+      "nation": "GER",
+      "cat": "F",
+      "birth": "2006",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Fmirarigotxiolartekoetxea",
+      "name": "Mirari Gotxi Olartekoetxea",
+      "nation": "ESP",
+      "cat": "F",
+      "birth": "2008",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Fnoavegabilbao",
+      "name": "Noa Vega Bilbao",
+      "nation": "ESP",
+      "cat": "F",
+      "birth": "2010",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Fdianasteffenhagen",
+      "name": "Diana Steffenhagen",
+      "nation": "GER",
+      "cat": "F",
+      "birth": "1985",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Fannaolesen",
+      "name": "Anna Olesen",
+      "nation": "USA",
+      "cat": "F",
+      "birth": "2008",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Fnahiaaranaquintanilla",
+      "name": "Nahia Arana Quintanilla",
+      "nation": "ESP",
+      "cat": "F",
+      "birth": "2005",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Filariatambosco",
+      "name": "Ilaria Tambosco",
+      "nation": "ITA",
+      "cat": "F",
+      "birth": "2007",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Felsawestenfelder",
+      "name": "Elsa Westenfelder",
+      "nation": "USA",
+      "cat": "F",
+      "birth": "2005",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Fmariaivarssirera",
+      "name": "Maria Ivars Sirera",
+      "nation": "ESP",
+      "cat": "F",
+      "birth": "2009",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Faliciareynolds",
+      "name": "Alicia Reynolds",
+      "nation": "AUS",
+      "cat": "F",
+      "birth": "2008",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Fidaullstrand",
+      "name": "Ida Ullstrand",
+      "nation": "SWE",
+      "cat": "F",
+      "birth": "2001",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Maubinsparfel",
+      "name": "Aubin Sparfel",
+      "nation": "FRA",
+      "cat": "M",
+      "birth": "2006",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mfilippofontana",
+      "name": "Filippo Fontana",
+      "nation": "ITA",
+      "cat": "M",
+      "birth": "2000",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mjorisdelbove",
+      "name": "Joris Delbove",
+      "nation": "FRA",
+      "cat": "M",
+      "birth": "2000",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Msoenlepann",
+      "name": "Soen Le Pann",
+      "nation": "FRA",
+      "cat": "M",
+      "birth": "2008",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mmiguelrodrigueznovoa",
+      "name": "Miguel Rodriguez Novoa",
+      "nation": "ESP",
+      "cat": "M",
+      "birth": "2003",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mtylerclark",
+      "name": "Tyler Clark",
+      "nation": "CAN",
+      "cat": "M",
+      "birth": "2000",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mmariojunquerasanmillan",
+      "name": "Mario Junquera San Millan",
+      "nation": "ESP",
+      "cat": "M",
+      "birth": "1997",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mpaulgreijus",
+      "name": "Paul Greijus",
+      "nation": "SWE",
+      "cat": "M",
+      "birth": "2005",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Munaxgalancortazar",
+      "name": "Unax Galan Cortazar",
+      "nation": "ESP",
+      "cat": "M",
+      "birth": "2006",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mjulesvankempen",
+      "name": "Jules Van Kempen",
+      "nation": "USA",
+      "cat": "M",
+      "birth": "2002",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Maidanvollmuth",
+      "name": "Aidan Vollmuth",
+      "nation": "USA",
+      "cat": "M",
+      "birth": "2007",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mettorefabbro",
+      "name": "Ettore Fabbro",
+      "nation": "ITA",
+      "cat": "M",
+      "birth": "2007",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mlukewalter",
+      "name": "Luke Walter",
+      "nation": "USA",
+      "cat": "M",
+      "birth": "2006",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mjonasposseltgamborg",
+      "name": "Jonas Posselt Gamborg",
+      "nation": "DEN",
+      "cat": "M",
+      "birth": "2006",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mvilmerekman",
+      "name": "Vilmer Ekman",
+      "nation": "SWE",
+      "cat": "M",
+      "birth": "2007",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mjoelpastorteruel",
+      "name": "Joel Pastor Teruel",
+      "nation": "ESP",
+      "cat": "M",
+      "birth": "2007",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mfinnwestover",
+      "name": "Finn Westover",
+      "nation": "USA",
+      "cat": "M",
+      "birth": "2006",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mjackbillowitz",
+      "name": "Jack Billowitz",
+      "nation": "USA",
+      "cat": "M",
+      "birth": "2008",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mangelfernandezechevarria",
+      "name": "Angel Fernandez Echevarria",
+      "nation": "ESP",
+      "cat": "M",
+      "birth": "2005",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mmaximilianrosenthal",
+      "name": "Maximilian Rosenthal",
+      "nation": "GER",
+      "cat": "M",
+      "birth": "1997",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mloicsavard",
+      "name": "Loic Savard",
+      "nation": "CAN",
+      "cat": "M",
+      "birth": "2005",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mmariovegagonzalez",
+      "name": "Mario Vega Gonzalez",
+      "nation": "ESP",
+      "cat": "M",
+      "birth": "2005",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mrhettbates",
+      "name": "Rhett Bates",
+      "nation": "CAN",
+      "cat": "M",
+      "birth": "2006",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mnicolaparenti",
+      "name": "Nicola Parenti",
+      "nation": "ITA",
+      "cat": "M",
+      "birth": "1996",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mmatteooberteicher",
+      "name": "Matteo Oberteicher",
+      "nation": "GER",
+      "cat": "M",
+      "birth": "2001",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mmarkfagnan",
+      "name": "Mark Fagnan",
+      "nation": "CAN",
+      "cat": "M",
+      "birth": "1995",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mfilippocecchi",
+      "name": "Filippo Cecchi",
+      "nation": "ITA",
+      "cat": "M",
+      "birth": "2002",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mleonardodarsie",
+      "name": "Leonardo D'arsie'",
+      "nation": "ITA",
+      "cat": "M",
+      "birth": "2007",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mmanueliorio",
+      "name": "Manuel Iorio",
+      "nation": "ITA",
+      "cat": "M",
+      "birth": "2006",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mgonzaloinguanzomacho",
+      "name": "Gonzalo Inguanzo Macho",
+      "nation": "ESP",
+      "cat": "M",
+      "birth": "2001",
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "Mtimerlier",
+      "name": "Tim Merlier",
+      "cat": "M",
+      "nation": "BEL",
+      "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
+      "checked": "2026-12-20",
       "status": "confirmed"
     }
   ],
@@ -11954,6 +12616,1706 @@
       "url": "https://www.uec.ch/resources/2026%20Events/ciclocross/liste/res/69_Results_ME.pdf",
       "checked": "2026-12-18",
       "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10010998972",
+      "pos": 1,
+      "time": "48:22",
+      "gap": "-",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10006605680",
+      "pos": 2,
+      "time": "48:44",
+      "gap": "+0:22",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fshirinvananrooij",
+      "pos": 3,
+      "time": "49:02",
+      "gap": "+0:40",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10009857305",
+      "pos": 4,
+      "time": "49:26",
+      "gap": "+1:04",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10009521643",
+      "pos": 5,
+      "time": "49:28",
+      "gap": "+1:06",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10010592885",
+      "pos": 6,
+      "time": "49:30",
+      "gap": "+1:08",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fzoebackstedt",
+      "pos": 7,
+      "time": "49:40",
+      "gap": "+1:18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10059824126",
+      "pos": 8,
+      "time": "49:49",
+      "gap": "+1:27",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10015541303",
+      "pos": 9,
+      "time": "49:49",
+      "gap": "+1:27",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10034998489",
+      "pos": 10,
+      "time": "49:53",
+      "gap": "+1:31",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fviktoriachladonova",
+      "pos": 11,
+      "time": "50:12",
+      "gap": "+1:50",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10007654694",
+      "pos": 12,
+      "time": "50:14",
+      "gap": "+1:52",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10047782887",
+      "pos": 13,
+      "time": "50:17",
+      "gap": "+1:55",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Flisondesprez",
+      "pos": 14,
+      "time": "50:30",
+      "gap": "+2:08",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10066750027",
+      "pos": 15,
+      "time": "50:32",
+      "gap": "+2:10",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10065009885",
+      "pos": 16,
+      "time": "50:43",
+      "gap": "+2:21",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Ffleurmoors",
+      "pos": 17,
+      "time": "50:51",
+      "gap": "+2:29",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10030539523",
+      "pos": 18,
+      "time": "50:57",
+      "gap": "+2:35",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fannemarieworst",
+      "pos": 19,
+      "time": "51:28",
+      "gap": "+3:06",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10066772861",
+      "pos": 20,
+      "time": "51:53",
+      "gap": "+3:31",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fzelielambert",
+      "pos": 21,
+      "time": "51:57",
+      "gap": "+3:35",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Famandinemuller",
+      "pos": 22,
+      "time": "52:09",
+      "gap": "+3:47",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10065040807",
+      "pos": 23,
+      "time": "52:10",
+      "gap": "+3:48",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10009876806",
+      "pos": 24,
+      "time": "52:21",
+      "gap": "+3:59",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10009420704",
+      "pos": 25,
+      "time": "52:29",
+      "gap": "+4:07",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Flaurenmolengraaf",
+      "pos": 26,
+      "time": "52:34",
+      "gap": "+4:12",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fanniekmos",
+      "pos": 27,
+      "time": "52:41",
+      "gap": "+4:19",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fsidneymcgill",
+      "pos": 28,
+      "time": "52:43",
+      "gap": "+4:21",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10008128984",
+      "pos": 29,
+      "time": "52:45",
+      "gap": "+4:23",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fmillenielsen",
+      "pos": 30,
+      "time": "52:49",
+      "gap": "+4:27",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fmiaaseltine",
+      "pos": 31,
+      "time": "52:52",
+      "gap": "+4:30",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Felizabethgunsalus",
+      "pos": 32,
+      "time": "53:20",
+      "gap": "+4:58",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Frebekkaestermann",
+      "pos": 33,
+      "time": "53:30",
+      "gap": "+5:08",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10005976190",
+      "pos": 34,
+      "time": "53:36",
+      "gap": "+5:14",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Ftomkewindelband",
+      "pos": 35,
+      "time": "53:40",
+      "gap": "+5:18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fbarborabukovska",
+      "pos": 36,
+      "time": "53:40",
+      "gap": "+5:18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fsaracuetovega",
+      "pos": 37,
+      "time": "53:53",
+      "gap": "+5:31",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fhopeinglis",
+      "pos": 38,
+      "time": "53:59",
+      "gap": "+5:37",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Femelinedetilleux",
+      "pos": 39,
+      "time": "53:59",
+      "gap": "+5:37",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fnadjaheigl",
+      "pos": 40,
+      "time": "54:15",
+      "gap": "+5:53",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10023505811",
+      "pos": 41,
+      "time": "54:21",
+      "gap": "+5:59",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fsannelaurijssen",
+      "pos": 42,
+      "time": "54:25",
+      "gap": "+6:03",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10011037772",
+      "pos": 43,
+      "time": "54:39",
+      "gap": "+6:17",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Filkenseynave",
+      "pos": 44,
+      "time": "54:40",
+      "gap": "+6:18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Flaraliehner",
+      "pos": 45,
+      "time": "54:41",
+      "gap": "+6:19",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Froxanneporlier",
+      "pos": 46,
+      "time": "54:51",
+      "gap": "+6:29",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fnicoleazzetti",
+      "pos": 47,
+      "time": "54:53",
+      "gap": "+6:31",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fzitapeeters",
+      "pos": 48,
+      "time": "55:03",
+      "gap": "+6:41",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Freginabruchner",
+      "pos": 49,
+      "time": "55:04",
+      "gap": "+6:42",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Falexandravalade",
+      "pos": 50,
+      "time": "55:09",
+      "gap": "+6:47",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Feliskadrbohlavova",
+      "pos": 51,
+      "time": "55:29",
+      "gap": "+7:07",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fbeatricefontana",
+      "pos": 52,
+      "time": "56:12",
+      "gap": "+7:50",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Flaylabarthels",
+      "pos": 53,
+      "time": "56:28",
+      "gap": "+8:06",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fjorjabond",
+      "pos": 54,
+      "time": "56:44",
+      "gap": "+8:22",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Flaurenzoerner",
+      "pos": 55,
+      "time": "56:58",
+      "gap": "+8:36",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Ffreyawhiteside",
+      "pos": 56,
+      "time": "56:59",
+      "gap": "+8:37",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Flylliesonnemann",
+      "pos": 57,
+      "time": "57:01",
+      "gap": "+8:39",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fanalopezburgos",
+      "pos": 58,
+      "time": "57:07",
+      "gap": "+8:45",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fdorotavojtiskova",
+      "pos": 59,
+      "time": "57:10",
+      "gap": "+8:48",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fmajajozkowicz",
+      "pos": 60,
+      "time": "57:29",
+      "gap": "+9:07",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Frosaliedenk",
+      "pos": 61,
+      "time": "57:49",
+      "gap": "+9:27",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fcarmelasolaresgonzalez",
+      "pos": 62,
+      "time": "58:09",
+      "gap": "+9:47",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fsiobhankelly",
+      "pos": 63,
+      "time": "58:17",
+      "gap": "+9:55",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fjulinedelcommune",
+      "pos": 64,
+      "time": "58:22",
+      "gap": "+10:00",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Flunacarriohernandez",
+      "pos": 65,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fgaiasantin",
+      "pos": 66,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Femilyshields",
+      "pos": 67,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fkaijabudde",
+      "pos": 68,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fadelastranska",
+      "pos": 69,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fnorafischer",
+      "pos": 70,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fmirarigotxiolartekoetxea",
+      "pos": 71,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fnoavegabilbao",
+      "pos": 72,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fdianasteffenhagen",
+      "pos": 73,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fannaolesen",
+      "pos": 74,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fnahiaaranaquintanilla",
+      "pos": 75,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Filariatambosco",
+      "pos": 76,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Felsawestenfelder",
+      "pos": 77,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fmariaivarssirera",
+      "pos": 78,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Faliciareynolds",
+      "pos": 79,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fidaullstrand",
+      "pos": 80,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "10023336564",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fblankavas",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219F",
+      "rider": "Fmaecabaca",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "MvdP",
+      "pos": 1,
+      "time": "56:02",
+      "gap": "-",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mtibordelgrosso",
+      "pos": 2,
+      "time": "57:35",
+      "gap": "+1:33",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "WvA",
+      "pos": 3,
+      "time": "57:39",
+      "gap": "+1:37",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10007155651",
+      "pos": 4,
+      "time": "57:43",
+      "gap": "+1:41",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10016322757",
+      "pos": 5,
+      "time": "57:43",
+      "gap": "+1:41",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10023574923",
+      "pos": 6,
+      "time": "57:45",
+      "gap": "+1:43",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10064931679",
+      "pos": 7,
+      "time": "57:57",
+      "gap": "+1:55",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10065014333",
+      "pos": 8,
+      "time": "58:01",
+      "gap": "+1:59",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10064921777",
+      "pos": 9,
+      "time": "58:14",
+      "gap": "+2:12",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10008705833",
+      "pos": 10,
+      "time": "58:21",
+      "gap": "+2:19",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10009746763",
+      "pos": 11,
+      "time": "58:37",
+      "gap": "+2:35",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10016519484",
+      "pos": 12,
+      "time": "58:53",
+      "gap": "+2:51",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10023320093",
+      "pos": 13,
+      "time": "59:10",
+      "gap": "+3:08",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mtoonvandebosch",
+      "pos": 14,
+      "time": "59:14",
+      "gap": "+3:12",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Maubinsparfel",
+      "pos": 15,
+      "time": "59:18",
+      "gap": "+3:16",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10022873085",
+      "pos": 16,
+      "time": "59:22",
+      "gap": "+3:20",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mdavidhaverdings",
+      "pos": 17,
+      "time": "59:29",
+      "gap": "+3:27",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10006629326",
+      "pos": 18,
+      "time": "59:43",
+      "gap": "+3:41",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10009004715",
+      "pos": 19,
+      "time": "59:56",
+      "gap": "+3:54",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mfilippofontana",
+      "pos": 20,
+      "time": "1:00:08",
+      "gap": "+4:06",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10016225959",
+      "pos": 21,
+      "time": "1:00:22",
+      "gap": "+4:20",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mjarnobellens",
+      "pos": 22,
+      "time": "1:00:37",
+      "gap": "+4:35",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10034779534",
+      "pos": 23,
+      "time": "1:00:43",
+      "gap": "+4:41",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mkrystofbazant",
+      "pos": 24,
+      "time": "1:00:53",
+      "gap": "+4:51",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mmarekkonwa",
+      "pos": 25,
+      "time": "1:00:57",
+      "gap": "+4:55",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10040928425",
+      "pos": 26,
+      "time": "1:01:17",
+      "gap": "+5:15",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10092747542",
+      "pos": 27,
+      "time": "1:01:29",
+      "gap": "+5:27",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10048529282",
+      "pos": 28,
+      "time": "1:01:37",
+      "gap": "+5:35",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mloicvanlaere",
+      "pos": 29,
+      "time": "1:01:41",
+      "gap": "+5:39",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mericbrunner",
+      "pos": 30,
+      "time": "1:01:41",
+      "gap": "+5:39",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10067510566",
+      "pos": 31,
+      "time": "1:01:45",
+      "gap": "+5:43",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mjorisdelbove",
+      "pos": 32,
+      "time": "1:01:53",
+      "gap": "+5:51",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Msoenlepann",
+      "pos": 33,
+      "time": "1:02:18",
+      "gap": "+6:16",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mmaximiliankerl",
+      "pos": 34,
+      "time": "1:02:26",
+      "gap": "+6:24",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10072513948",
+      "pos": 35,
+      "time": "1:02:34",
+      "gap": "+6:32",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10007946102",
+      "pos": 36,
+      "time": "1:02:35",
+      "gap": "+6:33",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mmiguelrodrigueznovoa",
+      "pos": 37,
+      "time": "1:02:41",
+      "gap": "+6:39",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10011230055",
+      "pos": 38,
+      "time": "1:02:49",
+      "gap": "+6:47",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mtimothegabriel",
+      "pos": 39,
+      "time": "1:02:53",
+      "gap": "+6:51",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mtylerclark",
+      "pos": 40,
+      "time": "1:02:58",
+      "gap": "+6:56",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mdavidrisberg",
+      "pos": 41,
+      "time": "1:03:07",
+      "gap": "+7:05",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mmariojunquerasanmillan",
+      "pos": 42,
+      "time": "1:03:16",
+      "gap": "+7:14",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10036400848",
+      "pos": 43,
+      "time": "1:03:17",
+      "gap": "+7:15",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mpaulgreijus",
+      "pos": 44,
+      "time": "1:03:33",
+      "gap": "+7:31",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mmartinfernandezgarcia",
+      "pos": 45,
+      "time": "1:03:33",
+      "gap": "+7:31",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10036469556",
+      "pos": 46,
+      "time": "1:03:38",
+      "gap": "+7:36",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mremondelnoije",
+      "pos": 47,
+      "time": "1:03:45",
+      "gap": "+7:43",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mmielstorms",
+      "pos": 48,
+      "time": "1:04:04",
+      "gap": "+8:02",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mflorianfery",
+      "pos": 49,
+      "time": "1:04:24",
+      "gap": "+8:22",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Munaxgalancortazar",
+      "pos": 50,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mdylanzakrajsek",
+      "pos": 51,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10046134190",
+      "pos": 52,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mjulesvankempen",
+      "pos": 53,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Maidanvollmuth",
+      "pos": 54,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mettorefabbro",
+      "pos": 55,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mmaxheineroertzen",
+      "pos": 56,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mcardenking",
+      "pos": 57,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10131361929",
+      "pos": 58,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mlukewalter",
+      "pos": 59,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mjonasposseltgamborg",
+      "pos": 60,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mvilmerekman",
+      "pos": 61,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mjoelpastorteruel",
+      "pos": 62,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mfinnwestover",
+      "pos": 63,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mjackbillowitz",
+      "pos": 64,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mangelfernandezechevarria",
+      "pos": 65,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mmaximilianrosenthal",
+      "pos": 66,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mloicsavard",
+      "pos": 67,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mmariovegagonzalez",
+      "pos": 68,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mrhettbates",
+      "pos": 69,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mnicolaparenti",
+      "pos": 70,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mmatteooberteicher",
+      "pos": 71,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mmarkfagnan",
+      "pos": 72,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mfilippocecchi",
+      "pos": 73,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mfrederickjunge",
+      "pos": 74,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mmartingroslambert",
+      "pos": 75,
+      "time": "—",
+      "gap": "-4 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mleonardodarsie",
+      "pos": 76,
+      "time": "—",
+      "gap": "-4 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mmanueliorio",
+      "pos": 77,
+      "time": "—",
+      "gap": "-4 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mtomwendel",
+      "pos": 78,
+      "time": "—",
+      "gap": "-4 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10036592525",
+      "pos": 79,
+      "time": "—",
+      "gap": "-4 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mdriesbruynseels",
+      "pos": 80,
+      "time": "—",
+      "gap": "-4 voltes",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mgonzaloinguanzomacho",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Mandrewstrohmeyer",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "10023356166",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1219M",
+      "rider": "Memielverstrynge",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1220F",
+      "rider": "10010998972",
+      "pos": 1,
+      "time": "46:13",
+      "gap": "-",
+      "url": "https://www.ucicyclocrossworldcup.com/en/results",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1220F",
+      "rider": "10009857305",
+      "pos": 2,
+      "time": "46:54",
+      "gap": "+0:41",
+      "url": "https://www.ucicyclocrossworldcup.com/en/results",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "race": "cup1220F",
+      "rider": "10006605680",
+      "pos": 3,
+      "time": "46:56",
+      "gap": "+0:43",
+      "url": "https://www.ucicyclocrossworldcup.com/en/results",
+      "checked": "2026-12-20",
+      "status": "confirmed"
     }
   ],
   "standings": [
@@ -13375,16 +15737,17 @@
       "cat": "F",
       "rider": "10010998972",
       "pos": 1,
-      "value": "95 punts",
+      "value": "135 punts",
       "points": [
         15,
         40,
+        40,
         40
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13399,6 +15762,14 @@
           "value": "55 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 1,
+          "value": "95 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13406,17 +15777,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "10034998489",
-      "pos": 2,
-      "value": "70 punts",
+      "pos": 5,
+      "value": "86 punts",
       "points": [
         40,
         30,
-        0
+        0,
+        16
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13431,6 +15803,14 @@
           "value": "70 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 2,
+          "value": "70 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13439,16 +15819,17 @@
       "cat": "F",
       "rider": "10009521643",
       "pos": 3,
-      "value": "70 punts",
+      "value": "91 punts",
       "points": [
         25,
         20,
-        25
+        25,
+        21
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13463,6 +15844,14 @@
           "value": "45 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 3,
+          "value": "70 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13471,16 +15860,17 @@
       "cat": "F",
       "rider": "Fzoebackstedt",
       "pos": 4,
-      "value": "69 punts",
+      "value": "88 punts",
       "points": [
         22,
         25,
-        22
+        22,
+        19
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13495,6 +15885,14 @@
           "value": "47 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 4,
+          "value": "69 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13502,17 +15900,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "10006605680",
-      "pos": 5,
-      "value": "62 punts",
+      "pos": 2,
+      "value": "92 punts",
       "points": [
         11,
         21,
+        30,
         30
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13527,6 +15926,14 @@
           "value": "32 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 5,
+          "value": "62 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13535,16 +15942,17 @@
       "cat": "F",
       "rider": "10009857305",
       "pos": 6,
-      "value": "59 punts",
+      "value": "81 punts",
       "points": [
         21,
         19,
-        19
+        19,
+        22
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13559,6 +15967,14 @@
           "value": "40 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 6,
+          "value": "59 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13566,17 +15982,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "10047782887",
-      "pos": 7,
-      "value": "51 punts",
+      "pos": 9,
+      "value": "64 punts",
       "points": [
         20,
         18,
+        13,
         13
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13591,6 +16008,14 @@
           "value": "38 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 7,
+          "value": "51 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13599,16 +16024,17 @@
       "cat": "F",
       "rider": "10059824126",
       "pos": 8,
-      "value": "47 punts",
+      "value": "65 punts",
       "points": [
         16,
         10,
-        21
+        21,
+        18
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13623,6 +16049,14 @@
           "value": "26 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 8,
+          "value": "47 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13630,17 +16064,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "10066772861",
-      "pos": 9,
-      "value": "47 punts",
+      "pos": 12,
+      "value": "53 punts",
       "points": [
         12,
         15,
-        20
+        20,
+        6
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13655,6 +16090,14 @@
           "value": "27 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 9,
+          "value": "47 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13662,17 +16105,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "Fshirinvananrooij",
-      "pos": 10,
-      "value": "44 punts",
+      "pos": 7,
+      "value": "69 punts",
       "points": [
         13,
         16,
-        15
+        15,
+        25
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13687,6 +16131,14 @@
           "value": "29 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 10,
+          "value": "44 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13694,17 +16146,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "10015541303",
-      "pos": 11,
-      "value": "43 punts",
+      "pos": 10,
+      "value": "60 punts",
       "points": [
         30,
         13,
-        0
+        0,
+        17
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13719,6 +16172,14 @@
           "value": "43 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 11,
+          "value": "43 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13726,17 +16187,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "10023336564",
-      "pos": 12,
+      "pos": 15,
       "value": "42 punts",
       "points": [
         19,
         7,
-        16
+        16,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13751,6 +16213,14 @@
           "value": "26 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 12,
+          "value": "42 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13758,17 +16228,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "10010592885",
-      "pos": 13,
-      "value": "39 punts",
+      "pos": 11,
+      "value": "59 punts",
       "points": [
         17,
         22,
-        0
+        0,
+        20
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13783,6 +16254,14 @@
           "value": "39 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 13,
+          "value": "39 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13791,16 +16270,17 @@
       "cat": "F",
       "rider": "10065009885",
       "pos": 14,
-      "value": "37 punts",
+      "value": "47 punts",
       "points": [
         14,
         6,
-        17
+        17,
+        10
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13815,6 +16295,14 @@
           "value": "20 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 14,
+          "value": "37 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13822,17 +16310,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "Fblankavas",
-      "pos": 15,
+      "pos": 16,
       "value": "35 punts",
       "points": [
         18,
         17,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13847,6 +16336,14 @@
           "value": "35 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 15,
+          "value": "35 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13854,17 +16351,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "10007654694",
-      "pos": 16,
-      "value": "35 punts",
+      "pos": 13,
+      "value": "49 punts",
       "points": [
         5,
         12,
-        18
+        18,
+        14
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13879,6 +16377,14 @@
           "value": "17 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 16,
+          "value": "35 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13886,17 +16392,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "10030539523",
-      "pos": 17,
-      "value": "17 punts",
+      "pos": 18,
+      "value": "25 punts",
       "points": [
         0,
         3,
-        14
+        14,
+        8
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1129F",
@@ -13904,6 +16411,14 @@
           "value": "3 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 17,
+          "value": "17 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13911,17 +16426,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "Fsidneymcgill",
-      "pos": 18,
+      "pos": 21,
       "value": "15 punts",
       "points": [
         0,
         4,
-        11
+        11,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1129F",
@@ -13929,6 +16445,14 @@
           "value": "4 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 18,
+          "value": "15 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13936,17 +16460,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "Fmaecabaca",
-      "pos": 19,
+      "pos": 22,
       "value": "15 punts",
       "points": [
         10,
         5,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -13961,6 +16486,14 @@
           "value": "15 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 19,
+          "value": "15 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13968,17 +16501,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "Fviktoriachladonova",
-      "pos": 20,
-      "value": "14 punts",
+      "pos": 17,
+      "value": "29 punts",
       "points": [
         0,
         14,
-        0
+        0,
+        15
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1129F",
@@ -13986,6 +16520,14 @@
           "value": "14 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 20,
+          "value": "14 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -13993,34 +16535,45 @@
       "league": "cup",
       "cat": "F",
       "rider": "Fannemarieworst",
-      "pos": 21,
-      "value": "12 punts",
+      "pos": 20,
+      "value": "19 punts",
       "points": [
         0,
         0,
-        12
+        12,
+        7
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
-      "history": []
+      "after": "cup1219F",
+      "history": [
+        {
+          "after": "cup1213F",
+          "pos": 21,
+          "value": "12 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "F",
       "rider": "Fbarborabukovska",
-      "pos": 22,
+      "pos": 25,
       "value": "11 punts",
       "points": [
         0,
         11,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1129F",
@@ -14028,6 +16581,14 @@
           "value": "11 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 22,
+          "value": "11 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -14035,34 +16596,45 @@
       "league": "cup",
       "cat": "F",
       "rider": "Fanniekmos",
-      "pos": 23,
+      "pos": 27,
       "value": "10 punts",
       "points": [
         0,
         0,
-        10
+        10,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
-      "history": []
+      "after": "cup1219F",
+      "history": [
+        {
+          "after": "cup1213F",
+          "pos": 23,
+          "value": "10 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "F",
       "rider": "10009420704",
-      "pos": 24,
-      "value": "10 punts",
+      "pos": 26,
+      "value": "11 punts",
       "points": [
         3,
         0,
-        7
+        7,
+        1
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -14077,6 +16649,14 @@
           "value": "3 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 24,
+          "value": "10 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -14084,34 +16664,45 @@
       "league": "cup",
       "cat": "F",
       "rider": "Fannaflynn",
-      "pos": 25,
+      "pos": 30,
       "value": "9 punts",
       "points": [
         0,
         0,
-        9
+        9,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
-      "history": []
+      "after": "cup1219F",
+      "history": [
+        {
+          "after": "cup1213F",
+          "pos": 25,
+          "value": "9 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "F",
       "rider": "Flisondesprez",
-      "pos": 26,
-      "value": "9 punts",
+      "pos": 19,
+      "value": "21 punts",
       "points": [
         0,
         9,
-        0
+        0,
+        12
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1129F",
@@ -14119,6 +16710,14 @@
           "value": "9 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 26,
+          "value": "9 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -14126,17 +16725,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "Falyssasarkisov",
-      "pos": 27,
+      "pos": 31,
       "value": "9 punts",
       "points": [
         9,
         0,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -14151,6 +16751,14 @@
           "value": "9 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 27,
+          "value": "9 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -14158,34 +16766,45 @@
       "league": "cup",
       "cat": "F",
       "rider": "Fgraceinglis",
-      "pos": 28,
+      "pos": 32,
       "value": "8 punts",
       "points": [
         0,
         0,
-        8
+        8,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
-      "history": []
+      "after": "cup1219F",
+      "history": [
+        {
+          "after": "cup1213F",
+          "pos": 28,
+          "value": "8 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "F",
       "rider": "10009876806",
-      "pos": 29,
-      "value": "8 punts",
+      "pos": 28,
+      "value": "10 punts",
       "points": [
         0,
         8,
-        0
+        0,
+        2
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1129F",
@@ -14193,6 +16812,14 @@
           "value": "8 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 29,
+          "value": "8 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -14200,17 +16827,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "Fzelielambert",
-      "pos": 30,
-      "value": "8 punts",
+      "pos": 23,
+      "value": "13 punts",
       "points": [
         8,
         0,
-        0
+        0,
+        5
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -14225,6 +16853,14 @@
           "value": "8 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 30,
+          "value": "8 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -14232,17 +16868,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "Flidiacusack",
-      "pos": 31,
+      "pos": 33,
       "value": "7 punts",
       "points": [
         7,
         0,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -14257,6 +16894,14 @@
           "value": "7 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 31,
+          "value": "7 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -14264,34 +16909,45 @@
       "league": "cup",
       "cat": "F",
       "rider": "Festherwong",
-      "pos": 32,
+      "pos": 34,
       "value": "6 punts",
       "points": [
         0,
         0,
-        6
+        6,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
-      "history": []
+      "after": "cup1219F",
+      "history": [
+        {
+          "after": "cup1213F",
+          "pos": 32,
+          "value": "6 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "F",
       "rider": "10008128984",
-      "pos": 33,
+      "pos": 35,
       "value": "6 punts",
       "points": [
         6,
         0,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -14306,6 +16962,14 @@
           "value": "6 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 33,
+          "value": "6 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -14313,51 +16977,72 @@
       "league": "cup",
       "cat": "F",
       "rider": "10023505811",
-      "pos": 34,
+      "pos": 36,
       "value": "5 punts",
       "points": [
         0,
         0,
-        5
+        5,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
-      "history": []
+      "after": "cup1219F",
+      "history": [
+        {
+          "after": "cup1213F",
+          "pos": 34,
+          "value": "5 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "F",
       "rider": "Fhopeinglis",
-      "pos": 35,
+      "pos": 38,
       "value": "4 punts",
       "points": [
         0,
         0,
-        4
+        4,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
-      "history": []
+      "after": "cup1219F",
+      "history": [
+        {
+          "after": "cup1213F",
+          "pos": 35,
+          "value": "4 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "F",
       "rider": "Fzuzannakrzystala",
-      "pos": 36,
+      "pos": 39,
       "value": "4 punts",
       "points": [
         4,
         0,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -14372,6 +17057,14 @@
           "value": "4 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 36,
+          "value": "4 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -14379,51 +17072,72 @@
       "league": "cup",
       "cat": "F",
       "rider": "Fannakay",
-      "pos": 37,
+      "pos": 41,
       "value": "3 punts",
       "points": [
         0,
         0,
-        3
+        3,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
-      "history": []
+      "after": "cup1219F",
+      "history": [
+        {
+          "after": "cup1213F",
+          "pos": 37,
+          "value": "3 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "F",
       "rider": "Fadelehurteloup",
-      "pos": 38,
+      "pos": 42,
       "value": "2 punts",
       "points": [
         0,
         0,
-        2
+        2,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
-      "history": []
+      "after": "cup1219F",
+      "history": [
+        {
+          "after": "cup1213F",
+          "pos": 38,
+          "value": "2 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "F",
       "rider": "10011037772",
-      "pos": 39,
+      "pos": 43,
       "value": "2 punts",
       "points": [
         0,
         2,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1129F",
@@ -14431,6 +17145,14 @@
           "value": "2 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 39,
+          "value": "2 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -14438,17 +17160,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "10047765309",
-      "pos": 40,
+      "pos": 44,
       "value": "2 punts",
       "points": [
         2,
         0,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -14463,6 +17186,14 @@
           "value": "2 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 40,
+          "value": "2 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -14470,34 +17201,45 @@
       "league": "cup",
       "cat": "F",
       "rider": "Fnoimoes",
-      "pos": 41,
+      "pos": 45,
       "value": "1 punts",
       "points": [
         0,
         0,
-        1
+        1,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
-      "history": []
+      "after": "cup1219F",
+      "history": [
+        {
+          "after": "cup1213F",
+          "pos": 41,
+          "value": "1 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "F",
       "rider": "Famandinemuller",
-      "pos": 42,
-      "value": "1 punts",
+      "pos": 37,
+      "value": "5 punts",
       "points": [
         0,
         1,
-        0
+        0,
+        4
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1129F",
@@ -14505,6 +17247,14 @@
           "value": "1 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 42,
+          "value": "1 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -14512,17 +17262,18 @@
       "league": "cup",
       "cat": "F",
       "rider": "Feliskadrbohlavova",
-      "pos": 43,
+      "pos": 46,
       "value": "1 punts",
       "points": [
         1,
         0,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213F",
+      "after": "cup1219F",
       "history": [
         {
           "after": "cup1127F",
@@ -14537,6 +17288,14 @@
           "value": "1 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213F",
+          "pos": 43,
+          "value": "1 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -15939,16 +18698,17 @@
       "cat": "M",
       "rider": "10007155651",
       "pos": 1,
-      "value": "90 punts",
+      "value": "112 punts",
       "points": [
         25,
         25,
-        40
+        40,
+        22
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -15963,6 +18723,14 @@
           "value": "50 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 1,
+          "value": "90 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -15970,17 +18738,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "10065004835",
-      "pos": 2,
+      "pos": 6,
       "value": "80 punts",
       "points": [
         40,
         40,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -15995,6 +18764,14 @@
           "value": "80 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 2,
+          "value": "80 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16002,17 +18779,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "10023574923",
-      "pos": 3,
-      "value": "69 punts",
+      "pos": 2,
+      "value": "89 punts",
       "points": [
         22,
         22,
-        25
+        25,
+        20
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16027,6 +18805,14 @@
           "value": "44 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 3,
+          "value": "69 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16035,16 +18821,17 @@
       "cat": "M",
       "rider": "10064921777",
       "pos": 4,
-      "value": "66 punts",
+      "value": "83 punts",
       "points": [
         15,
         30,
-        21
+        21,
+        17
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16059,6 +18846,14 @@
           "value": "45 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 4,
+          "value": "66 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16067,16 +18862,17 @@
       "cat": "M",
       "rider": "10065014333",
       "pos": 5,
-      "value": "63 punts",
+      "value": "81 punts",
       "points": [
         21,
         20,
-        22
+        22,
+        18
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16091,6 +18887,14 @@
           "value": "41 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 5,
+          "value": "63 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16098,17 +18902,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "10016322757",
-      "pos": 6,
-      "value": "57 punts",
+      "pos": 7,
+      "value": "78 punts",
       "points": [
         18,
         21,
-        18
+        18,
+        21
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16123,6 +18928,14 @@
           "value": "39 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 6,
+          "value": "57 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16130,17 +18943,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "10064931679",
-      "pos": 7,
-      "value": "57 punts",
+      "pos": 8,
+      "value": "76 punts",
       "points": [
+        19,
         19,
         19,
         19
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16155,6 +18969,14 @@
           "value": "38 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 7,
+          "value": "57 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16162,17 +18984,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "Mtibordelgrosso",
-      "pos": 8,
-      "value": "56 punts",
+      "pos": 3,
+      "value": "86 punts",
       "points": [
         30,
         11,
-        15
+        15,
+        30
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16187,6 +19010,14 @@
           "value": "41 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 8,
+          "value": "56 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16195,16 +19026,17 @@
       "cat": "M",
       "rider": "10009746763",
       "pos": 9,
-      "value": "55 punts",
+      "value": "70 punts",
       "points": [
         17,
         18,
-        20
+        20,
+        15
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16219,6 +19051,14 @@
           "value": "35 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 9,
+          "value": "55 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16227,16 +19067,17 @@
       "cat": "M",
       "rider": "10008705833",
       "pos": 10,
-      "value": "47 punts",
+      "value": "63 punts",
       "points": [
         13,
         17,
-        17
+        17,
+        16
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16251,6 +19092,14 @@
           "value": "30 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 10,
+          "value": "47 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16258,17 +19107,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "10009004715",
-      "pos": 11,
-      "value": "35 punts",
+      "pos": 13,
+      "value": "42 punts",
       "points": [
         20,
         3,
-        12
+        12,
+        7
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16283,6 +19133,14 @@
           "value": "23 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 11,
+          "value": "35 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16290,17 +19148,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "10016519484",
-      "pos": 12,
-      "value": "33 punts",
+      "pos": 11,
+      "value": "47 punts",
       "points": [
         14,
         12,
-        7
+        7,
+        14
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16315,6 +19174,14 @@
           "value": "26 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 12,
+          "value": "33 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16322,17 +19189,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "10023320093",
-      "pos": 13,
-      "value": "31 punts",
+      "pos": 12,
+      "value": "44 punts",
       "points": [
         6,
         14,
-        11
+        11,
+        13
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16347,6 +19215,14 @@
           "value": "20 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 13,
+          "value": "31 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16354,34 +19230,45 @@
       "league": "cup",
       "cat": "M",
       "rider": "Memielverstrynge",
-      "pos": 14,
+      "pos": 15,
       "value": "30 punts",
       "points": [
         0,
         0,
-        30
+        30,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
-      "history": []
+      "after": "cup1219M",
+      "history": [
+        {
+          "after": "cup1213M",
+          "pos": 14,
+          "value": "30 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "M",
       "rider": "Mdavidhaverdings",
-      "pos": 15,
-      "value": "21 punts",
+      "pos": 16,
+      "value": "30 punts",
       "points": [
         0,
         7,
-        14
+        14,
+        9
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1129M",
@@ -16389,6 +19276,14 @@
           "value": "7 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 15,
+          "value": "21 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16396,17 +19291,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "10016225959",
-      "pos": 16,
-      "value": "21 punts",
+      "pos": 17,
+      "value": "26 punts",
       "points": [
         0,
         8,
-        13
+        13,
+        5
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1129M",
@@ -16414,6 +19310,14 @@
           "value": "8 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 16,
+          "value": "21 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16421,17 +19325,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "Mmarekkonwa",
-      "pos": 17,
-      "value": "20 punts",
+      "pos": 22,
+      "value": "21 punts",
       "points": [
         7,
         13,
-        0
+        0,
+        1
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16446,6 +19351,14 @@
           "value": "20 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 17,
+          "value": "20 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16453,17 +19366,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "10023356166",
-      "pos": 18,
+      "pos": 23,
       "value": "18 punts",
       "points": [
         2,
         16,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16478,6 +19392,14 @@
           "value": "18 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 18,
+          "value": "18 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16485,17 +19407,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "Mjarnobellens",
-      "pos": 19,
-      "value": "18 punts",
+      "pos": 21,
+      "value": "22 punts",
       "points": [
         0,
         9,
-        9
+        9,
+        4
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1129M",
@@ -16503,6 +19426,14 @@
           "value": "9 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 19,
+          "value": "18 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16510,17 +19441,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "10006912646",
-      "pos": 20,
+      "pos": 24,
       "value": "17 punts",
       "points": [
         5,
         6,
-        6
+        6,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16535,6 +19467,14 @@
           "value": "11 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 20,
+          "value": "17 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16542,34 +19482,45 @@
       "league": "cup",
       "cat": "M",
       "rider": "Mstefanoviezzi",
-      "pos": 21,
+      "pos": 25,
       "value": "16 punts",
       "points": [
         0,
         0,
-        16
+        16,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
-      "history": []
+      "after": "cup1219M",
+      "history": [
+        {
+          "after": "cup1213M",
+          "pos": 21,
+          "value": "16 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "M",
       "rider": "Myordicorsus",
-      "pos": 22,
+      "pos": 26,
       "value": "16 punts",
       "points": [
         16,
         0,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16584,6 +19535,14 @@
           "value": "16 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 22,
+          "value": "16 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16591,17 +19550,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "10006629326",
-      "pos": 23,
-      "value": "16 punts",
+      "pos": 19,
+      "value": "24 punts",
       "points": [
         12,
         4,
-        0
+        0,
+        8
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16616,6 +19576,14 @@
           "value": "16 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 23,
+          "value": "16 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16623,17 +19591,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "10007946102",
-      "pos": 24,
+      "pos": 27,
       "value": "15 punts",
       "points": [
         0,
         15,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1129M",
@@ -16641,6 +19610,14 @@
           "value": "15 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 24,
+          "value": "15 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16648,17 +19625,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "Mmartingroslambert",
-      "pos": 25,
+      "pos": 28,
       "value": "13 punts",
       "points": [
         8,
         5,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16673,6 +19651,14 @@
           "value": "13 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 25,
+          "value": "13 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16680,17 +19666,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "10022873085",
-      "pos": 26,
-      "value": "12 punts",
+      "pos": 20,
+      "value": "22 punts",
       "points": [
         4,
         0,
-        8
+        8,
+        10
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16705,6 +19692,14 @@
           "value": "4 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 26,
+          "value": "12 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16712,17 +19707,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "Mguusvandeneijnden",
-      "pos": 27,
+      "pos": 31,
       "value": "11 punts",
       "points": [
         11,
         0,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16737,6 +19733,14 @@
           "value": "11 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 27,
+          "value": "11 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16744,34 +19748,45 @@
       "league": "cup",
       "cat": "M",
       "rider": "Mviktorvandenberghe",
-      "pos": 28,
+      "pos": 33,
       "value": "10 punts",
       "points": [
         0,
         0,
-        10
+        10,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
-      "history": []
+      "after": "cup1219M",
+      "history": [
+        {
+          "after": "cup1213M",
+          "pos": 28,
+          "value": "10 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "M",
       "rider": "10072513948",
-      "pos": 29,
+      "pos": 34,
       "value": "10 punts",
       "points": [
         0,
         10,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1129M",
@@ -16779,6 +19794,14 @@
           "value": "10 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 29,
+          "value": "10 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16786,17 +19809,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "10016327609",
-      "pos": 30,
+      "pos": 35,
       "value": "10 punts",
       "points": [
         10,
         0,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16811,6 +19835,14 @@
           "value": "10 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 30,
+          "value": "10 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16818,17 +19850,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "Mkrystofbazant",
-      "pos": 31,
-      "value": "9 punts",
+      "pos": 32,
+      "value": "11 punts",
       "points": [
         9,
         0,
-        0
+        0,
+        2
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16843,6 +19876,14 @@
           "value": "9 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 31,
+          "value": "9 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16850,17 +19891,18 @@
       "league": "cup",
       "cat": "M",
       "rider": "Mvictorvandeputte",
-      "pos": 32,
+      "pos": 37,
       "value": "6 punts",
       "points": [
         1,
         0,
-        5
+        5,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16875,6 +19917,14 @@
           "value": "1 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 32,
+          "value": "6 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16882,51 +19932,72 @@
       "league": "cup",
       "cat": "M",
       "rider": "Mugoananie",
-      "pos": 33,
+      "pos": 39,
       "value": "4 punts",
       "points": [
         0,
         0,
-        4
+        4,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
-      "history": []
+      "after": "cup1219M",
+      "history": [
+        {
+          "after": "cup1213M",
+          "pos": 33,
+          "value": "4 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "M",
       "rider": "Mlukegibson",
-      "pos": 34,
+      "pos": 40,
       "value": "3 punts",
       "points": [
         0,
         0,
-        3
+        3,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
-      "history": []
+      "after": "cup1219M",
+      "history": [
+        {
+          "after": "cup1213M",
+          "pos": 34,
+          "value": "3 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "M",
       "rider": "Marthurvandenboer",
-      "pos": 35,
+      "pos": 41,
       "value": "3 punts",
       "points": [
         3,
         0,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1127M",
@@ -16941,6 +20012,14 @@
           "value": "3 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 35,
+          "value": "3 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16948,34 +20027,45 @@
       "league": "cup",
       "cat": "M",
       "rider": "Mdavidrisberg",
-      "pos": 36,
+      "pos": 42,
       "value": "2 punts",
       "points": [
         0,
         0,
-        2
+        2,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
-      "history": []
+      "after": "cup1219M",
+      "history": [
+        {
+          "after": "cup1213M",
+          "pos": 36,
+          "value": "2 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "M",
       "rider": "10034779534",
-      "pos": 37,
-      "value": "2 punts",
+      "pos": 38,
+      "value": "5 punts",
       "points": [
         0,
         2,
-        0
+        0,
+        3
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1129M",
@@ -16983,6 +20073,14 @@
           "value": "2 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 37,
+          "value": "2 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -16990,34 +20088,45 @@
       "league": "cup",
       "cat": "M",
       "rider": "Mmielstorms",
-      "pos": 38,
+      "pos": 43,
       "value": "1 punts",
       "points": [
         0,
         0,
-        1
+        1,
+        0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
-      "history": []
+      "after": "cup1219M",
+      "history": [
+        {
+          "after": "cup1213M",
+          "pos": 38,
+          "value": "1 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
+        }
+      ]
     },
     {
       "league": "cup",
       "cat": "M",
       "rider": "10048529282",
-      "pos": 39,
+      "pos": 44,
       "value": "1 punts",
       "points": [
         0,
         1,
+        0,
         0
       ],
-      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
-      "checked": "2026-12-18",
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
       "status": "confirmed",
-      "after": "cup1213M",
+      "after": "cup1219M",
       "history": [
         {
           "after": "cup1129M",
@@ -17025,6 +20134,14 @@
           "value": "1 punts",
           "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
           "status": "provisional"
+        },
+        {
+          "after": "cup1213M",
+          "pos": 39,
+          "value": "1 punts",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+          "status": "confirmed",
+          "checked": "2026-12-18"
         }
       ]
     },
@@ -17079,9 +20196,202 @@
       "status": "provisional",
       "after": "x1122M",
       "history": []
+    },
+    {
+      "league": "cup",
+      "cat": "F",
+      "rider": "10066750027",
+      "pos": 24,
+      "value": "11 punts",
+      "points": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "after": "cup1219F",
+      "history": [],
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "league": "cup",
+      "cat": "F",
+      "rider": "Ffleurmoors",
+      "pos": 29,
+      "value": "9 punts",
+      "points": [
+        0,
+        0,
+        0,
+        9
+      ],
+      "after": "cup1219F",
+      "history": [],
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "league": "cup",
+      "cat": "F",
+      "rider": "10065040807",
+      "pos": 40,
+      "value": "3 punts",
+      "points": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "after": "cup1219F",
+      "history": [],
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "league": "cup",
+      "cat": "M",
+      "rider": "MvdP",
+      "pos": 14,
+      "value": "40 punts",
+      "points": [
+        0,
+        0,
+        0,
+        40
+      ],
+      "after": "cup1219M",
+      "history": [],
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "league": "cup",
+      "cat": "M",
+      "rider": "WvA",
+      "pos": 18,
+      "value": "25 punts",
+      "points": [
+        0,
+        0,
+        0,
+        25
+      ],
+      "after": "cup1219M",
+      "history": [],
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "league": "cup",
+      "cat": "M",
+      "rider": "Mtoonvandebosch",
+      "pos": 29,
+      "value": "12 punts",
+      "points": [
+        0,
+        0,
+        0,
+        12
+      ],
+      "after": "cup1219M",
+      "history": [],
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "league": "cup",
+      "cat": "M",
+      "rider": "Maubinsparfel",
+      "pos": 30,
+      "value": "11 punts",
+      "points": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "after": "cup1219M",
+      "history": [],
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "league": "cup",
+      "cat": "M",
+      "rider": "Mfilippofontana",
+      "pos": 36,
+      "value": "6 punts",
+      "points": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "after": "cup1219M",
+      "history": [],
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
+      "status": "confirmed"
     }
   ],
   "news": [
+    {
+      "id": "koksijdef",
+      "date": "2026-12-20",
+      "tag": "Resultats",
+      "title": "Casasola completa el doblet a la sorra de Koksijde",
+      "body": "Sara Casasola ha guanyat en 46 min 13 s. Ceylin del Carmen Alvarado ha acabat a 41 segons i Lucinda Brand, a 43. És la quarta victòria consecutiva de la italiana a la Copa. El resum oficial recull el podi. La general disponible encara correspon a Anvers.",
+      "race": "cup1220F",
+      "people": [
+        "10010998972",
+        "10009857305",
+        "10006605680"
+      ],
+      "url": "https://www.ucicyclocrossworldcup.com/en/results",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "anversm",
+      "date": "2026-12-19",
+      "tag": "Resultats",
+      "title": "Van der Poel guanya a Anvers amb més d’un minut de marge",
+      "body": "Mathieu van der Poel ha cobert els 23,19 km en 56 min 2 s. Tibor del Grosso ha arribat a 1 min 33 s i Wout van Aert ha completat el podi quatre segons després. Michael Vanthourenhout ha estat quart.",
+      "race": "cup1219M",
+      "people": [
+        "MvdP",
+        "Mtibordelgrosso",
+        "WvA",
+        "10007155651"
+      ],
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "anversf",
+      "date": "2026-12-19",
+      "tag": "Resultats",
+      "title": "Casasola supera Brand a la platja de Sint-Anna",
+      "body": "Sara Casasola ha guanyat a Anvers en 48 min 22 s, amb 22 segons sobre Lucinda Brand. Shirin van Anrooij ha estat tercera. La prova ha tingut cinc voltes de 3,3 km més el tram de sortida.",
+      "race": "cup1219F",
+      "people": [
+        "10010998972",
+        "10006605680",
+        "Fshirinvananrooij"
+      ],
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
     {
       "id": "gavere26",
       "date": "2026-12-20",
@@ -17256,6 +20566,55 @@
       "url": "https://www.uci.org/article/2026-rabobank-uci-cyclo-cross-world-championships-the-dutch-rule-hulst/UJCZ5WJFUrhVYMWwtHr3W",
       "checked": "2026-12-18",
       "status": "confirmed"
+    },
+    {
+      "id": "general4M",
+      "date": "2026-12-19",
+      "tag": "Classificacions",
+      "title": "Vanthourenhout amplia el marge a la Copa",
+      "body": "Després de quatre jornades, Michael Vanthourenhout lidera amb 112 punts. Cameron Mason és segon amb 89 i Tibor del Grosso puja del vuitè al tercer lloc amb 86.",
+      "race": "cup1219M",
+      "people": [
+        "10007155651",
+        "10023574923",
+        "Mtibordelgrosso"
+      ],
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "general4F",
+      "date": "2026-12-19",
+      "tag": "Classificacions",
+      "title": "Casasola surt d’Anvers amb 43 punts de marge",
+      "body": "Sara Casasola suma 135 punts en quatre jornades. Lucinda Brand puja del cinquè al segon lloc amb 92, un punt per davant de Manon Bakker.",
+      "race": "cup1219F",
+      "people": [
+        "10010998972",
+        "10006605680",
+        "10009521643"
+      ],
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+      "checked": "2026-12-20",
+      "status": "confirmed"
+    },
+    {
+      "id": "merlier",
+      "date": "2026-12-18",
+      "race": "x1223M",
+      "tag": "Prèvia",
+      "title": "Merlier tornarà al ciclocròs a Loenhout",
+      "body": "L’organització de l’X²O anuncia Tim Merlier per al 23 de desembre, després de dos anys fora del ciclocròs. Thibau Nys també figura a la prèvia de Loenhout i a la de la vigília a Hofstade.",
+      "people": [
+        "10065004835",
+        "10007155651",
+        "Memielverstrynge",
+        "Mtimerlier"
+      ],
+      "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
+      "checked": "2026-12-20",
+      "status": "confirmed"
     }
   ],
   "broadcasts": [
@@ -17305,9 +20664,10 @@
       "id": "cup1219",
       "terrain": "Sorra de la platja de Sint-Anna",
       "previous": "2025 · Mathieu van der Poel i Lucinda Brand",
-      "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/antwerpen-2",
-      "checked": "2026-12-18",
-      "status": "confirmed"
+      "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+      "checked": "2026-12-20",
+      "status": "confirmed",
+      "lap": "3,3 km"
     },
     {
       "id": "cup1220",

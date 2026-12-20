@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": 6,
-  "changes": "Prèvies de Gavere i Namur amb els horaris i els guanyadors de 2025. Fonts revisades el 20 de desembre de 2026.",
+  "version": 7,
+  "changes": "20/12/2026 · Anvers, 167 resultats i generals d’elit després de la quarta jornada. Podi femení de Koksijde. Sis notícies noves, participants anunciats de l’X²O i horaris de Hofstade, Loenhout i Zolder.",
   "files": {
     "calendar": "181ae2f3f42cf284a1efa47b12e2f2ac7a605b0ec494614baf60559b66b5242b",
-    "races": "c21b4e07ef0f2821629353a9b53115ccc8968caee47ce4c301f04c45929970d3",
-    "riders": "87896d385b942aff07587eb891a4b8f70294099eba7dd24f495e4b669d3d9620",
-    "results": "0d9599c33c1b84498c67266aea826596e64f75a037bf7e8dc5eeed8e7ec71424",
-    "standings": "df5ea03e1a507d4ff7b29867ea90307219e2d41c8114af7f549405d3629bd9e0",
-    "news": "7c93e7e1b41ecd1e92f10b2f695eac32c171f83d20d197278ba3ad590f847bf3",
+    "races": "24c6079f52cb16b250f1c625a2ac5c198c6ae36fa42587fe928efc8a81a483bb",
+    "riders": "49ab1f7e31f820c97a1798b162d040679de592d17f6a0506ba705c7ac1fc4643",
+    "results": "170900750cfaf44921f45cbedf5d312f651c77bbe81887d373b6de6914b7cf1e",
+    "standings": "415267f89a431c9b349a00ec61c47c42febd79e34654e62dcbba9ce1c7a391d4",
+    "news": "78c271b8e83ce7c152f7d5a9928e5c00d70b847dae83a08cc07dd096fc8e61aa",
     "broadcasts": "9cc18a26504ed57f87bad6a7dcd6964bb32d509fdd52a94ae97d77c5b560250e",
-    "circuits": "e40548aff1e3f64a89c13f6f66cd43613dc538749067089e47d4bcae7adeded9",
+    "circuits": "d776545f88be5330cc3e2b62f25111f48327cf38e63ad8f2b9b2b609e17c5819",
     "teams": "ff19c2841e3453a2f64b4416c0ac981c1ebf8167ab6fa09f08a8dd798db3802f",
     "archive": "a15ebf06fb744b167398a15dd28937d493cfba5192a50624f8a3545d2dddff46"
   }

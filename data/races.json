@@ -599,18 +599,20 @@
     "event": "sp1225",
     "cat": "F",
     "date": "2026-12-25",
-    "url": "https://www.superprestigecyclocross.be/nl/kalender",
-    "checked": "2026-12-18",
-    "status": "confirmed"
+    "url": "https://www.superprestigecyclocross.be/nl/kalender/2026-2027/heusden-zolder",
+    "checked": "2026-12-20",
+    "status": "confirmed",
+    "time": "13:40"
   },
   {
     "id": "sp1225M",
     "event": "sp1225",
     "cat": "M",
     "date": "2026-12-25",
-    "url": "https://www.superprestigecyclocross.be/nl/kalender",
-    "checked": "2026-12-18",
-    "status": "confirmed"
+    "url": "https://www.superprestigecyclocross.be/nl/kalender/2026-2027/heusden-zolder",
+    "checked": "2026-12-20",
+    "status": "confirmed",
+    "time": "15:10"
   },
   {
     "id": "sp1230F",
@@ -707,36 +709,71 @@
     "event": "x1222",
     "cat": "F",
     "date": "2026-12-22",
-    "url": "https://x2otrofee.be/",
-    "checked": "2026-12-18",
-    "status": "confirmed"
+    "url": "https://plagecross.be/programma/",
+    "checked": "2026-12-20",
+    "status": "confirmed",
+    "time": "13:45",
+    "entries": [
+      "10010998972",
+      "10006605680",
+      "10009857305",
+      "Fannemarieworst",
+      "10009521643"
+    ],
+    "entryUrl": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/"
   },
   {
     "id": "x1222M",
     "event": "x1222",
     "cat": "M",
     "date": "2026-12-22",
-    "url": "https://x2otrofee.be/",
-    "checked": "2026-12-18",
-    "status": "confirmed"
+    "url": "https://plagecross.be/programma/",
+    "checked": "2026-12-20",
+    "status": "confirmed",
+    "time": "15:00",
+    "entries": [
+      "10065004835",
+      "10007155651",
+      "10016327609",
+      "10023574923"
+    ],
+    "entryUrl": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/"
   },
   {
     "id": "x1223F",
     "event": "x1223",
     "cat": "F",
     "date": "2026-12-23",
-    "url": "https://x2otrofee.be/",
-    "checked": "2026-12-18",
-    "status": "confirmed"
+    "url": "https://azencross.be/programma/",
+    "checked": "2026-12-20",
+    "status": "confirmed",
+    "time": "13:45",
+    "entries": [
+      "10006605680",
+      "10010998972",
+      "10009521643",
+      "10007654694",
+      "Fannemarieworst",
+      "10066772861"
+    ],
+    "entryUrl": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/"
   },
   {
     "id": "x1223M",
     "event": "x1223",
     "cat": "M",
     "date": "2026-12-23",
-    "url": "https://x2otrofee.be/",
-    "checked": "2026-12-18",
-    "status": "confirmed"
+    "url": "https://azencross.be/programma/",
+    "checked": "2026-12-20",
+    "status": "confirmed",
+    "time": "15:00",
+    "entries": [
+      "10065004835",
+      "10007155651",
+      "Memielverstrynge",
+      "Mtimerlier"
+    ],
+    "entryUrl": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/"
   },
   {
     "id": "x0101F",

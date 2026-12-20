@@ -1,5 +1,11 @@
 # Ciclocròs 2026–27
 
+## Versió 2.1
+
+La portada incorpora la primera il·lustració Sprint en PNG transparent. La data té prioritat a les notícies d’inici i la categoria escollida desempata les del mateix dia.
+
+La revisió 7 del 20 de desembre inclou 950 resultats, 320 ciclistes, 18 notícies i els horaris de Hofstade, Loenhout i Heusden-Zolder. A Anvers s’han inclòs les dues actes amb els abandonaments i les generals oficials de la quarta jornada. S’ha prioritzat el PDF de cronometratge sobre el resum web quan hi ha diferències. La cobertura de Koksijde en aquesta revisió és el podi femení. Les llistes de l’X²O recullen els noms anunciats a la prèvia de l’organitzador.
+
 La revisió 6 afegeix les prèvies de Gavere i Namur. A Configuració prem «Desa i actualitza» per comprovar les dades ara. La branca main executa una prova de sincronització real amb CX_TEST_REPO després de verificar els fitxers públics.
 
 ## Versió 2.0 · Sprint

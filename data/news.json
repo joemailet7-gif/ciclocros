@@ -1,5 +1,54 @@
 [
   {
+    "id": "koksijdef",
+    "date": "2026-12-20",
+    "tag": "Resultats",
+    "title": "Casasola completa el doblet a la sorra de Koksijde",
+    "body": "Sara Casasola ha guanyat en 46 min 13 s. Ceylin del Carmen Alvarado ha acabat a 41 segons i Lucinda Brand, a 43. És la quarta victòria consecutiva de la italiana a la Copa. El resum oficial recull el podi. La general disponible encara correspon a Anvers.",
+    "race": "cup1220F",
+    "people": [
+      "10010998972",
+      "10009857305",
+      "10006605680"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/en/results",
+    "checked": "2026-12-20",
+    "status": "confirmed"
+  },
+  {
+    "id": "anversm",
+    "date": "2026-12-19",
+    "tag": "Resultats",
+    "title": "Van der Poel guanya a Anvers amb més d’un minut de marge",
+    "body": "Mathieu van der Poel ha cobert els 23,19 km en 56 min 2 s. Tibor del Grosso ha arribat a 1 min 33 s i Wout van Aert ha completat el podi quatre segons després. Michael Vanthourenhout ha estat quart.",
+    "race": "cup1219M",
+    "people": [
+      "MvdP",
+      "Mtibordelgrosso",
+      "WvA",
+      "10007155651"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
+    "checked": "2026-12-20",
+    "status": "confirmed"
+  },
+  {
+    "id": "anversf",
+    "date": "2026-12-19",
+    "tag": "Resultats",
+    "title": "Casasola supera Brand a la platja de Sint-Anna",
+    "body": "Sara Casasola ha guanyat a Anvers en 48 min 22 s, amb 22 segons sobre Lucinda Brand. Shirin van Anrooij ha estat tercera. La prova ha tingut cinc voltes de 3,3 km més el tram de sortida.",
+    "race": "cup1219F",
+    "people": [
+      "10010998972",
+      "10006605680",
+      "Fshirinvananrooij"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
+    "checked": "2026-12-20",
+    "status": "confirmed"
+  },
+  {
     "id": "gavere26",
     "date": "2026-12-20",
     "tag": "Prèvia",
@@ -172,6 +221,55 @@
     ],
     "url": "https://www.uci.org/article/2026-rabobank-uci-cyclo-cross-world-championships-the-dutch-rule-hulst/UJCZ5WJFUrhVYMWwtHr3W",
     "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "general4M",
+    "date": "2026-12-19",
+    "tag": "Classificacions",
+    "title": "Vanthourenhout amplia el marge a la Copa",
+    "body": "Després de quatre jornades, Michael Vanthourenhout lidera amb 112 punts. Cameron Mason és segon amb 89 i Tibor del Grosso puja del vuitè al tercer lloc amb 86.",
+    "race": "cup1219M",
+    "people": [
+      "10007155651",
+      "10023574923",
+      "Mtibordelgrosso"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
+    "checked": "2026-12-20",
+    "status": "confirmed"
+  },
+  {
+    "id": "general4F",
+    "date": "2026-12-19",
+    "tag": "Classificacions",
+    "title": "Casasola surt d’Anvers amb 43 punts de marge",
+    "body": "Sara Casasola suma 135 punts en quatre jornades. Lucinda Brand puja del cinquè al segon lloc amb 92, un punt per davant de Manon Bakker.",
+    "race": "cup1219F",
+    "people": [
+      "10010998972",
+      "10006605680",
+      "10009521643"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
+    "checked": "2026-12-20",
+    "status": "confirmed"
+  },
+  {
+    "id": "merlier",
+    "date": "2026-12-18",
+    "race": "x1223M",
+    "tag": "Prèvia",
+    "title": "Merlier tornarà al ciclocròs a Loenhout",
+    "body": "L’organització de l’X²O anuncia Tim Merlier per al 23 de desembre, després de dos anys fora del ciclocròs. Thibau Nys també figura a la prèvia de Loenhout i a la de la vigília a Hofstade.",
+    "people": [
+      "10065004835",
+      "10007155651",
+      "Memielverstrynge",
+      "Mtimerlier"
+    ],
+    "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
+    "checked": "2026-12-20",
     "status": "confirmed"
   }
 ]
