@@ -1,0 +1,177 @@
+[
+  {
+    "id": "gavere26",
+    "date": "2026-12-20",
+    "tag": "Prèvia",
+    "title": "Sant Esteve a Gavere, sisena cita de la Copa",
+    "body": "El dissabte 26 de desembre, Gavere obre el cap de setmana amb les curses d’elit femenina a les 13.40 h i masculina a les 15.10 h, hora de Madrid. Lucinda Brand i Mathieu van der Poel hi van guanyar l’edició passada.",
+    "race": "cup1226M",
+    "people": [],
+    "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/gavere-4",
+    "checked": "2026-12-20",
+    "status": "confirmed"
+  },
+  {
+    "id": "namur27",
+    "date": "2026-12-20",
+    "tag": "Prèvia",
+    "title": "Namur porta la Copa a la Ciutadella",
+    "body": "Diumenge 27 de desembre, la Ciutadella combina pujades fortes, llambordes i trams a contraperalt. La cursa femenina arrenca a les 13.40 h i la masculina a les 15.10 h, hora de Madrid.",
+    "race": "cup1227M",
+    "people": [],
+    "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/namur-7",
+    "checked": "2026-12-20",
+    "status": "confirmed"
+  },
+  {
+    "id": "duel",
+    "date": "2026-12-18",
+    "tag": "Inscripcions",
+    "title": "Van der Poel i Van Aert, inscrits a Anvers",
+    "body": "El campió del món figura amb el dorsal 1 i Van Aert amb el 19. El primer duel del cap de setmana serà a la sorra de Sint-Anna. La inscripció no garanteix la sortida.",
+    "race": "cup1219M",
+    "people": [
+      "MvdP",
+      "WvA"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/591/591.pdf?t=1797330814",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "dunes",
+    "date": "2026-12-18",
+    "tag": "Prèvia",
+    "title": "Brand i Casasola, a la llista de Koksijde",
+    "body": "L’endemà d’Anvers, les dunes de la costa belga acolliran la cinquena jornada. La líder de la Copa, Sara Casasola, i Lucinda Brand figuren a la llista femenina de diumenge.",
+    "race": "cup1220F",
+    "people": [
+      "10006605680",
+      "10010998972"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/593/593.pdf?t=1797337119",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "mundial",
+    "date": "2026-12-18",
+    "tag": "Mundial",
+    "title": "Oostende reparteix els títols elit en dos dies",
+    "body": "El dissabte 30 de gener es disputarà la cursa elit femenina. La masculina tancarà el programa de diumenge 31. L’organització ofereix entrades de dia i de cap de setmana.",
+    "race": "world0129M",
+    "people": [],
+    "url": "https://ostend2027.tickets.flandersclassics.be/selection?language=nl",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "tele",
+    "date": "2026-12-16",
+    "tag": "Televisió",
+    "title": "On veure la doble cita de la Copa del Món",
+    "body": "HBO Max anuncia les dues jornades en directe a Espanya. Les emissions comencen a les 13.30 i les 15.00, deu minuts abans de les sortides. Comprova que el teu pla inclou esports.",
+    "race": "cup1220M",
+    "people": [
+      "WvA",
+      "MvdP"
+    ],
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-16-al-23-de-diciembre",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "glasgow",
+    "date": "2026-12-13",
+    "tag": "Crònica",
+    "title": "Vanthourenhout s’escapa a la segona volta",
+    "body": "El belga va imposar el seu ritme a Kelvingrove Park i va guanyar en solitari. Emiel Verstrynge i Cameron Mason van completar el podi de la tercera prova de la Copa.",
+    "race": "cup1213M",
+    "people": [
+      "10007155651",
+      "Memielverstrynge",
+      "10023574923"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/en/news/michael-vanthourenhout-solos-to-victory-in-glasgow",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "sara",
+    "date": "2026-12-13",
+    "tag": "Crònica",
+    "title": "Casasola encadena Tábor i Glasgow",
+    "body": "La italiana va atacar a la primera volta i va arribar amb 49 segons sobre Brand. Manon Bakker va acabar tercera. Després de tres cites, Casasola acumula 95 punts.",
+    "race": "cup1213F",
+    "people": [
+      "10010998972",
+      "10006605680"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/en/news/two-in-a-row-for-casasola-in-glasgow",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "sp",
+    "date": "2026-12-06",
+    "tag": "Anàlisi",
+    "title": "Wyseure conserva set punts de marge",
+    "body": "Després de Ruddervoorde, Joran Wyseure encapçala el Superprestige amb 65 punts. Kevin Kuhn en suma 58 i Felipe Orts, 56. La pròxima cita és Heusden-Zolder.",
+    "race": "sp1206M",
+    "people": [
+      "10064921777",
+      "10009746763",
+      "10009004715"
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "x",
+    "date": "2026-11-22",
+    "tag": "Crònica",
+    "title": "Nys resol el duel de Beringen",
+    "body": "Witse Meeussen va mantenir la pressió fins al tram final de la cursa del X²O. Thibau Nys es va imposar i Michael Vanthourenhout va completar el podi.",
+    "race": "x1122M",
+    "people": [
+      "10065004835",
+      "10007155651"
+    ],
+    "url": "https://x2otrofee.be/thibau-nys-wint-bloedstollende-be-mine-cross/",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "eu",
+    "date": "2026-11-08",
+    "tag": "Europeu",
+    "title": "Thibau Nys guanya l’Europeu per set segons",
+    "body": "A Zeddam, Nys va aturar el rellotge en 59:37. Joran Wyseure i Niels Vandeputte van completar el podi belga.",
+    "race": "eu1107M",
+    "people": [
+      "10065004835",
+      "10064921777",
+      "10016327609"
+    ],
+    "url": "https://www.uec.ch/resources/2026%20Events/ciclocross/liste/res/69_Results_ME.pdf",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "hulst",
+    "date": "2026-02-01",
+    "tag": "Mundial",
+    "title": "Hulst corona Van der Poel per vuitena vegada",
+    "body": "El neerlandès va deixar enrere Del Grosso i Nys a la segona volta. El dia anterior, Lucinda Brand havia guanyat el seu segon títol elit per davant d’Alvarado i Pieterse.",
+    "race": "",
+    "people": [
+      "MvdP",
+      "10065004835",
+      "10006605680"
+    ],
+    "url": "https://www.uci.org/article/2026-rabobank-uci-cyclo-cross-world-championships-the-dutch-rule-hulst/UJCZ5WJFUrhVYMWwtHr3W",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  }
+]

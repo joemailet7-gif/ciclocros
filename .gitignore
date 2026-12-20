@@ -1,0 +1,16 @@
+local.properties
+.gradle/
+.kotlin/
+build/
+*.log
+*.apk
+*.keystore
+*.jks
+.idea/
+*.png.tmp
+Ciclocros-fonts.zip
+Ciclocros-1.1-fonts.zip
+Ciclocros-1.2-fonts.zip
+Ciclocros-1.3-fonts.zip
+Ciclocros-dissenys.html
+Ciclocros-2.0-fonts.zip

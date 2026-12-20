@@ -1,0 +1,46 @@
+plugins {
+ id 'com.android.application'
+ id 'org.jetbrains.kotlin.android'
+ id 'org.jetbrains.kotlin.plugin.compose'
+ id 'com.google.devtools.ksp'
+}
+android {
+ namespace 'cat.cx'
+ compileSdk 36; buildToolsVersion '35.0.0'
+ defaultConfig {
+  applicationId 'cat.ciclocros.temporada'
+  minSdk 26
+  targetSdk 35
+  versionCode 5
+  versionName '2.0'
+  def repo = project.findProperty('repo') ?: 'joemailet7-gif/ciclocros'
+  assert !repo || repo.matches('[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+')
+  buildConfigField 'String','REPO','"'+repo+'"'
+ }
+ buildFeatures { compose true; buildConfig true }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+ kotlinOptions { jvmTarget='17' }
+ sourceSets.main.assets.srcDir '../data'
+}
+dependencies {
+ implementation 'androidx.activity:activity-compose:1.10.0'
+ implementation 'androidx.compose.material3:material3:1.3.1'
+ implementation 'androidx.compose.material:material-icons-core:1.7.6'
+ implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7'
+ implementation 'androidx.room:room-runtime:2.6.1'
+ ksp 'androidx.room:room-compiler:2.6.1'
+ testImplementation 'junit:junit:4.13.2'
+ testImplementation 'org.json:json:20240303'
+}
+dependencies {
+ implementation platform('androidx.compose:compose-bom:2024.12.01')
+ implementation('com.google.guava:guava:33.3.1-android') { transitive=false }; implementation 'com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava'
+ implementation 'androidx.room:room-ktx:2.6.1'
+ implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.8.7'
+ implementation 'androidx.compose.material:material-icons-extended'
+}
+tasks.withType(Test).configureEach {
+ if (System.getenv('CX_TEST_REPO')) outputs.upToDateWhen { false }
+ inputs.dir(rootProject.file('data'))
+ inputs.file(rootProject.file('import.json'))
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "HulstM",
+    "season": "2025–26",
+    "place": "Hulst",
+    "cat": "M",
+    "podium": [
+      "Mathieu van der Poel",
+      "Tibor Del Grosso",
+      "Thibau Nys"
+    ],
+    "url": "https://www.uci.org/article/2026-rabobank-uci-cyclo-cross-world-championships-the-dutch-rule-hulst/UJCZ5WJFUrhVYMWwtHr3W",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "HulstF",
+    "season": "2025–26",
+    "place": "Hulst",
+    "cat": "F",
+    "podium": [
+      "Lucinda Brand",
+      "Ceylin del Carmen Alvarado",
+      "Puck Pieterse"
+    ],
+    "url": "https://www.uci.org/article/2026-rabobank-uci-cyclo-cross-world-championships-the-dutch-rule-hulst/UJCZ5WJFUrhVYMWwtHr3W",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "LievinM",
+    "season": "2024–25",
+    "place": "Liévin",
+    "cat": "M",
+    "podium": [
+      "Mathieu van der Poel",
+      "Wout van Aert",
+      "Thibau Nys"
+    ],
+    "url": "https://www.uci.org/article/uci-cyclo-cross-world-championships-van-der-poels-magnificent-seventh/14dXDdp6A7eVoMiEs6MvWS",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "LievinF",
+    "season": "2024–25",
+    "place": "Liévin",
+    "cat": "F",
+    "podium": [
+      "Fem van Empel",
+      "Lucinda Brand",
+      "Puck Pieterse"
+    ],
+    "url": "https://fr.uci.org/article/championnats-du-monde-cyclo-cross-uci-van-empel-realise-le-triple/6MmFHH0650FVNVu4Ga995M",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  }
+]
+

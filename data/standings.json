@@ -1,0 +1,5125 @@
+[
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10010592885",
+    "pos": 1,
+    "value": "65 punts",
+    "points": [
+      13,
+      14,
+      9,
+      14,
+      15
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1025F",
+        "pos": 3,
+        "value": "13 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105F",
+        "pos": 2,
+        "value": "27 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 3,
+        "value": "36 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 2,
+        "value": "50 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10015541303",
+    "pos": 2,
+    "value": "65 punts",
+    "points": [
+      14,
+      15,
+      11,
+      12,
+      13
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1025F",
+        "pos": 2,
+        "value": "14 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105F",
+        "pos": 1,
+        "value": "29 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 1,
+        "value": "40 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 1,
+        "value": "52 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10007654694",
+    "pos": 3,
+    "value": "58 punts",
+    "points": [
+      11,
+      13,
+      13,
+      9,
+      12
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1025F",
+        "pos": 5,
+        "value": "11 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105F",
+        "pos": 3,
+        "value": "24 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 2,
+        "value": "37 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 3,
+        "value": "46 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10066772861",
+    "pos": 4,
+    "value": "46 punts",
+    "points": [
+      12,
+      11,
+      10,
+      4,
+      9
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1025F",
+        "pos": 4,
+        "value": "12 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105F",
+        "pos": 4,
+        "value": "23 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 4,
+        "value": "33 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 4,
+        "value": "37 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10009876806",
+    "pos": 5,
+    "value": "41 punts",
+    "points": [
+      6,
+      12,
+      8,
+      5,
+      10
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1025F",
+        "pos": 10,
+        "value": "6 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105F",
+        "pos": 5,
+        "value": "18 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 5,
+        "value": "26 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 6,
+        "value": "31 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10065009885",
+    "pos": 6,
+    "value": "37 punts",
+    "points": [
+      7,
+      8,
+      7,
+      7,
+      8
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1025F",
+        "pos": 9,
+        "value": "7 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105F",
+        "pos": 6,
+        "value": "15 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 6,
+        "value": "22 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 8,
+        "value": "29 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10009521643",
+    "pos": 7,
+    "value": "35 punts",
+    "points": [
+      0,
+      0,
+      15,
+      6,
+      14
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1111F",
+        "pos": 9,
+        "value": "15 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 10,
+        "value": "21 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10023336564",
+    "pos": 8,
+    "value": "33 punts",
+    "points": [
+      0,
+      10,
+      12,
+      11,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1105F",
+        "pos": 9,
+        "value": "10 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 6,
+        "value": "22 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 5,
+        "value": "33 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10006605680",
+    "pos": 9,
+    "value": "30 punts",
+    "points": [
+      15,
+      0,
+      0,
+      15,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1025F",
+        "pos": 1,
+        "value": "15 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105F",
+        "pos": 6,
+        "value": "15 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 9,
+        "value": "15 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 7,
+        "value": "30 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10010998972",
+    "pos": 10,
+    "value": "27 punts",
+    "points": [
+      0,
+      0,
+      14,
+      13,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1111F",
+        "pos": 11,
+        "value": "14 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 9,
+        "value": "27 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10009420704",
+    "pos": 11,
+    "value": "19 punts",
+    "points": [
+      5,
+      9,
+      5,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1025F",
+        "pos": 11,
+        "value": "5 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105F",
+        "pos": 8,
+        "value": "14 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 8,
+        "value": "19 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 11,
+        "value": "19 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10047782887",
+    "pos": 12,
+    "value": "18 punts",
+    "points": [
+      10,
+      0,
+      0,
+      8,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1025F",
+        "pos": 6,
+        "value": "10 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105F",
+        "pos": 9,
+        "value": "10 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 12,
+        "value": "10 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 12,
+        "value": "18 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10008128984",
+    "pos": 13,
+    "value": "12 punts",
+    "points": [
+      9,
+      0,
+      0,
+      3,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1025F",
+        "pos": 7,
+        "value": "9 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105F",
+        "pos": 11,
+        "value": "9 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 13,
+        "value": "9 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 13,
+        "value": "12 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10034998489",
+    "pos": 14,
+    "value": "11 punts",
+    "points": [
+      0,
+      0,
+      0,
+      0,
+      11
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": []
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10059824126",
+    "pos": 15,
+    "value": "10 punts",
+    "points": [
+      0,
+      0,
+      0,
+      10,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1114F",
+        "pos": 14,
+        "value": "10 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10009857305",
+    "pos": 16,
+    "value": "8 punts",
+    "points": [
+      8,
+      0,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1025F",
+        "pos": 8,
+        "value": "8 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105F",
+        "pos": 12,
+        "value": "8 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 14,
+        "value": "8 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 15,
+        "value": "8 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Fanniekmos",
+    "pos": 17,
+    "value": "8 punts",
+    "points": [
+      0,
+      0,
+      0,
+      2,
+      6
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1114F",
+        "pos": 25,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10019552756",
+    "pos": 18,
+    "value": "7 punts",
+    "points": [
+      0,
+      7,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1105F",
+        "pos": 13,
+        "value": "7 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 15,
+        "value": "7 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 16,
+        "value": "7 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10023505811",
+    "pos": 19,
+    "value": "7 punts",
+    "points": [
+      0,
+      3,
+      4,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1105F",
+        "pos": 18,
+        "value": "3 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 15,
+        "value": "7 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 16,
+        "value": "7 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Fmarionnorbertriberolle",
+    "pos": 20,
+    "value": "7 punts",
+    "points": [
+      0,
+      0,
+      0,
+      0,
+      7
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": []
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Fannemarieworst",
+    "pos": 21,
+    "value": "6 punts",
+    "points": [
+      0,
+      6,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1105F",
+        "pos": 14,
+        "value": "6 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 17,
+        "value": "6 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 18,
+        "value": "6 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Fgraceinglis",
+    "pos": 22,
+    "value": "6 punts",
+    "points": [
+      0,
+      0,
+      6,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1111F",
+        "pos": 17,
+        "value": "6 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 18,
+        "value": "6 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Fpucklangenbarg",
+    "pos": 23,
+    "value": "5 punts",
+    "points": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1105F",
+        "pos": 15,
+        "value": "5 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 19,
+        "value": "5 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 20,
+        "value": "5 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Flaurenmolengraaf",
+    "pos": 24,
+    "value": "5 punts",
+    "points": [
+      0,
+      4,
+      1,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1105F",
+        "pos": 16,
+        "value": "4 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 19,
+        "value": "5 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 20,
+        "value": "5 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Fnoimoes",
+    "pos": 25,
+    "value": "5 punts",
+    "points": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": []
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Fmiaaseltine",
+    "pos": 26,
+    "value": "4 punts",
+    "points": [
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1025F",
+        "pos": 12,
+        "value": "4 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105F",
+        "pos": 16,
+        "value": "4 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 21,
+        "value": "4 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 22,
+        "value": "4 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Froxanneporlier",
+    "pos": 27,
+    "value": "4 punts",
+    "points": [
+      0,
+      0,
+      0,
+      0,
+      4
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": []
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Fsannelaurijssen",
+    "pos": 28,
+    "value": "3 punts",
+    "points": [
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1025F",
+        "pos": 13,
+        "value": "3 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105F",
+        "pos": 18,
+        "value": "3 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 22,
+        "value": "3 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 23,
+        "value": "3 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Fcamilledevigne",
+    "pos": 29,
+    "value": "3 punts",
+    "points": [
+      0,
+      0,
+      3,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1111F",
+        "pos": 22,
+        "value": "3 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 23,
+        "value": "3 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Fkionacrabbe",
+    "pos": 30,
+    "value": "3 punts",
+    "points": [
+      2,
+      0,
+      0,
+      0,
+      1
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1025F",
+        "pos": 14,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105F",
+        "pos": 20,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 24,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 25,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Fperrineclauzel",
+    "pos": 31,
+    "value": "3 punts",
+    "points": [
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": []
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Fannakay",
+    "pos": 32,
+    "value": "2 punts",
+    "points": [
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1105F",
+        "pos": 20,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 24,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 25,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Ffemkelenferink",
+    "pos": 33,
+    "value": "2 punts",
+    "points": [
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1111F",
+        "pos": 24,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 25,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Fjanadobbelaere",
+    "pos": 34,
+    "value": "2 punts",
+    "points": [
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": []
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Fxennadebruyckere",
+    "pos": 35,
+    "value": "1 punts",
+    "points": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1025F",
+        "pos": 15,
+        "value": "1 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105F",
+        "pos": 22,
+        "value": "1 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 27,
+        "value": "1 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 29,
+        "value": "1 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "Fjulinedelcommune",
+    "pos": 36,
+    "value": "1 punts",
+    "points": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1105F",
+        "pos": 22,
+        "value": "1 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111F",
+        "pos": 27,
+        "value": "1 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114F",
+        "pos": 29,
+        "value": "1 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "F",
+    "rider": "10065040807",
+    "pos": 37,
+    "value": "1 punts",
+    "points": [
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206F",
+    "history": [
+      {
+        "after": "sp1114F",
+        "pos": 29,
+        "value": "1 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10010998972",
+    "pos": 1,
+    "value": "95 punts",
+    "points": [
+      15,
+      40,
+      40
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 11,
+        "value": "15 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 2,
+        "value": "55 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10034998489",
+    "pos": 2,
+    "value": "70 punts",
+    "points": [
+      40,
+      30,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 1,
+        "value": "40 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 1,
+        "value": "70 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10009521643",
+    "pos": 3,
+    "value": "70 punts",
+    "points": [
+      25,
+      20,
+      25
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 3,
+        "value": "25 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 4,
+        "value": "45 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fzoebackstedt",
+    "pos": 4,
+    "value": "69 punts",
+    "points": [
+      22,
+      25,
+      22
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 4,
+        "value": "22 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 3,
+        "value": "47 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10006605680",
+    "pos": 5,
+    "value": "62 punts",
+    "points": [
+      11,
+      21,
+      30
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 15,
+        "value": "11 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 10,
+        "value": "32 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10009857305",
+    "pos": 6,
+    "value": "59 punts",
+    "points": [
+      21,
+      19,
+      19
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 5,
+        "value": "21 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 6,
+        "value": "40 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10047782887",
+    "pos": 7,
+    "value": "51 punts",
+    "points": [
+      20,
+      18,
+      13
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 6,
+        "value": "20 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 8,
+        "value": "38 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10059824126",
+    "pos": 8,
+    "value": "47 punts",
+    "points": [
+      16,
+      10,
+      21
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 10,
+        "value": "16 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 14,
+        "value": "26 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10066772861",
+    "pos": 9,
+    "value": "47 punts",
+    "points": [
+      12,
+      15,
+      20
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 14,
+        "value": "12 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 12,
+        "value": "27 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fshirinvananrooij",
+    "pos": 10,
+    "value": "44 punts",
+    "points": [
+      13,
+      16,
+      15
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 13,
+        "value": "13 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 11,
+        "value": "29 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10015541303",
+    "pos": 11,
+    "value": "43 punts",
+    "points": [
+      30,
+      13,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 2,
+        "value": "30 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 5,
+        "value": "43 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10023336564",
+    "pos": 12,
+    "value": "42 punts",
+    "points": [
+      19,
+      7,
+      16
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 7,
+        "value": "19 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 13,
+        "value": "26 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10010592885",
+    "pos": 13,
+    "value": "39 punts",
+    "points": [
+      17,
+      22,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 9,
+        "value": "17 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 7,
+        "value": "39 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10065009885",
+    "pos": 14,
+    "value": "37 punts",
+    "points": [
+      14,
+      6,
+      17
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 12,
+        "value": "14 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 15,
+        "value": "20 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fblankavas",
+    "pos": 15,
+    "value": "35 punts",
+    "points": [
+      18,
+      17,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 8,
+        "value": "18 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 9,
+        "value": "35 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10007654694",
+    "pos": 16,
+    "value": "35 punts",
+    "points": [
+      5,
+      12,
+      18
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 21,
+        "value": "5 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 16,
+        "value": "17 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10030539523",
+    "pos": 17,
+    "value": "17 punts",
+    "points": [
+      0,
+      3,
+      14
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1129F",
+        "pos": 28,
+        "value": "3 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fsidneymcgill",
+    "pos": 18,
+    "value": "15 punts",
+    "points": [
+      0,
+      4,
+      11
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1129F",
+        "pos": 26,
+        "value": "4 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fmaecabaca",
+    "pos": 19,
+    "value": "15 punts",
+    "points": [
+      10,
+      5,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 16,
+        "value": "10 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 17,
+        "value": "15 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fviktoriachladonova",
+    "pos": 20,
+    "value": "14 punts",
+    "points": [
+      0,
+      14,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1129F",
+        "pos": 18,
+        "value": "14 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fannemarieworst",
+    "pos": 21,
+    "value": "12 punts",
+    "points": [
+      0,
+      0,
+      12
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fbarborabukovska",
+    "pos": 22,
+    "value": "11 punts",
+    "points": [
+      0,
+      11,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1129F",
+        "pos": 19,
+        "value": "11 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fanniekmos",
+    "pos": 23,
+    "value": "10 punts",
+    "points": [
+      0,
+      0,
+      10
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10009420704",
+    "pos": 24,
+    "value": "10 punts",
+    "points": [
+      3,
+      0,
+      7
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 23,
+        "value": "3 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 29,
+        "value": "3 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fannaflynn",
+    "pos": 25,
+    "value": "9 punts",
+    "points": [
+      0,
+      0,
+      9
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Flisondesprez",
+    "pos": 26,
+    "value": "9 punts",
+    "points": [
+      0,
+      9,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1129F",
+        "pos": 20,
+        "value": "9 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Falyssasarkisov",
+    "pos": 27,
+    "value": "9 punts",
+    "points": [
+      9,
+      0,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 17,
+        "value": "9 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 21,
+        "value": "9 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fgraceinglis",
+    "pos": 28,
+    "value": "8 punts",
+    "points": [
+      0,
+      0,
+      8
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10009876806",
+    "pos": 29,
+    "value": "8 punts",
+    "points": [
+      0,
+      8,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1129F",
+        "pos": 22,
+        "value": "8 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fzelielambert",
+    "pos": 30,
+    "value": "8 punts",
+    "points": [
+      8,
+      0,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 18,
+        "value": "8 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 23,
+        "value": "8 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Flidiacusack",
+    "pos": 31,
+    "value": "7 punts",
+    "points": [
+      7,
+      0,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 19,
+        "value": "7 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 24,
+        "value": "7 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Festherwong",
+    "pos": 32,
+    "value": "6 punts",
+    "points": [
+      0,
+      0,
+      6
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10008128984",
+    "pos": 33,
+    "value": "6 punts",
+    "points": [
+      6,
+      0,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 20,
+        "value": "6 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 25,
+        "value": "6 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10023505811",
+    "pos": 34,
+    "value": "5 punts",
+    "points": [
+      0,
+      0,
+      5
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fhopeinglis",
+    "pos": 35,
+    "value": "4 punts",
+    "points": [
+      0,
+      0,
+      4
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fzuzannakrzystala",
+    "pos": 36,
+    "value": "4 punts",
+    "points": [
+      4,
+      0,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 22,
+        "value": "4 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 27,
+        "value": "4 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fannakay",
+    "pos": 37,
+    "value": "3 punts",
+    "points": [
+      0,
+      0,
+      3
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fadelehurteloup",
+    "pos": 38,
+    "value": "2 punts",
+    "points": [
+      0,
+      0,
+      2
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10011037772",
+    "pos": 39,
+    "value": "2 punts",
+    "points": [
+      0,
+      2,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1129F",
+        "pos": 30,
+        "value": "2 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "10047765309",
+    "pos": 40,
+    "value": "2 punts",
+    "points": [
+      2,
+      0,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 24,
+        "value": "2 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 31,
+        "value": "2 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Fnoimoes",
+    "pos": 41,
+    "value": "1 punts",
+    "points": [
+      0,
+      0,
+      1
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Famandinemuller",
+    "pos": 42,
+    "value": "1 punts",
+    "points": [
+      0,
+      1,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1129F",
+        "pos": 32,
+        "value": "1 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "F",
+    "rider": "Feliskadrbohlavova",
+    "pos": 43,
+    "value": "1 punts",
+    "points": [
+      1,
+      0,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213F",
+    "history": [
+      {
+        "after": "cup1127F",
+        "pos": 25,
+        "value": "1 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129F",
+        "pos": 33,
+        "value": "1 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797169756",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "x",
+    "cat": "F",
+    "rider": "10006605680",
+    "pos": 1,
+    "value": "Líder",
+    "url": "https://starsport.be/nl/news/x2o-badkamers-trofee-be-mine-cross-sara-casasola-soleert-naar-de-zege-in-beringen",
+    "checked": "2026-12-18",
+    "status": "provisional",
+    "after": "x1122F",
+    "history": [
+      {
+        "after": "x1115F",
+        "pos": 1,
+        "value": "Líder",
+        "url": "https://x2otrofee.be/nys-jaagt-in-beringen-op-record-brand-kan-blinde-vlek-opvullen/",
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
+    "league": "x",
+    "cat": "F",
+    "rider": "10010998972",
+    "pos": 2,
+    "value": "+0:41",
+    "url": "https://starsport.be/nl/news/x2o-badkamers-trofee-be-mine-cross-sara-casasola-soleert-naar-de-zege-in-beringen",
+    "checked": "2026-12-18",
+    "status": "provisional",
+    "after": "x1122F",
+    "history": [
+      {
+        "after": "x1115F",
+        "pos": 2,
+        "value": "+1:45",
+        "url": "https://x2otrofee.be/nys-jaagt-in-beringen-op-record-brand-kan-blinde-vlek-opvullen/",
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
+    "league": "x",
+    "cat": "F",
+    "rider": "10007654694",
+    "pos": 3,
+    "value": "+5:44",
+    "url": "https://starsport.be/nl/news/x2o-badkamers-trofee-be-mine-cross-sara-casasola-soleert-naar-de-zege-in-beringen",
+    "checked": "2026-12-18",
+    "status": "provisional",
+    "after": "x1122F",
+    "history": []
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10064921777",
+    "pos": 1,
+    "value": "65 punts",
+    "points": [
+      9,
+      15,
+      14,
+      14,
+      13
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1025M",
+        "pos": 7,
+        "value": "9 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105M",
+        "pos": 2,
+        "value": "24 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 2,
+        "value": "38 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 1,
+        "value": "52 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10009746763",
+    "pos": 2,
+    "value": "58 punts",
+    "points": [
+      11,
+      13,
+      10,
+      10,
+      14
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1025M",
+        "pos": 5,
+        "value": "11 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105M",
+        "pos": 2,
+        "value": "24 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 4,
+        "value": "34 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 2,
+        "value": "44 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10009004715",
+    "pos": 3,
+    "value": "56 punts",
+    "points": [
+      10,
+      9,
+      12,
+      13,
+      12
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1025M",
+        "pos": 6,
+        "value": "10 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105M",
+        "pos": 6,
+        "value": "19 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 5,
+        "value": "31 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 2,
+        "value": "44 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10007155651",
+    "pos": 4,
+    "value": "52 punts",
+    "points": [
+      15,
+      14,
+      8,
+      0,
+      15
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1025M",
+        "pos": 1,
+        "value": "15 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105M",
+        "pos": 1,
+        "value": "29 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 3,
+        "value": "37 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 6,
+        "value": "37 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10016327609",
+    "pos": 5,
+    "value": "41 punts",
+    "points": [
+      13,
+      8,
+      5,
+      15,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1025M",
+        "pos": 3,
+        "value": "13 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105M",
+        "pos": 5,
+        "value": "21 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 6,
+        "value": "26 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 4,
+        "value": "41 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10023574923",
+    "pos": 6,
+    "value": "40 punts",
+    "points": [
+      12,
+      12,
+      15,
+      1,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1025M",
+        "pos": 4,
+        "value": "12 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105M",
+        "pos": 2,
+        "value": "24 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 1,
+        "value": "39 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 5,
+        "value": "40 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10065014333",
+    "pos": 7,
+    "value": "27 punts",
+    "points": [
+      0,
+      11,
+      7,
+      9,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1105M",
+        "pos": 9,
+        "value": "11 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 7,
+        "value": "18 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 7,
+        "value": "27 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10008705833",
+    "pos": 8,
+    "value": "24 punts",
+    "points": [
+      0,
+      0,
+      13,
+      11,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1111M",
+        "pos": 11,
+        "value": "13 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 8,
+        "value": "24 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mvictorvandeputte",
+    "pos": 9,
+    "value": "23 punts",
+    "points": [
+      7,
+      7,
+      2,
+      7,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1025M",
+        "pos": 9,
+        "value": "7 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105M",
+        "pos": 7,
+        "value": "14 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 8,
+        "value": "16 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 9,
+        "value": "23 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10016519484",
+    "pos": 10,
+    "value": "22 punts",
+    "points": [
+      4,
+      4,
+      6,
+      8,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1025M",
+        "pos": 12,
+        "value": "4 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105M",
+        "pos": 11,
+        "value": "8 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 9,
+        "value": "14 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 10,
+        "value": "22 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Myordicorsus",
+    "pos": 11,
+    "value": "22 punts",
+    "points": [
+      0,
+      0,
+      0,
+      12,
+      10
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1114M",
+        "pos": 13,
+        "value": "12 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10023356166",
+    "pos": 12,
+    "value": "15 punts",
+    "points": [
+      0,
+      0,
+      9,
+      6,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1111M",
+        "pos": 15,
+        "value": "9 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 11,
+        "value": "15 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10064931679",
+    "pos": 13,
+    "value": "14 punts",
+    "points": [
+      14,
+      0,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1025M",
+        "pos": 2,
+        "value": "14 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105M",
+        "pos": 7,
+        "value": "14 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 9,
+        "value": "14 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 12,
+        "value": "14 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mclementhorny",
+    "pos": 14,
+    "value": "12 punts",
+    "points": [
+      0,
+      5,
+      0,
+      0,
+      7
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1105M",
+        "pos": 15,
+        "value": "5 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 18,
+        "value": "5 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 20,
+        "value": "5 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mgiellejeune",
+    "pos": 15,
+    "value": "11 punts",
+    "points": [
+      0,
+      0,
+      11,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1111M",
+        "pos": 12,
+        "value": "11 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 14,
+        "value": "11 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mtoonvandebosch",
+    "pos": 16,
+    "value": "11 punts",
+    "points": [
+      0,
+      1,
+      1,
+      0,
+      9
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1105M",
+        "pos": 21,
+        "value": "1 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 23,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 25,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mguusvandeneijnden",
+    "pos": 17,
+    "value": "11 punts",
+    "points": [
+      0,
+      0,
+      0,
+      0,
+      11
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": []
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10016322757",
+    "pos": 18,
+    "value": "10 punts",
+    "points": [
+      0,
+      10,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1105M",
+        "pos": 10,
+        "value": "10 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 13,
+        "value": "10 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 15,
+        "value": "10 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mviktorvandenberghe",
+    "pos": 19,
+    "value": "10 punts",
+    "points": [
+      6,
+      0,
+      4,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1025M",
+        "pos": 10,
+        "value": "6 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105M",
+        "pos": 13,
+        "value": "6 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 13,
+        "value": "10 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 15,
+        "value": "10 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mwoutjanssen",
+    "pos": 20,
+    "value": "9 punts",
+    "points": [
+      0,
+      6,
+      0,
+      3,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1105M",
+        "pos": 13,
+        "value": "6 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 17,
+        "value": "6 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 17,
+        "value": "9 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mlanderloockx",
+    "pos": 21,
+    "value": "8 punts",
+    "points": [
+      8,
+      0,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1025M",
+        "pos": 8,
+        "value": "8 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105M",
+        "pos": 11,
+        "value": "8 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 16,
+        "value": "8 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 18,
+        "value": "8 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mjarnobellens",
+    "pos": 22,
+    "value": "8 punts",
+    "points": [
+      0,
+      3,
+      0,
+      5,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1105M",
+        "pos": 17,
+        "value": "3 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 21,
+        "value": "3 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 18,
+        "value": "8 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mkaydebruyckere",
+    "pos": 23,
+    "value": "8 punts",
+    "points": [
+      0,
+      0,
+      0,
+      0,
+      8
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": []
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mantonferdinande",
+    "pos": 24,
+    "value": "6 punts",
+    "points": [
+      0,
+      0,
+      0,
+      0,
+      6
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": []
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10023108212",
+    "pos": 25,
+    "value": "5 punts",
+    "points": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1025M",
+        "pos": 11,
+        "value": "5 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105M",
+        "pos": 15,
+        "value": "5 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 18,
+        "value": "5 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 20,
+        "value": "5 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mryanlaenen",
+    "pos": 26,
+    "value": "5 punts",
+    "points": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": []
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10016225959",
+    "pos": 27,
+    "value": "4 punts",
+    "points": [
+      1,
+      0,
+      3,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1025M",
+        "pos": 15,
+        "value": "1 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105M",
+        "pos": 21,
+        "value": "1 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 20,
+        "value": "4 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 22,
+        "value": "4 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10006629326",
+    "pos": 28,
+    "value": "4 punts",
+    "points": [
+      0,
+      0,
+      0,
+      4,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1114M",
+        "pos": 22,
+        "value": "4 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mgiannivermeersch",
+    "pos": 29,
+    "value": "4 punts",
+    "points": [
+      0,
+      0,
+      0,
+      0,
+      4
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": []
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mlarsdaelmans",
+    "pos": 30,
+    "value": "3 punts",
+    "points": [
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1025M",
+        "pos": 13,
+        "value": "3 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105M",
+        "pos": 17,
+        "value": "3 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 21,
+        "value": "3 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 24,
+        "value": "3 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Msildebrauwere",
+    "pos": 31,
+    "value": "3 punts",
+    "points": [
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": []
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mstefanoviezzi",
+    "pos": 32,
+    "value": "2 punts",
+    "points": [
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1025M",
+        "pos": 14,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1105M",
+        "pos": 19,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 23,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 25,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "10006912646",
+    "pos": 33,
+    "value": "2 punts",
+    "points": [
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1105M",
+        "pos": 19,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1111M",
+        "pos": 23,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      },
+      {
+        "after": "sp1114M",
+        "pos": 25,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mmatsvandeneynde",
+    "pos": 34,
+    "value": "2 punts",
+    "points": [
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": [
+      {
+        "after": "sp1114M",
+        "pos": 25,
+        "value": "2 punts",
+        "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mugoananie",
+    "pos": 35,
+    "value": "2 punts",
+    "points": [
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": []
+  },
+  {
+    "league": "sp",
+    "cat": "M",
+    "rider": "Mloicvanlaere",
+    "pos": 36,
+    "value": "1 punts",
+    "points": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "sp1206M",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10007155651",
+    "pos": 1,
+    "value": "90 punts",
+    "points": [
+      25,
+      25,
+      40
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 3,
+        "value": "25 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 2,
+        "value": "50 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10065004835",
+    "pos": 2,
+    "value": "80 punts",
+    "points": [
+      40,
+      40,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 1,
+        "value": "40 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 1,
+        "value": "80 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10023574923",
+    "pos": 3,
+    "value": "69 punts",
+    "points": [
+      22,
+      22,
+      25
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 4,
+        "value": "22 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 4,
+        "value": "44 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10064921777",
+    "pos": 4,
+    "value": "66 punts",
+    "points": [
+      15,
+      30,
+      21
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 11,
+        "value": "15 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 3,
+        "value": "45 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10065014333",
+    "pos": 5,
+    "value": "63 punts",
+    "points": [
+      21,
+      20,
+      22
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 5,
+        "value": "21 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 6,
+        "value": "41 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10016322757",
+    "pos": 6,
+    "value": "57 punts",
+    "points": [
+      18,
+      21,
+      18
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 8,
+        "value": "18 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 7,
+        "value": "39 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10064931679",
+    "pos": 7,
+    "value": "57 punts",
+    "points": [
+      19,
+      19,
+      19
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 7,
+        "value": "19 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 8,
+        "value": "38 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Mtibordelgrosso",
+    "pos": 8,
+    "value": "56 punts",
+    "points": [
+      30,
+      11,
+      15
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 2,
+        "value": "30 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 5,
+        "value": "41 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10009746763",
+    "pos": 9,
+    "value": "55 punts",
+    "points": [
+      17,
+      18,
+      20
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 9,
+        "value": "17 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 9,
+        "value": "35 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10008705833",
+    "pos": 10,
+    "value": "47 punts",
+    "points": [
+      13,
+      17,
+      17
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 13,
+        "value": "13 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 10,
+        "value": "30 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10009004715",
+    "pos": 11,
+    "value": "35 punts",
+    "points": [
+      20,
+      3,
+      12
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 6,
+        "value": "20 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 12,
+        "value": "23 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10016519484",
+    "pos": 12,
+    "value": "33 punts",
+    "points": [
+      14,
+      12,
+      7
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 12,
+        "value": "14 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 11,
+        "value": "26 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10023320093",
+    "pos": 13,
+    "value": "31 punts",
+    "points": [
+      6,
+      14,
+      11
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 20,
+        "value": "6 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 13,
+        "value": "20 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Memielverstrynge",
+    "pos": 14,
+    "value": "30 punts",
+    "points": [
+      0,
+      0,
+      30
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Mdavidhaverdings",
+    "pos": 15,
+    "value": "21 punts",
+    "points": [
+      0,
+      7,
+      14
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1129M",
+        "pos": 27,
+        "value": "7 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10016225959",
+    "pos": 16,
+    "value": "21 punts",
+    "points": [
+      0,
+      8,
+      13
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1129M",
+        "pos": 26,
+        "value": "8 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Mmarekkonwa",
+    "pos": 17,
+    "value": "20 punts",
+    "points": [
+      7,
+      13,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 19,
+        "value": "7 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 14,
+        "value": "20 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10023356166",
+    "pos": 18,
+    "value": "18 punts",
+    "points": [
+      2,
+      16,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 24,
+        "value": "2 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 15,
+        "value": "18 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Mjarnobellens",
+    "pos": 19,
+    "value": "18 punts",
+    "points": [
+      0,
+      9,
+      9
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1129M",
+        "pos": 24,
+        "value": "9 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10006912646",
+    "pos": 20,
+    "value": "17 punts",
+    "points": [
+      5,
+      6,
+      6
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 21,
+        "value": "5 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 21,
+        "value": "11 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Mstefanoviezzi",
+    "pos": 21,
+    "value": "16 punts",
+    "points": [
+      0,
+      0,
+      16
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Myordicorsus",
+    "pos": 22,
+    "value": "16 punts",
+    "points": [
+      16,
+      0,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 10,
+        "value": "16 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 16,
+        "value": "16 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10006629326",
+    "pos": 23,
+    "value": "16 punts",
+    "points": [
+      12,
+      4,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 14,
+        "value": "12 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 17,
+        "value": "16 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10007946102",
+    "pos": 24,
+    "value": "15 punts",
+    "points": [
+      0,
+      15,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1129M",
+        "pos": 18,
+        "value": "15 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Mmartingroslambert",
+    "pos": 25,
+    "value": "13 punts",
+    "points": [
+      8,
+      5,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 18,
+        "value": "8 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 19,
+        "value": "13 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10022873085",
+    "pos": 26,
+    "value": "12 punts",
+    "points": [
+      4,
+      0,
+      8
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 22,
+        "value": "4 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 28,
+        "value": "4 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Mguusvandeneijnden",
+    "pos": 27,
+    "value": "11 punts",
+    "points": [
+      11,
+      0,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 15,
+        "value": "11 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 20,
+        "value": "11 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Mviktorvandenberghe",
+    "pos": 28,
+    "value": "10 punts",
+    "points": [
+      0,
+      0,
+      10
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10072513948",
+    "pos": 29,
+    "value": "10 punts",
+    "points": [
+      0,
+      10,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1129M",
+        "pos": 22,
+        "value": "10 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10016327609",
+    "pos": 30,
+    "value": "10 punts",
+    "points": [
+      10,
+      0,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 16,
+        "value": "10 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 23,
+        "value": "10 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Mkrystofbazant",
+    "pos": 31,
+    "value": "9 punts",
+    "points": [
+      9,
+      0,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 17,
+        "value": "9 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 25,
+        "value": "9 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Mvictorvandeputte",
+    "pos": 32,
+    "value": "6 punts",
+    "points": [
+      1,
+      0,
+      5
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 25,
+        "value": "1 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 32,
+        "value": "1 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Mugoananie",
+    "pos": 33,
+    "value": "4 punts",
+    "points": [
+      0,
+      0,
+      4
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Mlukegibson",
+    "pos": 34,
+    "value": "3 punts",
+    "points": [
+      0,
+      0,
+      3
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Marthurvandenboer",
+    "pos": 35,
+    "value": "3 punts",
+    "points": [
+      3,
+      0,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1127M",
+        "pos": 23,
+        "value": "3 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      },
+      {
+        "after": "cup1129M",
+        "pos": 29,
+        "value": "3 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Mdavidrisberg",
+    "pos": 36,
+    "value": "2 punts",
+    "points": [
+      0,
+      0,
+      2
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10034779534",
+    "pos": 37,
+    "value": "2 punts",
+    "points": [
+      0,
+      2,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1129M",
+        "pos": 30,
+        "value": "2 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "Mmielstorms",
+    "pos": 38,
+    "value": "1 punts",
+    "points": [
+      0,
+      0,
+      1
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": []
+  },
+  {
+    "league": "cup",
+    "cat": "M",
+    "rider": "10048529282",
+    "pos": 39,
+    "value": "1 punts",
+    "points": [
+      0,
+      1,
+      0
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "after": "cup1213M",
+    "history": [
+      {
+        "after": "cup1129M",
+        "pos": 31,
+        "value": "1 punts",
+        "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797175884",
+        "status": "provisional"
+      }
+    ]
+  },
+  {
+    "league": "x",
+    "cat": "M",
+    "rider": "10065004835",
+    "pos": 1,
+    "value": "Líder",
+    "url": "https://www.circusdaily.com/nl/wielrennen/thibau-nys-boekt-opnieuw-een-overwinning-het-veldrijden-deze-keer-beringen-13929",
+    "checked": "2026-12-18",
+    "status": "provisional",
+    "after": "x1122M",
+    "history": [
+      {
+        "after": "x1115M",
+        "pos": 1,
+        "value": "Líder",
+        "url": "https://x2otrofee.be/nys-jaagt-in-beringen-op-record-brand-kan-blinde-vlek-opvullen/",
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
+    "league": "x",
+    "cat": "M",
+    "rider": "10007155651",
+    "pos": 2,
+    "value": "+0:15",
+    "url": "https://www.circusdaily.com/nl/wielrennen/thibau-nys-boekt-opnieuw-een-overwinning-het-veldrijden-deze-keer-beringen-13929",
+    "checked": "2026-12-18",
+    "status": "provisional",
+    "after": "x1122M",
+    "history": [
+      {
+        "after": "x1115M",
+        "pos": 2,
+        "value": "+0:07",
+        "url": "https://x2otrofee.be/nys-jaagt-in-beringen-op-record-brand-kan-blinde-vlek-opvullen/",
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
+    "league": "x",
+    "cat": "M",
+    "rider": "10016322757",
+    "pos": 3,
+    "value": "+1:03",
+    "url": "https://www.circusdaily.com/nl/wielrennen/thibau-nys-boekt-opnieuw-een-overwinning-het-veldrijden-deze-keer-beringen-13929",
+    "checked": "2026-12-18",
+    "status": "provisional",
+    "after": "x1122M",
+    "history": []
+  }
+]

@@ -1,0 +1,108 @@
+[
+  {
+    "id": "cup1219",
+    "terrain": "Sorra de la platja de Sint-Anna",
+    "previous": "2025 · Mathieu van der Poel i Lucinda Brand",
+    "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/antwerpen-2",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup1220",
+    "terrain": "Dunes de sorra de Koksijde",
+    "previous": "2025 · Mathieu van der Poel i Lucinda Brand",
+    "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/koksijde-3",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup1226",
+    "terrain": "Circuit exigent de Gavere",
+    "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/gavere-4",
+    "checked": "2026-12-20",
+    "status": "confirmed",
+    "previous": "2025 · Mathieu van der Poel i Lucinda Brand"
+  },
+  {
+    "id": "cup1227",
+    "terrain": "Ciutadella · llambordes, pendents i trams a contraperalt",
+    "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/namur-7",
+    "checked": "2026-12-20",
+    "status": "confirmed",
+    "previous": "2025 · Mathieu van der Poel i Lucinda Brand"
+  },
+  {
+    "id": "cup1229",
+    "terrain": "Retorn de la prova francesa a la Copa del Món",
+    "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/besancon-2",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup0103",
+    "terrain": "La baixada del Kuil",
+    "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/zonhoven-4",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup0117",
+    "terrain": "Sorra i terreny mediterrani",
+    "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/benidorm-4",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup0123",
+    "terrain": "Nou traçat al voltant del pont Mira",
+    "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/hamme",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup0124",
+    "terrain": "Final de la Copa del Món",
+    "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/hoogerheide-6",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "world0129",
+    "terrain": "Hipòdrom Wellington i platja d’Oostende",
+    "url": "https://www.flandersclassics.be/nl/nieuws/strijd-om-regenboogtrui-van-uci-wereldkampioen-veldrijden-in-2027-op-wellington-hippodroom-en-strand-van-oostende",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup1213",
+    "terrain": "Kelvingrove Park",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/500/500.pdf?t=1797169733",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "lap": "2,8 km"
+  },
+  {
+    "id": "cup1127",
+    "terrain": "Ostrava",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/488/488.pdf?t=1795803823",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "lap": "2,6 km"
+  },
+  {
+    "id": "cup1129",
+    "terrain": "Tábor",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/498/498.pdf?t=1795957577",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "lap": "3,2 km"
+  },
+  {
+    "id": "eu1107",
+    "terrain": "Zeddam",
+    "url": "https://www.uec.ch/resources/2026%20Events/ciclocross/liste/res/64_Results_WE.pdf",
+    "checked": "2026-12-18",
+    "status": "confirmed",
+    "lap": "3 km"
+  }
+]

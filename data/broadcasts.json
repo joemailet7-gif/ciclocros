@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cup1219F",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "13:30",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-16-al-23-de-diciembre",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup1219M",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "15:00",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-16-al-23-de-diciembre",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup1220F",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "13:30",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-16-al-23-de-diciembre",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup1220M",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "15:00",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-16-al-23-de-diciembre",
+    "checked": "2026-12-18",
+    "status": "confirmed"
+  }
+]
