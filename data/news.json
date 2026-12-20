@@ -1,19 +1,69 @@
 [
   {
+    "id": "koksijdem",
+    "date": "2026-12-20",
+    "tag": "Resultats",
+    "title": "Van der Poel guanya a Koksijde i completa el doblet",
+    "body": "Mathieu van der Poel ha tornat a guanyar després del triomf d’ahir a Anvers. Ha completat la cursa en 1 h 1 min 12 s. Wout van Aert ha estat segon a 49 segons i Joran Wyseure, tercer a 1 min 3 s. És la sisena victòria de Van der Poel a Koksijde.",
+    "race": "cup1220M",
+    "people": [
+      "MvdP",
+      "WvA",
+      "10064921777"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/en/news/back-to-back-victories-for-van-der-poel-in-koksijde",
+    "checked": "2026-12-20",
+    "status": "confirmed"
+  },
+  {
     "id": "koksijdef",
     "date": "2026-12-20",
     "tag": "Resultats",
     "title": "Casasola completa el doblet a la sorra de Koksijde",
-    "body": "Sara Casasola ha guanyat en 46 min 13 s. Ceylin del Carmen Alvarado ha acabat a 41 segons i Lucinda Brand, a 43. És la quarta victòria consecutiva de la italiana a la Copa. El resum oficial recull el podi. La general disponible encara correspon a Anvers.",
+    "body": "Sara Casasola ha guanyat en 46 min 13 s. Ceylin del Carmen Alvarado ha acabat a 41 segons i Lucinda Brand, a 43. És la quarta victòria consecutiva de la italiana a la Copa. És la primera italiana que guanya aquesta prova de la Copa del Món.",
     "race": "cup1220F",
     "people": [
       "10010998972",
       "10009857305",
       "10006605680"
     ],
-    "url": "https://www.ucicyclocrossworldcup.com/en/results",
+    "url": "https://www.ucicyclocrossworldcup.com/en/news/dominant-casasola-also-conquers-the-sands-of-koksijde",
     "checked": "2026-12-20",
     "status": "confirmed"
+  },
+  {
+    "id": "general5M",
+    "date": "2026-12-20",
+    "tag": "Classificacions",
+    "title": "Vanthourenhout manté el lideratge després de Koksijde",
+    "body": "Michael Vanthourenhout és vuitè a Koksijde i suma 130 punts. Cameron Mason en té 109. Tibor del Grosso i Joran Wyseure empaten a 108. Els dos segons llocs de Del Grosso desfan l’empat. General provisional calculada amb l’acta d’Anvers i els 25 primers llocs de Koksijde.",
+    "race": "cup1220M",
+    "people": [
+      "10007155651",
+      "10023574923",
+      "Mtibordelgrosso",
+      "10064921777"
+    ],
+    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
+    "checked": "2026-12-20",
+    "status": "provisional"
+  },
+  {
+    "id": "general5F",
+    "date": "2026-12-20",
+    "tag": "Classificacions",
+    "title": "Casasola amplia l’avantatge a 58 punts",
+    "body": "Sara Casasola arriba als 175 punts. Lucinda Brand és segona amb 117 i Manon Bakker, tercera amb 112, un punt per davant de Ceylin del Carmen Alvarado. General provisional calculada amb l’acta d’Anvers i els 25 primers llocs de Koksijde.",
+    "race": "cup1220F",
+    "people": [
+      "10010998972",
+      "10006605680",
+      "10009521643",
+      "10009857305"
+    ],
+    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
+    "checked": "2026-12-20",
+    "status": "provisional"
   },
   {
     "id": "anversm",
