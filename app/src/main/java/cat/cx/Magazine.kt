@@ -44,6 +44,7 @@ fun flag(code:String)=countryFlags[code]?.map{String(Character.toChars(127397+it
   Column(Modifier.padding(15.dp)){
    Text(n.s("tag").uppercase()+"    /    "+n.date.format(fmt),color=MaterialTheme.colorScheme.primary,fontSize=12.sp,fontWeight=FontWeight.Bold)
    Text(n.s("title"),fontWeight=FontWeight.Black,fontSize=19.sp,lineHeight=23.sp)
+   if(n.imageCredit()!=null)DataPhoto(n,preview=true)
    Text(n.s("body"),maxLines=2,overflow=androidx.compose.ui.text.style.TextOverflow.Ellipsis,fontSize=14.sp,lineHeight=19.sp,color=MaterialTheme.colorScheme.onSurfaceVariant)
   }
  }

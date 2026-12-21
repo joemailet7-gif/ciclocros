@@ -87,9 +87,7 @@ val sprintLight=lightColorScheme(
    if(res!=null){
     Text(res.mark(),Modifier.widthIn(min=36.dp),fontWeight=FontWeight.Black,fontSize=19.sp,color=if(res.optInt("pos") in 1..3)colors.primary else colors.onSurfaceVariant)
    }else{
-    Box(Modifier.size(38.dp).background(colors.surfaceVariant,CircleShape),contentAlignment=Alignment.Center){
-     Text(p.s("name").take(1)+p.s("name").substringAfterLast(" ").take(1),color=colors.primary,fontWeight=FontWeight.Bold,fontSize=13.sp)
-    }
+    RiderAvatar(p)
     Spacer(Modifier.width(10.dp))
    }
    Column(Modifier.weight(1f)){

@@ -165,7 +165,7 @@ private fun place(n:Int,f:Boolean)=when{
      }
      if(club||chart)Box(inset.background(paper,RoundedCornerShape(16.dp)).padding(horizontal=20.dp,vertical=12.dp)){stats(accent)}
     }
-    item{Column(inset){Photo(key)}}
+    item{Column(inset){DataPhoto(p)}}
     item{heading("Classificacions generals")}
     item{
      Column(inset.background(paper,RoundedCornerShape(16.dp)).padding(horizontal=12.dp)){

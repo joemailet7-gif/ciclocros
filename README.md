@@ -1,5 +1,21 @@
 # Ciclocròs 2026–27
 
+## Versió 2.2
+
+L’app comprova les revisions de GitHub cada cop que entra en primer pla, igual que la 2.1. Si no hi ha connexió, conserva les dades i els favorits locals.
+
+Les fitxes de corredors i les notícies poden incorporar fotografies externes mitjançant URL HTTPS directes. Les imatges es carreguen de manera asíncrona quan són visibles, es guarden temporalment a la memòria i mostren una alternativa si no es poden obrir; la imatge no forma part del paquet de dades. Els servidors externs reben les peticions d'imatge del dispositiu.
+
+A `data/riders.json` i `data/news.json` els camps següents són opcionals i no canvien l’esquema 1:
+
+- `imageUrl`: URL HTTPS directa a una imatge (preferiblement una miniatura estàtica JPEG/PNG/WebP de menys de 4 MB, sense redireccions).
+- `imageSource`: URL HTTPS de la pàgina de la fotografia o font que acredita els drets de reutilització.
+- `imageAuthor`: atribució de l’autoria.
+- `imageLicense`: nom de la llicència o permís explícit de reutilització.
+- `imageLicenseUrl`: enllaç HTTPS de la llicència, quan correspongui.
+
+Calen els quatre primers camps perquè l’app mostri la fotografia remota; una referència incorrecta o absent no impedeix importar les altres dades. Verifica la identitat del corredor, l'origen, l'autor i els drets. Prioritza Wikimedia Commons i les fonts amb permís explícit de reutilització; no extreguis imatges indiscriminadament de les notícies.
+
 ## Versió 2.1
 
 La portada incorpora la primera il·lustració Sprint en PNG transparent. La data té prioritat a les notícies d’inici i la categoria escollida desempata les del mateix dia.

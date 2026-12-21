@@ -195,7 +195,7 @@ fun Row.mark()=if(optInt("pos")==0)"DNF" else s("pos")+"."
     if(article!=null){
      note(article.s("tag")+" · "+article.date.format(fmt))
      title(article.s("title"))
-     item{Column{Photo(article.id)}}
+     item{Column{DataPhoto(article)}}
      note(article.s("body"))
      item{Source(article)}
      val related=s.races[article.s("race")]
