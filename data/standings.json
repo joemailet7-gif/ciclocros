@@ -1418,9 +1418,9 @@
     "rider": "10006605680",
     "pos": 1,
     "value": "Líder",
-    "url": "https://starsport.be/nl/news/x2o-badkamers-trofee-be-mine-cross-sara-casasola-soleert-naar-de-zege-in-beringen",
-    "checked": "2026-12-18",
-    "status": "provisional",
+    "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "x1122F",
     "history": [
       {
@@ -1438,9 +1438,9 @@
     "rider": "10010998972",
     "pos": 2,
     "value": "+0:41",
-    "url": "https://starsport.be/nl/news/x2o-badkamers-trofee-be-mine-cross-sara-casasola-soleert-naar-de-zege-in-beringen",
-    "checked": "2026-12-18",
-    "status": "provisional",
+    "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "x1122F",
     "history": [
       {
@@ -2812,9 +2812,9 @@
     "rider": "10065004835",
     "pos": 1,
     "value": "Líder",
-    "url": "https://www.circusdaily.com/nl/wielrennen/thibau-nys-boekt-opnieuw-een-overwinning-het-veldrijden-deze-keer-beringen-13929",
-    "checked": "2026-12-18",
-    "status": "provisional",
+    "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "x1122M",
     "history": [
       {
@@ -2832,9 +2832,9 @@
     "rider": "10007155651",
     "pos": 2,
     "value": "+0:15",
-    "url": "https://www.circusdaily.com/nl/wielrennen/thibau-nys-boekt-opnieuw-een-overwinning-het-veldrijden-deze-keer-beringen-13929",
-    "checked": "2026-12-18",
-    "status": "provisional",
+    "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "x1122M",
     "history": [
       {
@@ -2852,9 +2852,9 @@
     "rider": "10016322757",
     "pos": 3,
     "value": "+1:03",
-    "url": "https://www.circusdaily.com/nl/wielrennen/thibau-nys-boekt-opnieuw-een-overwinning-het-veldrijden-deze-keer-beringen-13929",
-    "checked": "2026-12-18",
-    "status": "provisional",
+    "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "x1122M",
     "history": []
   },
@@ -2871,9 +2871,9 @@
     ],
     "pos": 1,
     "value": "130 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -2907,8 +2907,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -2923,9 +2922,9 @@
     ],
     "pos": 2,
     "value": "109 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -2959,8 +2958,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -2975,9 +2973,9 @@
     ],
     "pos": 3,
     "value": "108 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3011,8 +3009,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3027,9 +3024,9 @@
     ],
     "pos": 4,
     "value": "108 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3063,8 +3060,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3079,9 +3075,9 @@
     ],
     "pos": 5,
     "value": "99 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3115,8 +3111,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3131,9 +3126,9 @@
     ],
     "pos": 6,
     "value": "97 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3167,8 +3162,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3183,9 +3177,9 @@
     ],
     "pos": 7,
     "value": "87 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3219,8 +3213,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3235,9 +3228,9 @@
     ],
     "pos": 8,
     "value": "84 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3271,8 +3264,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3287,9 +3279,9 @@
     ],
     "pos": 9,
     "value": "80 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3301,8 +3293,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3317,9 +3308,9 @@
     ],
     "pos": 10,
     "value": "80 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3353,8 +3344,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3369,9 +3359,9 @@
     ],
     "pos": 11,
     "value": "70 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3405,8 +3395,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3421,9 +3410,9 @@
     ],
     "pos": 12,
     "value": "57 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3457,8 +3446,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3473,9 +3461,9 @@
     ],
     "pos": 13,
     "value": "55 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3487,8 +3475,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3503,9 +3490,9 @@
     ],
     "pos": 14,
     "value": "53 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3539,8 +3526,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3555,9 +3541,9 @@
     ],
     "pos": 15,
     "value": "49 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3577,8 +3563,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3593,9 +3578,9 @@
     ],
     "pos": 16,
     "value": "48 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3629,8 +3614,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3645,9 +3629,9 @@
     ],
     "pos": 17,
     "value": "38 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3674,8 +3658,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3690,9 +3673,9 @@
     ],
     "pos": 18,
     "value": "38 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3719,8 +3702,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3735,9 +3717,9 @@
     ],
     "pos": 19,
     "value": "34 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3771,8 +3753,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3787,9 +3768,9 @@
     ],
     "pos": 20,
     "value": "28 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3823,8 +3804,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3839,9 +3819,9 @@
     ],
     "pos": 21,
     "value": "27 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3853,8 +3833,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3869,9 +3848,9 @@
     ],
     "pos": 22,
     "value": "27 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3905,8 +3884,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3921,9 +3899,9 @@
     ],
     "pos": 23,
     "value": "22 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -3950,8 +3928,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -3966,9 +3943,9 @@
     ],
     "pos": 24,
     "value": "21 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4002,8 +3979,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4018,9 +3994,9 @@
     ],
     "pos": 25,
     "value": "19 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4032,8 +4008,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4048,9 +4023,9 @@
     ],
     "pos": 26,
     "value": "18 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4084,8 +4059,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4100,9 +4074,9 @@
     ],
     "pos": 27,
     "value": "16 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4122,8 +4096,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4138,9 +4111,9 @@
     ],
     "pos": 28,
     "value": "16 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4174,8 +4147,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4190,9 +4162,9 @@
     ],
     "pos": 29,
     "value": "15 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4219,8 +4191,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4235,9 +4206,9 @@
     ],
     "pos": 30,
     "value": "13 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4271,8 +4242,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4287,9 +4257,9 @@
     ],
     "pos": 31,
     "value": "11 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4301,8 +4271,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4317,9 +4286,9 @@
     ],
     "pos": 32,
     "value": "11 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4353,8 +4322,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4369,9 +4337,9 @@
     ],
     "pos": 33,
     "value": "11 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4405,8 +4373,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4421,9 +4388,9 @@
     ],
     "pos": 34,
     "value": "10 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4443,8 +4410,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4459,9 +4425,9 @@
     ],
     "pos": 35,
     "value": "10 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4488,8 +4454,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4504,9 +4469,9 @@
     ],
     "pos": 36,
     "value": "10 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4540,8 +4505,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4556,9 +4520,9 @@
     ],
     "pos": 37,
     "value": "6 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4592,8 +4556,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4608,9 +4571,9 @@
     ],
     "pos": 38,
     "value": "5 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4637,8 +4600,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4653,9 +4615,9 @@
     ],
     "pos": 39,
     "value": "4 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4675,8 +4637,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4691,13 +4652,12 @@
     ],
     "pos": 40,
     "value": "3 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4712,9 +4672,9 @@
     ],
     "pos": 41,
     "value": "3 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4734,8 +4694,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4750,9 +4709,9 @@
     ],
     "pos": 42,
     "value": "3 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4786,8 +4745,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4802,13 +4760,12 @@
     ],
     "pos": 43,
     "value": "2 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4823,9 +4780,9 @@
     ],
     "pos": 44,
     "value": "2 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4845,8 +4802,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4861,13 +4817,12 @@
     ],
     "pos": 45,
     "value": "1 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4882,9 +4837,9 @@
     ],
     "pos": 46,
     "value": "1 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4904,8 +4859,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4920,9 +4874,9 @@
     ],
     "pos": 47,
     "value": "1 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220M",
     "history": [
       {
@@ -4949,8 +4903,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315"
   },
   {
     "league": "cup",
@@ -4965,9 +4918,9 @@
     ],
     "pos": 1,
     "value": "175 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5001,8 +4954,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5017,9 +4969,9 @@
     ],
     "pos": 2,
     "value": "117 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5053,8 +5005,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5069,9 +5020,9 @@
     ],
     "pos": 3,
     "value": "112 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5105,8 +5056,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5121,9 +5071,9 @@
     ],
     "pos": 4,
     "value": "111 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5157,8 +5107,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5173,9 +5122,9 @@
     ],
     "pos": 5,
     "value": "106 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5209,8 +5158,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5225,9 +5173,9 @@
     ],
     "pos": 6,
     "value": "98 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5261,8 +5209,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5277,9 +5224,9 @@
     ],
     "pos": 7,
     "value": "91 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5313,8 +5260,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5329,9 +5275,9 @@
     ],
     "pos": 8,
     "value": "80 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5365,8 +5311,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5381,9 +5326,9 @@
     ],
     "pos": 9,
     "value": "79 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5417,8 +5362,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5433,9 +5377,9 @@
     ],
     "pos": 10,
     "value": "77 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5469,8 +5413,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5485,9 +5428,9 @@
     ],
     "pos": 11,
     "value": "76 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5521,8 +5464,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5537,9 +5479,9 @@
     ],
     "pos": 12,
     "value": "66 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5573,8 +5515,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5589,9 +5530,9 @@
     ],
     "pos": 13,
     "value": "62 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5625,8 +5566,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5641,9 +5581,9 @@
     ],
     "pos": 14,
     "value": "53 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5677,8 +5617,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5693,9 +5632,9 @@
     ],
     "pos": 15,
     "value": "42 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5729,8 +5668,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5745,9 +5683,9 @@
     ],
     "pos": 16,
     "value": "38 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5781,8 +5719,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5797,9 +5734,9 @@
     ],
     "pos": 17,
     "value": "36 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5826,8 +5763,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5842,9 +5778,9 @@
     ],
     "pos": 18,
     "value": "29 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5871,8 +5807,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5887,9 +5822,9 @@
     ],
     "pos": 19,
     "value": "25 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5916,8 +5851,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5932,9 +5866,9 @@
     ],
     "pos": 20,
     "value": "24 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5961,8 +5895,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -5977,9 +5910,9 @@
     ],
     "pos": 21,
     "value": "24 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -5999,8 +5932,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6015,9 +5947,9 @@
     ],
     "pos": 22,
     "value": "18 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6051,8 +5983,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6067,9 +5998,9 @@
     ],
     "pos": 23,
     "value": "17 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6081,8 +6012,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6097,9 +6027,9 @@
     ],
     "pos": 24,
     "value": "16 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6111,8 +6041,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6127,9 +6056,9 @@
     ],
     "pos": 25,
     "value": "15 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6156,8 +6085,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6172,9 +6100,9 @@
     ],
     "pos": 26,
     "value": "15 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6201,8 +6129,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6217,9 +6144,9 @@
     ],
     "pos": 27,
     "value": "15 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6253,8 +6180,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6269,9 +6195,9 @@
     ],
     "pos": 28,
     "value": "13 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6305,8 +6231,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6321,9 +6246,9 @@
     ],
     "pos": 29,
     "value": "13 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6357,8 +6282,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6373,13 +6297,12 @@
     ],
     "pos": 30,
     "value": "10 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6394,9 +6317,9 @@
     ],
     "pos": 31,
     "value": "10 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6416,8 +6339,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6432,9 +6354,9 @@
     ],
     "pos": 32,
     "value": "9 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6454,8 +6376,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6470,13 +6391,12 @@
     ],
     "pos": 33,
     "value": "8 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6491,9 +6411,9 @@
     ],
     "pos": 34,
     "value": "8 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6513,8 +6433,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6529,9 +6448,9 @@
     ],
     "pos": 35,
     "value": "7 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6565,8 +6484,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6581,9 +6499,9 @@
     ],
     "pos": 36,
     "value": "6 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6603,8 +6521,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6619,9 +6536,9 @@
     ],
     "pos": 37,
     "value": "6 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6655,8 +6572,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6671,9 +6587,9 @@
     ],
     "pos": 38,
     "value": "5 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6693,8 +6609,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6709,9 +6624,9 @@
     ],
     "pos": 39,
     "value": "5 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6738,8 +6653,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6754,9 +6668,9 @@
     ],
     "pos": 40,
     "value": "4 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6776,8 +6690,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6792,9 +6705,9 @@
     ],
     "pos": 41,
     "value": "4 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6828,8 +6741,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6844,9 +6756,9 @@
     ],
     "pos": 42,
     "value": "3 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6858,8 +6770,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6874,9 +6785,9 @@
     ],
     "pos": 43,
     "value": "3 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6896,8 +6807,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6912,9 +6822,9 @@
     ],
     "pos": 44,
     "value": "3 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6941,8 +6851,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6957,9 +6866,9 @@
     ],
     "pos": 45,
     "value": "2 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -6979,8 +6888,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -6995,9 +6903,9 @@
     ],
     "pos": 46,
     "value": "2 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -7031,8 +6939,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -7047,9 +6954,9 @@
     ],
     "pos": 47,
     "value": "1 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -7069,8 +6976,7 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   },
   {
     "league": "cup",
@@ -7085,9 +6991,9 @@
     ],
     "pos": 48,
     "value": "1 punts",
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
     "after": "cup1220F",
     "history": [
       {
@@ -7121,7 +7027,6 @@
         "status": "confirmed"
       }
     ],
-    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
-    "calculation": "Punts d’Anvers més el barem de la Copa del Món per als 25 primers de Koksijde. Desempat per millors posicions puntuables i resultat més recent."
+    "previousStandingsUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771"
   }
 ]

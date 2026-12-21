@@ -1,10 +1,52 @@
 [
   {
+    "id": "zolder25",
+    "date": "2026-12-21",
+    "tag": "Prèvia",
+    "title": "El Superprestige competeix el dia de Nadal a Zolder",
+    "body": "Foto d’arxiu: Tibor Del Grosso. El 25 de desembre arriba la sisena jornada a l’entorn del circuit automobilístic de Zolder. Les categories d’elit tenen sortida a les 13.40 h (femenina) i a les 15.10 h (masculina). L’any passat hi van guanyar Amandine Fouquenet i Tibor Del Grosso.",
+    "race": "sp1225M",
+    "people": [
+      "10066772861",
+      "Mtibordelgrosso"
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/kalender/2026-2027/heusden-zolder",
+    "checked": "2026-12-21",
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Li%C3%A9vin_2025_Tibor_Del_Grosso_podium.jpg/500px-Li%C3%A9vin_2025_Tibor_Del_Grosso_podium.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Li%C3%A9vin_2025_Tibor_Del_Grosso_podium.jpg",
+    "imageAuthor": "MFonzatti",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "hofstade22",
+    "date": "2026-12-21",
+    "tag": "Prèvia",
+    "title": "Thibau Nys defensa el lideratge a Hofstade",
+    "body": "Foto d’arxiu: Thibau Nys. Demà torna l’X²O amb la quarta jornada. Nys arriba amb 15 segons de marge sobre Vanthourenhout; Brand lidera la femenina amb 41 segons sobre Casasola. Sven Nys participarà a la Turbo Cross d’exhibició després de les curses d’elit.",
+    "race": "x1222M",
+    "people": [
+      "10065004835",
+      "10007155651",
+      "10006605680",
+      "10010998972"
+    ],
+    "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
+    "checked": "2026-12-21",
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Thibau_Nys_D%C3%BCbendorf_2020.jpg/500px-Thibau_Nys_D%C3%BCbendorf_2020.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Thibau_Nys_D%C3%BCbendorf_2020.jpg",
+    "imageAuthor": "Andrés DPascuas",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
     "id": "koksijdem",
     "date": "2026-12-20",
     "tag": "Resultats",
     "title": "Van der Poel guanya a Koksijde i completa el doblet",
-    "body": "Mathieu van der Poel ha tornat a guanyar després del triomf d’ahir a Anvers. Ha completat la cursa en 1 h 1 min 12 s. Wout van Aert ha estat segon a 49 segons i Joran Wyseure, tercer a 1 min 3 s. És la sisena victòria de Van der Poel a Koksijde.",
+    "body": "Foto d’arxiu: Mathieu van der Poel. Mathieu van der Poel ha tornat a guanyar després del triomf d’ahir a Anvers. Ha completat la cursa en 1 h 1 min 12 s. Wout van Aert ha estat segon a 49 segons i Joran Wyseure, tercer a 1 min 3 s. És la sisena victòria de Van der Poel a Koksijde.",
     "race": "cup1220M",
     "people": [
       "MvdP",
@@ -13,14 +55,19 @@
     ],
     "url": "https://www.ucicyclocrossworldcup.com/en/news/back-to-back-victories-for-van-der-poel-in-koksijde",
     "checked": "2026-12-20",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Mathieu_van_der_Poel_%2824397231172%29.jpg/500px-Mathieu_van_der_Poel_%2824397231172%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mathieu_van_der_Poel_(24397231172).jpg",
+    "imageAuthor": "Flowizm ...",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   {
     "id": "koksijdef",
     "date": "2026-12-20",
     "tag": "Resultats",
     "title": "Casasola completa el doblet a la sorra de Koksijde",
-    "body": "Sara Casasola ha guanyat en 46 min 13 s. Ceylin del Carmen Alvarado ha acabat a 41 segons i Lucinda Brand, a 43. És la quarta victòria consecutiva de la italiana a la Copa. És la primera italiana que guanya aquesta prova de la Copa del Món.",
+    "body": "Foto d’arxiu: Alvarado i Casasola a Maasmechelen, gener de 2026. Sara Casasola ha guanyat en 46 min 13 s. Ceylin del Carmen Alvarado ha acabat a 41 segons i Lucinda Brand, a 43. És la quarta victòria consecutiva de la italiana a la Copa. És la primera italiana que guanya aquesta prova de la Copa del Món.",
     "race": "cup1220F",
     "people": [
       "10010998972",
@@ -29,14 +76,19 @@
     ],
     "url": "https://www.ucicyclocrossworldcup.com/en/news/dominant-casasola-also-conquers-the-sands-of-koksijde",
     "checked": "2026-12-20",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2026_Cyclocross_Maasmechelen_women_Alvarado_Casasola.jpg/500px-2026_Cyclocross_Maasmechelen_women_Alvarado_Casasola.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Alvarado_Casasola.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "general5M",
     "date": "2026-12-20",
     "tag": "Classificacions",
     "title": "Vanthourenhout manté el lideratge després de Koksijde",
-    "body": "Michael Vanthourenhout és vuitè a Koksijde i suma 130 punts. Cameron Mason en té 109. Tibor del Grosso i Joran Wyseure empaten a 108. Els dos segons llocs de Del Grosso desfan l’empat. General provisional calculada amb l’acta d’Anvers i els 25 primers llocs de Koksijde.",
+    "body": "Foto d’arxiu: Michael Vanthourenhout. Michael Vanthourenhout, vuitè a Koksijde, conserva el lideratge amb 130 punts. Cameron Mason (109) és segon. Tibor Del Grosso i Joran Wyseure empaten amb 108 punts; Del Grosso és tercer segons l’acta oficial.",
     "race": "cup1220M",
     "people": [
       "10007155651",
@@ -44,16 +96,21 @@
       "Mtibordelgrosso",
       "10064921777"
     ],
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional"
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
+    "checked": "2026-12-21",
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/053_michael_vanthourenhout_%2821452993963%29.jpg/500px-053_michael_vanthourenhout_%2821452993963%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:053_michael_vanthourenhout_(21452993963).jpg",
+    "imageAuthor": "filip bossuyt from Kortrijk, Belgium",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   {
     "id": "general5F",
     "date": "2026-12-20",
     "tag": "Classificacions",
     "title": "Casasola amplia l’avantatge a 58 punts",
-    "body": "Sara Casasola arriba als 175 punts. Lucinda Brand és segona amb 117 i Manon Bakker, tercera amb 112, un punt per davant de Ceylin del Carmen Alvarado. General provisional calculada amb l’acta d’Anvers i els 25 primers llocs de Koksijde.",
+    "body": "Foto d’arxiu: Sara Casasola. La classificació oficial confirma Sara Casasola amb 175 punts, Lucinda Brand amb 117 i Manon Bakker amb 112, un punt per davant de Ceylin del Carmen Alvarado.",
     "race": "cup1220F",
     "people": [
       "10010998972",
@@ -61,16 +118,21 @@
       "10009521643",
       "10009857305"
     ],
-    "url": "https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-koksijde-we-2026/resultaat/",
-    "checked": "2026-12-20",
-    "status": "provisional"
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797843962",
+    "checked": "2026-12-21",
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg/500px-2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "anversm",
     "date": "2026-12-19",
     "tag": "Resultats",
     "title": "Van der Poel guanya a Anvers amb més d’un minut de marge",
-    "body": "Mathieu van der Poel ha cobert els 23,19 km en 56 min 2 s. Tibor del Grosso ha arribat a 1 min 33 s i Wout van Aert ha completat el podi quatre segons després. Michael Vanthourenhout ha estat quart.",
+    "body": "Foto d’arxiu: Mathieu van der Poel. Mathieu van der Poel ha cobert els 23,19 km en 56 min 2 s. Tibor del Grosso ha arribat a 1 min 33 s i Wout van Aert ha completat el podi quatre segons després. Michael Vanthourenhout ha estat quart.",
     "race": "cup1219M",
     "people": [
       "MvdP",
@@ -80,14 +142,19 @@
     ],
     "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
     "checked": "2026-12-20",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Mathieu_van_der_Poel_%2824397231172%29.jpg/500px-Mathieu_van_der_Poel_%2824397231172%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mathieu_van_der_Poel_(24397231172).jpg",
+    "imageAuthor": "Flowizm ...",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   {
     "id": "anversf",
     "date": "2026-12-19",
     "tag": "Resultats",
     "title": "Casasola supera Brand a la platja de Sint-Anna",
-    "body": "Sara Casasola ha guanyat a Anvers en 48 min 22 s, amb 22 segons sobre Lucinda Brand. Shirin van Anrooij ha estat tercera. La prova ha tingut cinc voltes de 3,3 km més el tram de sortida.",
+    "body": "Foto d’arxiu: Sara Casasola. Sara Casasola ha guanyat a Anvers en 48 min 22 s, amb 22 segons sobre Lucinda Brand. Shirin van Anrooij ha estat tercera. La prova ha tingut cinc voltes de 3,3 km més el tram de sortida.",
     "race": "cup1219F",
     "people": [
       "10010998972",
@@ -96,38 +163,53 @@
     ],
     "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
     "checked": "2026-12-20",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg/500px-2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "gavere26",
     "date": "2026-12-20",
     "tag": "Prèvia",
     "title": "Sant Esteve a Gavere, sisena cita de la Copa",
-    "body": "El dissabte 26 de desembre, Gavere obre el cap de setmana amb les curses d’elit femenina a les 13.40 h i masculina a les 15.10 h, hora de Madrid. Lucinda Brand i Mathieu van der Poel hi van guanyar l’edició passada.",
+    "body": "Foto d’arxiu: Lucinda Brand. El dissabte 26 de desembre, Gavere obre el cap de setmana amb les curses d’elit femenina a les 13.40 h i masculina a les 15.10 h, hora de Madrid. Lucinda Brand i Mathieu van der Poel hi van guanyar l’edició passada.",
     "race": "cup1226M",
     "people": [],
     "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/gavere-4",
     "checked": "2026-12-20",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Lucinda_Brand_%282020%29.jpg/500px-Lucinda_Brand_%282020%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Lucinda_Brand_(2020).jpg",
+    "imageAuthor": "Joost Pauwels",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   {
     "id": "namur27",
     "date": "2026-12-20",
     "tag": "Prèvia",
     "title": "Namur porta la Copa a la Ciutadella",
-    "body": "Diumenge 27 de desembre, la Ciutadella combina pujades fortes, llambordes i trams a contraperalt. La cursa femenina arrenca a les 13.40 h i la masculina a les 15.10 h, hora de Madrid.",
+    "body": "Foto d’arxiu: sortida femenina de l’Europeu de Namur 2022. Diumenge 27 de desembre, la Ciutadella combina pujades fortes, llambordes i trams a contraperalt. La cursa femenina arrenca a les 13.40 h i la masculina a les 15.10 h, hora de Madrid.",
     "race": "cup1227M",
     "people": [],
     "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/namur-7",
     "checked": "2026-12-20",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2022_EK_Namur_WE_00_start.jpg/500px-2022_EK_Namur_WE_00_start.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2022_EK_Namur_WE_00_start.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "duel",
     "date": "2026-12-18",
     "tag": "Inscripcions",
     "title": "Van der Poel i Van Aert, inscrits a Anvers",
-    "body": "El campió del món figura amb el dorsal 1 i Van Aert amb el 19. El primer duel del cap de setmana serà a la sorra de Sint-Anna. La inscripció no garanteix la sortida.",
+    "body": "Foto d’arxiu: Mathieu van der Poel. El campió del món figura amb el dorsal 1 i Van Aert amb el 19. El primer duel del cap de setmana serà a la sorra de Sint-Anna. La inscripció no garanteix la sortida.",
     "race": "cup1219M",
     "people": [
       "MvdP",
@@ -135,14 +217,19 @@
     ],
     "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/591/591.pdf?t=1797330814",
     "checked": "2026-12-18",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Mathieu_van_der_Poel_%2824397231172%29.jpg/500px-Mathieu_van_der_Poel_%2824397231172%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mathieu_van_der_Poel_(24397231172).jpg",
+    "imageAuthor": "Flowizm ...",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   {
     "id": "dunes",
     "date": "2026-12-18",
     "tag": "Prèvia",
     "title": "Brand i Casasola, a la llista de Koksijde",
-    "body": "L’endemà d’Anvers, les dunes de la costa belga acolliran la cinquena jornada. La líder de la Copa, Sara Casasola, i Lucinda Brand figuren a la llista femenina de diumenge.",
+    "body": "Imatge il·lustrativa de la zona de Koksijde. L’endemà d’Anvers, les dunes de la costa belga acolliran la cinquena jornada. La líder de la Copa, Sara Casasola, i Lucinda Brand figuren a la llista femenina de diumenge.",
     "race": "cup1220F",
     "people": [
       "10006605680",
@@ -150,7 +237,12 @@
     ],
     "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/593/593.pdf?t=1797337119",
     "checked": "2026-12-18",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Koksijde_Schipgatduinen.jpg/500px-Koksijde_Schipgatduinen.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Koksijde_Schipgatduinen.jpg",
+    "imageAuthor": "Marc Ryckaert (MJJR)",
+    "imageLicense": "CC BY 2.5",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.5"
   },
   {
     "id": "mundial",
@@ -169,7 +261,7 @@
     "date": "2026-12-16",
     "tag": "Televisió",
     "title": "On veure la doble cita de la Copa del Món",
-    "body": "HBO Max anuncia les dues jornades en directe a Espanya. Les emissions comencen a les 13.30 i les 15.00, deu minuts abans de les sortides. Comprova que el teu pla inclou esports.",
+    "body": "Foto d’arxiu: Wout van Aert. HBO Max anuncia les dues jornades en directe a Espanya. Les emissions comencen a les 13.30 i les 15.00, deu minuts abans de les sortides. Comprova que el teu pla inclou esports.",
     "race": "cup1220M",
     "people": [
       "WvA",
@@ -177,14 +269,19 @@
     ],
     "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-16-al-23-de-diciembre",
     "checked": "2026-12-18",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Wout_Van_Aert_%2824505479255%29.jpg/500px-Wout_Van_Aert_%2824505479255%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Wout_Van_Aert_(24505479255).jpg",
+    "imageAuthor": "Flowizm ...",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   {
     "id": "glasgow",
     "date": "2026-12-13",
     "tag": "Crònica",
     "title": "Vanthourenhout s’escapa a la segona volta",
-    "body": "El belga va imposar el seu ritme a Kelvingrove Park i va guanyar en solitari. Emiel Verstrynge i Cameron Mason van completar el podi de la tercera prova de la Copa.",
+    "body": "Foto d’arxiu: Michael Vanthourenhout. El belga va imposar el seu ritme a Kelvingrove Park i va guanyar en solitari. Emiel Verstrynge i Cameron Mason van completar el podi de la tercera prova de la Copa.",
     "race": "cup1213M",
     "people": [
       "10007155651",
@@ -193,14 +290,19 @@
     ],
     "url": "https://www.ucicyclocrossworldcup.com/en/news/michael-vanthourenhout-solos-to-victory-in-glasgow",
     "checked": "2026-12-18",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/053_michael_vanthourenhout_%2821452993963%29.jpg/500px-053_michael_vanthourenhout_%2821452993963%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:053_michael_vanthourenhout_(21452993963).jpg",
+    "imageAuthor": "filip bossuyt from Kortrijk, Belgium",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   {
     "id": "sara",
     "date": "2026-12-13",
     "tag": "Crònica",
     "title": "Casasola encadena Tábor i Glasgow",
-    "body": "La italiana va atacar a la primera volta i va arribar amb 49 segons sobre Brand. Manon Bakker va acabar tercera. Després de tres cites, Casasola acumula 95 punts.",
+    "body": "Foto d’arxiu: Sara Casasola. La italiana va atacar a la primera volta i va arribar amb 49 segons sobre Brand. Manon Bakker va acabar tercera. Després de tres cites, Casasola acumula 95 punts.",
     "race": "cup1213F",
     "people": [
       "10010998972",
@@ -208,14 +310,19 @@
     ],
     "url": "https://www.ucicyclocrossworldcup.com/en/news/two-in-a-row-for-casasola-in-glasgow",
     "checked": "2026-12-18",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg/500px-2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "sp",
     "date": "2026-12-06",
     "tag": "Anàlisi",
     "title": "Wyseure conserva set punts de marge",
-    "body": "Després de Ruddervoorde, Joran Wyseure encapçala el Superprestige amb 65 punts. Kevin Kuhn en suma 58 i Felipe Orts, 56. La pròxima cita és Heusden-Zolder.",
+    "body": "Foto d’arxiu: Joran Wyseure. Després de Ruddervoorde, Joran Wyseure encapçala el Superprestige amb 65 punts. Kevin Kuhn en suma 58 i Felipe Orts, 56. La pròxima cita és Heusden-Zolder.",
     "race": "sp1206M",
     "people": [
       "10064921777",
@@ -224,14 +331,19 @@
     ],
     "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
     "checked": "2026-12-18",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Cyclocross_Troyes_2023_ME_016_%28cropped%29.jpg/500px-Cyclocross_Troyes_2023_ME_016_%28cropped%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Cyclocross_Troyes_2023_ME_016_(cropped).jpg",
+    "imageAuthor": "Rz98",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "x",
     "date": "2026-11-22",
     "tag": "Crònica",
     "title": "Nys resol el duel de Beringen",
-    "body": "Witse Meeussen va mantenir la pressió fins al tram final de la cursa del X²O. Thibau Nys es va imposar i Michael Vanthourenhout va completar el podi.",
+    "body": "Foto d’arxiu: Thibau Nys. Witse Meeussen va mantenir la pressió fins al tram final de la cursa del X²O. Thibau Nys es va imposar i Michael Vanthourenhout va completar el podi.",
     "race": "x1122M",
     "people": [
       "10065004835",
@@ -239,14 +351,19 @@
     ],
     "url": "https://x2otrofee.be/thibau-nys-wint-bloedstollende-be-mine-cross/",
     "checked": "2026-12-18",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Thibau_Nys_D%C3%BCbendorf_2020.jpg/500px-Thibau_Nys_D%C3%BCbendorf_2020.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Thibau_Nys_D%C3%BCbendorf_2020.jpg",
+    "imageAuthor": "Andrés DPascuas",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   {
     "id": "eu",
     "date": "2026-11-08",
     "tag": "Europeu",
     "title": "Thibau Nys guanya l’Europeu per set segons",
-    "body": "A Zeddam, Nys va aturar el rellotge en 59:37. Joran Wyseure i Niels Vandeputte van completar el podi belga.",
+    "body": "Foto d’arxiu: Thibau Nys. A Zeddam, Nys va aturar el rellotge en 59:37. Joran Wyseure i Niels Vandeputte van completar el podi belga.",
     "race": "eu1107M",
     "people": [
       "10065004835",
@@ -255,14 +372,19 @@
     ],
     "url": "https://www.uec.ch/resources/2026%20Events/ciclocross/liste/res/69_Results_ME.pdf",
     "checked": "2026-12-18",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Thibau_Nys_D%C3%BCbendorf_2020.jpg/500px-Thibau_Nys_D%C3%BCbendorf_2020.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Thibau_Nys_D%C3%BCbendorf_2020.jpg",
+    "imageAuthor": "Andrés DPascuas",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   {
     "id": "hulst",
     "date": "2026-02-01",
     "tag": "Mundial",
     "title": "Hulst corona Van der Poel per vuitena vegada",
-    "body": "El neerlandès va deixar enrere Del Grosso i Nys a la segona volta. El dia anterior, Lucinda Brand havia guanyat el seu segon títol elit per davant d’Alvarado i Pieterse.",
+    "body": "Foto d’arxiu: Mathieu van der Poel. El neerlandès va deixar enrere Del Grosso i Nys a la segona volta. El dia anterior, Lucinda Brand havia guanyat el seu segon títol elit per davant d’Alvarado i Pieterse.",
     "race": "",
     "people": [
       "MvdP",
@@ -271,14 +393,19 @@
     ],
     "url": "https://www.uci.org/article/2026-rabobank-uci-cyclo-cross-world-championships-the-dutch-rule-hulst/UJCZ5WJFUrhVYMWwtHr3W",
     "checked": "2026-12-18",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Mathieu_van_der_Poel_%2824397231172%29.jpg/500px-Mathieu_van_der_Poel_%2824397231172%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mathieu_van_der_Poel_(24397231172).jpg",
+    "imageAuthor": "Flowizm ...",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   {
     "id": "general4M",
     "date": "2026-12-19",
     "tag": "Classificacions",
     "title": "Vanthourenhout amplia el marge a la Copa",
-    "body": "Després de quatre jornades, Michael Vanthourenhout lidera amb 112 punts. Cameron Mason és segon amb 89 i Tibor del Grosso puja del vuitè al tercer lloc amb 86.",
+    "body": "Foto d’arxiu: Michael Vanthourenhout. Després de quatre jornades, Michael Vanthourenhout lidera amb 112 punts. Cameron Mason és segon amb 89 i Tibor del Grosso puja del vuitè al tercer lloc amb 86.",
     "race": "cup1219M",
     "people": [
       "10007155651",
@@ -287,14 +414,19 @@
     ],
     "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797695315",
     "checked": "2026-12-20",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/053_michael_vanthourenhout_%2821452993963%29.jpg/500px-053_michael_vanthourenhout_%2821452993963%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:053_michael_vanthourenhout_(21452993963).jpg",
+    "imageAuthor": "filip bossuyt from Kortrijk, Belgium",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   {
     "id": "general4F",
     "date": "2026-12-19",
     "tag": "Classificacions",
     "title": "Casasola surt d’Anvers amb 43 punts de marge",
-    "body": "Sara Casasola suma 135 punts en quatre jornades. Lucinda Brand puja del cinquè al segon lloc amb 92, un punt per davant de Manon Bakker.",
+    "body": "Foto d’arxiu: Sara Casasola. Sara Casasola suma 135 punts en quatre jornades. Lucinda Brand puja del cinquè al segon lloc amb 92, un punt per davant de Manon Bakker.",
     "race": "cup1219F",
     "people": [
       "10010998972",
@@ -303,7 +435,12 @@
     ],
     "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1797688771",
     "checked": "2026-12-20",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg/500px-2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "merlier",
@@ -311,7 +448,7 @@
     "race": "x1223M",
     "tag": "Prèvia",
     "title": "Merlier tornarà al ciclocròs a Loenhout",
-    "body": "L’organització de l’X²O anuncia Tim Merlier per al 23 de desembre, després de dos anys fora del ciclocròs. Thibau Nys també figura a la prèvia de Loenhout i a la de la vigília a Hofstade.",
+    "body": "Foto d’arxiu: Tim Merlier. L’organització de l’X²O anuncia Tim Merlier per al 23 de desembre, després de dos anys fora del ciclocròs. Thibau Nys també figura a la prèvia de Loenhout i a la de la vigília a Hofstade.",
     "people": [
       "10065004835",
       "10007155651",
@@ -320,6 +457,11 @@
     ],
     "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
     "checked": "2026-12-20",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Tim-merlier-1360879728.jpg/500px-Tim-merlier-1360879728.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Tim-merlier-1360879728.jpg",
+    "imageAuthor": "Ivan Dillen",
+    "imageLicense": "CC BY 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0"
   }
 ]
