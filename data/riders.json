@@ -67,7 +67,12 @@
     "status": "confirmed",
     "team": "DE CEUSTER BOUWKRANEN",
     "birth": "1993-01-23",
-    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/96afb52b-f210-11f1-bd5d-0050569301fd/1796628848"
+    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/96afb52b-f210-11f1-bd5d-0050569301fd/1796628848",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2026_Cyclocross_Maasmechelen_women_Denise_Betsema_1.jpg/500px-2026_Cyclocross_Maasmechelen_women_Denise_Betsema_1.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Denise_Betsema_1.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "10009521643",
@@ -79,7 +84,12 @@
     "status": "confirmed",
     "birth": "1999-07-15",
     "birthUrl": "https://www.superprestigecyclocross.be/nl/files/96afb52b-f210-11f1-bd5d-0050569301fd/1796628848",
-    "team": "VELOSPORT VELUWE"
+    "team": "VELOSPORT VELUWE",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2026_Cyclocross_Maasmechelen_women_Manon_Bakker.jpg/500px-2026_Cyclocross_Maasmechelen_women_Manon_Bakker.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Manon_Bakker.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "10047782887",
@@ -407,7 +417,12 @@
     "status": "confirmed",
     "team": "HEIZOMAT - CUBE",
     "birth": "1996-02-11",
-    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/e9c27316-e043-11f1-bd5d-0050569301fd/1794671771"
+    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/e9c27316-e043-11f1-bd5d-0050569301fd/1794671771",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Cyclocross_Troyes_2023_ME_002.jpg/500px-Cyclocross_Troyes_2023_ME_002.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Cyclocross_Troyes_2023_ME_002.jpg",
+    "imageAuthor": "Rz98",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "10009746763",
@@ -3750,5 +3765,243 @@
     "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/593/593.pdf?t=1797337119",
     "checked": "2026-12-20",
     "status": "confirmed"
+  },
+  {
+    "id": "10007945189",
+    "name": "Quinten Hermans",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "PINARELLO-Q36.5 PRO CYCLING TEAM"
+  },
+  {
+    "id": "10065005542",
+    "name": "Ward Huybs",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "RONDE VAN VLAAMS-BRABANT VZW"
+  },
+  {
+    "id": "10075473458",
+    "name": "Corentin Lequet",
+    "nation": "FRA",
+    "cat": "M",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "ACT CYCLING APE"
+  },
+  {
+    "id": "10009347346",
+    "name": "Yelle Leaerts",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "VAN MOSSEL HEIST CYCLING TEAM"
+  },
+  {
+    "id": "10064969065",
+    "name": "Jonas Mertens",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "T&T MTB RACING TEAM"
+  },
+  {
+    "id": "10135679944",
+    "name": "Erik Willy Werner",
+    "nation": "GER",
+    "cat": "M",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "RADUNION HALLE"
+  },
+  {
+    "id": "10065058890",
+    "name": "Milan Lenaers",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "VZW WP DE MOLENSPURTERS MEULEBEKE"
+  },
+  {
+    "id": "10064771732",
+    "name": "Pete Matthews",
+    "nation": "GBR",
+    "cat": "M",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "TEAM HUP"
+  },
+  {
+    "id": "10023442052",
+    "name": "Jelmer Bassa",
+    "nation": "NED",
+    "cat": "M",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "RC JAN VAN ARCKEL"
+  },
+  {
+    "id": "10004858367",
+    "name": "Kévin Blanpain",
+    "nation": "FRA",
+    "cat": "M",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "CC CAMBRAI"
+  },
+  {
+    "id": "10127163445",
+    "name": "William Lezard",
+    "nation": "GBR",
+    "cat": "M",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "MAGSPEED RACING"
+  },
+  {
+    "id": "10021324321",
+    "name": "Yuta Okayama",
+    "nation": "JPN",
+    "cat": "M",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "OLANDA BASE/WATERSLEY"
+  },
+  {
+    "id": "10022713946",
+    "name": "Larissa Hartog",
+    "nation": "NED",
+    "cat": "F",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed"
+  },
+  {
+    "id": "10020779606",
+    "name": "Kasuga Watabe",
+    "nation": "JPN",
+    "cat": "F",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "LIV RACING JAPAN"
+  },
+  {
+    "id": "10061143023",
+    "name": "Rianne Nieuwenhuis",
+    "nation": "NED",
+    "cat": "F",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "CC PAVÉ 76"
+  },
+  {
+    "id": "10065219144",
+    "name": "Liese Geuens",
+    "nation": "BEL",
+    "cat": "F",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "FIETSSERVICE-MONDRAKER TEAM"
+  },
+  {
+    "id": "10009112526",
+    "name": "Meg De Bruyne",
+    "nation": "BEL",
+    "cat": "F",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "SUPER HELP - EVIL EYE"
+  },
+  {
+    "id": "10031321583",
+    "name": "Nadia Casasola",
+    "nation": "ITA",
+    "cat": "F",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "VELO CLUB SAN VENDEMIANO"
+  },
+  {
+    "id": "10014850983",
+    "name": "Tine Rombouts",
+    "nation": "BEL",
+    "cat": "F",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "INDIVIDUEEL"
+  },
+  {
+    "id": "10077030209",
+    "name": "Faustine Villar Thiery",
+    "nation": "FRA",
+    "cat": "F",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "ETOILE CYCLISTE CHATEAU THIERRY"
+  },
+  {
+    "id": "10114581636",
+    "name": "Flavie Landrin Zebert",
+    "nation": "FRA",
+    "cat": "F",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "VÉLO CLUB COMMUNAUTÉ HETTANGE"
+  },
+  {
+    "id": "10065232985",
+    "name": "Melanie Lemmens",
+    "nation": "BEL",
+    "cat": "F",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "ACROG-TORMANS"
+  },
+  {
+    "id": "10051132320",
+    "name": "Honor Elliott",
+    "nation": "GBR",
+    "cat": "F",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed"
+  },
+  {
+    "id": "10109635848",
+    "name": "Larissa Rossner",
+    "nation": "SUI",
+    "cat": "F",
+    "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "team": "VC ESCHENBACH"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 9,
-  "changes": "21/12/2026 · Actes oficials de Koksijde: 139 resultats i 95 files de generals confirmades; diferències en voltes, dues prèvies i fotos verificades per URL de 14 ciclistes i 22 notícies.",
+  "version": 10,
+  "changes": "22/12/2026 · Hofstade: 106 resultats oficials, llistes de sortida i 3 notícies; 3 fotos de corredors noves. Generals pendents de renovació oficial.",
   "calendar": [
     {
       "id": "cup1127",
@@ -1020,17 +1020,87 @@
       "cat": "F",
       "date": "2026-12-22",
       "url": "https://plagecross.be/programma/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "status": "confirmed",
       "time": "13:45",
       "entries": [
-        "10010998972",
         "10006605680",
         "10009857305",
+        "10009521643",
+        "10047782887",
+        "10023336564",
+        "10007654694",
+        "10030539523",
+        "10065009885",
+        "10009420704",
+        "Famandinemuller",
+        "10029177580",
+        "Fgiorgiapellizotti",
+        "10047765309",
+        "Flisondesprez",
+        "Felizabethgunsalus",
         "Fannemarieworst",
-        "10009521643"
+        "Fnadjaheigl",
+        "Frebekkaestermann",
+        "10008128984",
+        "Felisaferri",
+        "10022713946",
+        "Fadelehurteloup",
+        "Freginabruchner",
+        "10065040807",
+        "Fnicoleazzetti",
+        "Fperrineclauzel",
+        "10036382660",
+        "Fantoninabialek",
+        "10061143023",
+        "Fzitapeeters",
+        "10059824126",
+        "Fjinsepeeters",
+        "10020779606",
+        "Ftomkewindelband",
+        "10065219144",
+        "Flaradefour",
+        "Fmirarigotxiolartekoetxea",
+        "Filariatambosco",
+        "Fanaismorichon",
+        "Fbeatricefontana",
+        "Fannakay",
+        "Fhankavikova",
+        "Fnahiaaranaquintanilla",
+        "Famyperryman",
+        "Fgaiasantin",
+        "Fjulemarkl",
+        "Fjulinedelcommune",
+        "10114581636",
+        "Femilyshields",
+        "Felenavanderveken",
+        "Fsarasonnemans",
+        "Fsiobhankelly",
+        "Fdianasteffenhagen",
+        "Fcarmelasolaresgonzalez",
+        "10065232985",
+        "Froxanneporlier",
+        "Fnettecoppens",
+        "Fidaullstrand",
+        "10077030209",
+        "Falicecolling",
+        "Fmajajozkowicz",
+        "10031321583",
+        "Fjanadobbelaere",
+        "Fnynkemoen",
+        "Ffemkelenferink",
+        "Flaraliehner",
+        "10109635848",
+        "10014850983",
+        "10009112526",
+        "Frebeccawoodvine",
+        "Fmeadowwillems",
+        "Ftessazwaenepoel",
+        "Fsterrehendrickx",
+        "10051132320",
+        "Femilydecuyper"
       ],
-      "entryUrl": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/"
+      "entryUrl": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf"
     },
     {
       "id": "x1222M",
@@ -1038,16 +1108,59 @@
       "cat": "M",
       "date": "2026-12-22",
       "url": "https://plagecross.be/programma/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "status": "confirmed",
       "time": "15:00",
       "entries": [
         "10065004835",
         "10007155651",
-        "10016327609",
-        "10023574923"
+        "10016322757",
+        "10008705833",
+        "10023574923",
+        "10065014333",
+        "10016519484",
+        "10023356166",
+        "10064931679",
+        "10006912646",
+        "Mdavidhaverdings",
+        "Mtylerclark",
+        "Mtoonvandebosch",
+        "10007946102",
+        "10011230055",
+        "Mwoutjanssen",
+        "Mvictorvandeputte",
+        "Mjulesvankempen",
+        "Mclementhorny",
+        "Mkenaydemoyer",
+        "Mantonferdinande",
+        "Mjarnobellens",
+        "Mkaydebruyckere",
+        "10036400848",
+        "10046134190",
+        "10065005542",
+        "Marnebaers",
+        "Mfrederickjunge",
+        "10036592525",
+        "10021324321",
+        "10075473458",
+        "Mmarkfagnan",
+        "Mnickklijn",
+        "Marthursoontjens",
+        "Mmilandenys",
+        "Mgiannivermeersch",
+        "10007945189",
+        "Mmilesgevaert",
+        "10135679944",
+        "Mthomasverheyen",
+        "10064771732",
+        "10009347346",
+        "10127163445",
+        "10023442052",
+        "10004858367",
+        "10065058890",
+        "10064969065"
       ],
-      "entryUrl": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/"
+      "entryUrl": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf"
     },
     {
       "id": "x1223F",
@@ -1249,7 +1362,12 @@
       "status": "confirmed",
       "team": "DE CEUSTER BOUWKRANEN",
       "birth": "1993-01-23",
-      "birthUrl": "https://www.superprestigecyclocross.be/nl/files/96afb52b-f210-11f1-bd5d-0050569301fd/1796628848"
+      "birthUrl": "https://www.superprestigecyclocross.be/nl/files/96afb52b-f210-11f1-bd5d-0050569301fd/1796628848",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2026_Cyclocross_Maasmechelen_women_Denise_Betsema_1.jpg/500px-2026_Cyclocross_Maasmechelen_women_Denise_Betsema_1.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Denise_Betsema_1.jpg",
+      "imageAuthor": "Hoebele",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "10009521643",
@@ -1261,7 +1379,12 @@
       "status": "confirmed",
       "birth": "1999-07-15",
       "birthUrl": "https://www.superprestigecyclocross.be/nl/files/96afb52b-f210-11f1-bd5d-0050569301fd/1796628848",
-      "team": "VELOSPORT VELUWE"
+      "team": "VELOSPORT VELUWE",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2026_Cyclocross_Maasmechelen_women_Manon_Bakker.jpg/500px-2026_Cyclocross_Maasmechelen_women_Manon_Bakker.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Manon_Bakker.jpg",
+      "imageAuthor": "Hoebele",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "10047782887",
@@ -1589,7 +1712,12 @@
       "status": "confirmed",
       "team": "HEIZOMAT - CUBE",
       "birth": "1996-02-11",
-      "birthUrl": "https://www.superprestigecyclocross.be/nl/files/e9c27316-e043-11f1-bd5d-0050569301fd/1794671771"
+      "birthUrl": "https://www.superprestigecyclocross.be/nl/files/e9c27316-e043-11f1-bd5d-0050569301fd/1794671771",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Cyclocross_Troyes_2023_ME_002.jpg/500px-Cyclocross_Troyes_2023_ME_002.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cyclocross_Troyes_2023_ME_002.jpg",
+      "imageAuthor": "Rz98",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "10009746763",
@@ -4932,6 +5060,244 @@
       "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/593/593.pdf?t=1797337119",
       "checked": "2026-12-20",
       "status": "confirmed"
+    },
+    {
+      "id": "10007945189",
+      "name": "Quinten Hermans",
+      "nation": "BEL",
+      "cat": "M",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "PINARELLO-Q36.5 PRO CYCLING TEAM"
+    },
+    {
+      "id": "10065005542",
+      "name": "Ward Huybs",
+      "nation": "BEL",
+      "cat": "M",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "RONDE VAN VLAAMS-BRABANT VZW"
+    },
+    {
+      "id": "10075473458",
+      "name": "Corentin Lequet",
+      "nation": "FRA",
+      "cat": "M",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "ACT CYCLING APE"
+    },
+    {
+      "id": "10009347346",
+      "name": "Yelle Leaerts",
+      "nation": "BEL",
+      "cat": "M",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "VAN MOSSEL HEIST CYCLING TEAM"
+    },
+    {
+      "id": "10064969065",
+      "name": "Jonas Mertens",
+      "nation": "BEL",
+      "cat": "M",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "T&T MTB RACING TEAM"
+    },
+    {
+      "id": "10135679944",
+      "name": "Erik Willy Werner",
+      "nation": "GER",
+      "cat": "M",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "RADUNION HALLE"
+    },
+    {
+      "id": "10065058890",
+      "name": "Milan Lenaers",
+      "nation": "BEL",
+      "cat": "M",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "VZW WP DE MOLENSPURTERS MEULEBEKE"
+    },
+    {
+      "id": "10064771732",
+      "name": "Pete Matthews",
+      "nation": "GBR",
+      "cat": "M",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "TEAM HUP"
+    },
+    {
+      "id": "10023442052",
+      "name": "Jelmer Bassa",
+      "nation": "NED",
+      "cat": "M",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "RC JAN VAN ARCKEL"
+    },
+    {
+      "id": "10004858367",
+      "name": "Kévin Blanpain",
+      "nation": "FRA",
+      "cat": "M",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "CC CAMBRAI"
+    },
+    {
+      "id": "10127163445",
+      "name": "William Lezard",
+      "nation": "GBR",
+      "cat": "M",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "MAGSPEED RACING"
+    },
+    {
+      "id": "10021324321",
+      "name": "Yuta Okayama",
+      "nation": "JPN",
+      "cat": "M",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Mannen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "OLANDA BASE/WATERSLEY"
+    },
+    {
+      "id": "10022713946",
+      "name": "Larissa Hartog",
+      "nation": "NED",
+      "cat": "F",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed"
+    },
+    {
+      "id": "10020779606",
+      "name": "Kasuga Watabe",
+      "nation": "JPN",
+      "cat": "F",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "LIV RACING JAPAN"
+    },
+    {
+      "id": "10061143023",
+      "name": "Rianne Nieuwenhuis",
+      "nation": "NED",
+      "cat": "F",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "CC PAVÉ 76"
+    },
+    {
+      "id": "10065219144",
+      "name": "Liese Geuens",
+      "nation": "BEL",
+      "cat": "F",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "FIETSSERVICE-MONDRAKER TEAM"
+    },
+    {
+      "id": "10009112526",
+      "name": "Meg De Bruyne",
+      "nation": "BEL",
+      "cat": "F",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "SUPER HELP - EVIL EYE"
+    },
+    {
+      "id": "10031321583",
+      "name": "Nadia Casasola",
+      "nation": "ITA",
+      "cat": "F",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "VELO CLUB SAN VENDEMIANO"
+    },
+    {
+      "id": "10014850983",
+      "name": "Tine Rombouts",
+      "nation": "BEL",
+      "cat": "F",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "INDIVIDUEEL"
+    },
+    {
+      "id": "10077030209",
+      "name": "Faustine Villar Thiery",
+      "nation": "FRA",
+      "cat": "F",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "ETOILE CYCLISTE CHATEAU THIERRY"
+    },
+    {
+      "id": "10114581636",
+      "name": "Flavie Landrin Zebert",
+      "nation": "FRA",
+      "cat": "F",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "VÉLO CLUB COMMUNAUTÉ HETTANGE"
+    },
+    {
+      "id": "10065232985",
+      "name": "Melanie Lemmens",
+      "nation": "BEL",
+      "cat": "F",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "ACROG-TORMANS"
+    },
+    {
+      "id": "10051132320",
+      "name": "Honor Elliott",
+      "nation": "GBR",
+      "cat": "F",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed"
+    },
+    {
+      "id": "10109635848",
+      "name": "Larissa Rossner",
+      "nation": "SUI",
+      "cat": "F",
+      "url": "https://plagecross.be/wp-content/uploads/sites/253/2026/12/Vrouwen-elite-hofstade.pdf",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "team": "VC ESCHENBACH"
     }
   ],
   "results": [
@@ -15794,6 +16160,1031 @@
       "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/511/511.pdf?t=1797795039#page=1",
       "checked": "2026-12-21",
       "status": "confirmed"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10016322757",
+      "pos": 1,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "57:25",
+      "gap": "-"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10008705833",
+      "pos": 2,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "57:37",
+      "gap": "+0:12"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10007155651",
+      "pos": 3,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "57:37",
+      "gap": "+0:12"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10023574923",
+      "pos": 4,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "57:38",
+      "gap": "+0:13"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10065014333",
+      "pos": 5,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "57:45",
+      "gap": "+0:20"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10064931679",
+      "pos": 6,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "57:55",
+      "gap": "+0:30"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10007945189",
+      "pos": 7,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "58:01",
+      "gap": "+0:36"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Mtoonvandebosch",
+      "pos": 8,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "58:13",
+      "gap": "+0:48"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10016519484",
+      "pos": 9,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "58:17",
+      "gap": "+0:52"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10065004835",
+      "pos": 10,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "58:28",
+      "gap": "+1:03"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Mjarnobellens",
+      "pos": 11,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "58:30",
+      "gap": "+1:05"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Mkaydebruyckere",
+      "pos": 12,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "58:37",
+      "gap": "+1:12"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Mclementhorny",
+      "pos": 13,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "58:42",
+      "gap": "+1:17"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10006912646",
+      "pos": 14,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-1 volta"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10023356166",
+      "pos": 15,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-1 volta"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Mwoutjanssen",
+      "pos": 16,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-1 volta"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Mgiannivermeersch",
+      "pos": 17,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-1 volta"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Marnebaers",
+      "pos": 18,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-1 volta"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Mantonferdinande",
+      "pos": 19,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-1 volta"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Mkenaydemoyer",
+      "pos": 20,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-1 volta"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Marthursoontjens",
+      "pos": 21,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-1 volta"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10007946102",
+      "pos": 22,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-1 volta"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10065005542",
+      "pos": 23,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-1 volta"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10075473458",
+      "pos": 24,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-1 volta"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Mmilandenys",
+      "pos": 25,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-1 volta"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Mtylerclark",
+      "pos": 26,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-1 volta"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Mjulesvankempen",
+      "pos": 27,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-2 voltes"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10009347346",
+      "pos": 28,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-3 voltes"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Mthomasverheyen",
+      "pos": 29,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-3 voltes"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Mfrederickjunge",
+      "pos": 30,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-5 voltes"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10064969065",
+      "pos": 31,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-5 voltes"
+    },
+    {
+      "race": "x1222M",
+      "rider": "Mmarkfagnan",
+      "pos": 32,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-5 voltes"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10135679944",
+      "pos": 33,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-5 voltes"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10065058890",
+      "pos": 34,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-5 voltes"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10064771732",
+      "pos": 35,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-5 voltes"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10023442052",
+      "pos": 36,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-5 voltes"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10036592525",
+      "pos": 37,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-6 voltes"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10004858367",
+      "pos": 38,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-6 voltes"
+    },
+    {
+      "race": "x1222M",
+      "rider": "10127163445",
+      "pos": 39,
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-6 voltes"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10006605680",
+      "pos": 1,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "45:47",
+      "gap": "-"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10009857305",
+      "pos": 2,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "45:49",
+      "gap": "+0:02"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10009521643",
+      "pos": 3,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "45:50",
+      "gap": "+0:03"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10059824126",
+      "pos": 4,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "46:34",
+      "gap": "+0:47"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10007654694",
+      "pos": 5,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "46:47",
+      "gap": "+1:00"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10022713946",
+      "pos": 6,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "47:05",
+      "gap": "+1:18"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fshirinvananrooij",
+      "pos": 7,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "47:26",
+      "gap": "+1:39"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10065009885",
+      "pos": 8,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "47:42",
+      "gap": "+1:55"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fannemarieworst",
+      "pos": 9,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "47:59",
+      "gap": "+2:12"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Felizabethgunsalus",
+      "pos": 10,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "48:06",
+      "gap": "+2:19"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10009420704",
+      "pos": 11,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "48:20",
+      "gap": "+2:33"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Famandinemuller",
+      "pos": 12,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "48:27",
+      "gap": "+2:40"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10065040807",
+      "pos": 13,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "48:43",
+      "gap": "+2:56"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10047765309",
+      "pos": 14,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "48:43",
+      "gap": "+2:56"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Felisaferri",
+      "pos": 15,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "49:02",
+      "gap": "+3:15"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Flaraliehner",
+      "pos": 16,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "49:03",
+      "gap": "+3:16"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fsarasonnemans",
+      "pos": 17,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "49:26",
+      "gap": "+3:39"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Frebekkaestermann",
+      "pos": 18,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "49:32",
+      "gap": "+3:45"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Ftomkewindelband",
+      "pos": 19,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "49:35",
+      "gap": "+3:48"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fgiorgiapellizotti",
+      "pos": 20,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "49:50",
+      "gap": "+4:03"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10008128984",
+      "pos": 21,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "49:50",
+      "gap": "+4:03"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Froxanneporlier",
+      "pos": 22,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "50:08",
+      "gap": "+4:21"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fannakay",
+      "pos": 23,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "50:25",
+      "gap": "+4:38"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fanaismorichon",
+      "pos": 24,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "50:42",
+      "gap": "+4:55"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Freginabruchner",
+      "pos": 25,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "50:48",
+      "gap": "+5:01"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fjanadobbelaere",
+      "pos": 26,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "50:49",
+      "gap": "+5:02"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10029177580",
+      "pos": 27,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "50:51",
+      "gap": "+5:04"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10020779606",
+      "pos": 28,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "51:05",
+      "gap": "+5:18"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fadelehurteloup",
+      "pos": 29,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "51:11",
+      "gap": "+5:24"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fperrineclauzel",
+      "pos": 30,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "51:21",
+      "gap": "+5:34"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fnadjaheigl",
+      "pos": 31,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "51:25",
+      "gap": "+5:38"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fbeatricefontana",
+      "pos": 32,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "51:30",
+      "gap": "+5:43"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10061143023",
+      "pos": 33,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "51:32",
+      "gap": "+5:45"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fjulinedelcommune",
+      "pos": 34,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "51:32",
+      "gap": "+5:45"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Famyperryman",
+      "pos": 35,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "51:47",
+      "gap": "+6:00"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fmirarigotxiolartekoetxea",
+      "pos": 36,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "51:58",
+      "gap": "+6:11"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Ffemkelenferink",
+      "pos": 37,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "52:00",
+      "gap": "+6:13"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fjulemarkl",
+      "pos": 38,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "52:10",
+      "gap": "+6:23"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10065219144",
+      "pos": 39,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "52:18",
+      "gap": "+6:31"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fantoninabialek",
+      "pos": 40,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "52:18",
+      "gap": "+6:31"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Felenavanderveken",
+      "pos": 41,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "52:25",
+      "gap": "+6:38"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fgaiasantin",
+      "pos": 42,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "52:38",
+      "gap": "+6:51"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fnettecoppens",
+      "pos": 43,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "52:39",
+      "gap": "+6:52"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fjinsepeeters",
+      "pos": 44,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "52:49",
+      "gap": "+7:02"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Frebeccawoodvine",
+      "pos": 45,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "52:53",
+      "gap": "+7:06"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10009112526",
+      "pos": 46,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "53:06",
+      "gap": "+7:19"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Flaradefour",
+      "pos": 47,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "53:18",
+      "gap": "+7:31"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fnahiaaranaquintanilla",
+      "pos": 48,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "53:18",
+      "gap": "+7:31"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fnynkemoen",
+      "pos": 49,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "53:19",
+      "gap": "+7:32"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Femilyshields",
+      "pos": 50,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "53:58",
+      "gap": "+8:11"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Falicecolling",
+      "pos": 51,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "54:04",
+      "gap": "+8:17"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Ftessazwaenepoel",
+      "pos": 52,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "54:08",
+      "gap": "+8:21"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10031321583",
+      "pos": 53,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "54:12",
+      "gap": "+8:25"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fmajajozkowicz",
+      "pos": 54,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "54:12",
+      "gap": "+8:25"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Femilydecuyper",
+      "pos": 55,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "54:16",
+      "gap": "+8:29"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fdorotavojtiskova",
+      "pos": 56,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "54:25",
+      "gap": "+8:38"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10014850983",
+      "pos": 57,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "54:26",
+      "gap": "+8:39"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10077030209",
+      "pos": 58,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "time": "54:39",
+      "gap": "+8:52"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fdianasteffenhagen",
+      "pos": 59,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-2 voltes"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fhankavikova",
+      "pos": 60,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-2 voltes"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10114581636",
+      "pos": 61,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-2 voltes"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10065232985",
+      "pos": 62,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-2 voltes"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fmeadowwillems",
+      "pos": 63,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-2 voltes"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fcarmelasolaresgonzalez",
+      "pos": 64,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-2 voltes"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10051132320",
+      "pos": 65,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-3 voltes"
+    },
+    {
+      "race": "x1222F",
+      "rider": "10109635848",
+      "pos": 66,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-3 voltes"
+    },
+    {
+      "race": "x1222F",
+      "rider": "Fsterrehendrickx",
+      "pos": 67,
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "gap": "-3 voltes"
     }
   ],
   "standings": [
@@ -22830,6 +24221,69 @@
   ],
   "news": [
     {
+      "id": "hofstade22m",
+      "date": "2026-12-22",
+      "tag": "Resultats",
+      "title": "Gerben Kuypers guanya a Hofstade",
+      "body": "Foto d’arxiu: Joris Nieuwenhuis. Kuypers ha guanyat amb un temps de 57:25, dotze segons per davant de Nieuwenhuis i Michael Vanthourenhout. Thibau Nys ha acabat desè, a 1:03.",
+      "race": "x1222M",
+      "people": [
+        "10016322757",
+        "10008705833",
+        "10007155651",
+        "10065004835"
+      ],
+      "url": "https://plagecross.be/uitslagen-elite-mannen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Cyclocross_Troyes_2023_ME_002.jpg/500px-Cyclocross_Troyes_2023_ME_002.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cyclocross_Troyes_2023_ME_002.jpg",
+      "imageAuthor": "Rz98",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "hofstade22f",
+      "date": "2026-12-22",
+      "tag": "Resultats",
+      "title": "Lucinda Brand guanya un final ajustat a Hofstade",
+      "body": "Foto d’arxiu: Lucinda Brand. Brand ha completat la cursa en 45:47, dos segons per davant de Ceylin Alvarado i tres per davant de Manon Bakker. Fem van Empel ha estat quarta.",
+      "race": "x1222F",
+      "people": [
+        "10006605680",
+        "10009857305",
+        "10009521643",
+        "10059824126"
+      ],
+      "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+      "checked": "2026-12-22",
+      "status": "confirmed",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Lucinda_Brand_%282020%29.jpg/500px-Lucinda_Brand_%282020%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lucinda_Brand_(2020).jpg",
+      "imageAuthor": "Joost Pauwels",
+      "imageLicense": "CC0",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "vanaertnamur",
+      "date": "2026-12-21",
+      "tag": "Prèvia",
+      "title": "Van Aert afegeix Namur al seu calendari",
+      "body": "Foto d’arxiu: Wout van Aert. Segons el comunicat del seu equip recollit per Cyclingnews, el belga preveu disputar la cita de la Copa del Món del 27 de desembre a Namur, afegida al programa després dels dos podis del cap de setmana.",
+      "race": "cup1227M",
+      "people": [
+        "WvA"
+      ],
+      "url": "https://www.cyclingnews.com/pro-cycling/racing/wout-van-aert-adds-an-extra-cyclo-cross-world-cup-to-his-calendar-and-its-one-that-mathieu-van-der-poel-isnt-racing/",
+      "checked": "2026-12-22",
+      "status": "provisional",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Wout_Van_Aert_%2824505479255%29.jpg/500px-Wout_Van_Aert_%2824505479255%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wout_Van_Aert_(24505479255).jpg",
+      "imageAuthor": "Flowizm ...",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
       "id": "zolder25",
       "date": "2026-12-21",
       "tag": "Prèvia",
@@ -23872,7 +25326,8 @@
       "id": "t49",
       "name": "TEAM HUP",
       "members": [
-        "Fgraceinglis"
+        "Fgraceinglis",
+        "10064771732"
       ]
     },
     {
@@ -23909,7 +25364,8 @@
       "id": "t54",
       "name": "FIETSSERVICE-MONDRAKER TEAM",
       "members": [
-        "Mryanlaenen"
+        "Mryanlaenen",
+        "10065219144"
       ]
     },
     {
@@ -23994,7 +25450,8 @@
       "id": "t66",
       "name": "SUPER HELP - EVIL EYE",
       "members": [
-        "Femilydecuyper"
+        "Femilydecuyper",
+        "10009112526"
       ]
     },
     {
@@ -24067,6 +25524,139 @@
       "name": "ES TORIGNY",
       "members": [
         "Mcypriengilles"
+      ]
+    },
+    {
+      "id": "t77",
+      "name": "PINARELLO-Q36.5 PRO CYCLING TEAM",
+      "members": [
+        "10007945189"
+      ]
+    },
+    {
+      "id": "t78",
+      "name": "RONDE VAN VLAAMS-BRABANT VZW",
+      "members": [
+        "10065005542"
+      ]
+    },
+    {
+      "id": "t79",
+      "name": "ACT CYCLING APE",
+      "members": [
+        "10075473458"
+      ]
+    },
+    {
+      "id": "t80",
+      "name": "VAN MOSSEL HEIST CYCLING TEAM",
+      "members": [
+        "10009347346"
+      ]
+    },
+    {
+      "id": "t81",
+      "name": "T&T MTB RACING TEAM",
+      "members": [
+        "10064969065"
+      ]
+    },
+    {
+      "id": "t82",
+      "name": "RADUNION HALLE",
+      "members": [
+        "10135679944"
+      ]
+    },
+    {
+      "id": "t83",
+      "name": "VZW WP DE MOLENSPURTERS MEULEBEKE",
+      "members": [
+        "10065058890"
+      ]
+    },
+    {
+      "id": "t84",
+      "name": "RC JAN VAN ARCKEL",
+      "members": [
+        "10023442052"
+      ]
+    },
+    {
+      "id": "t85",
+      "name": "CC CAMBRAI",
+      "members": [
+        "10004858367"
+      ]
+    },
+    {
+      "id": "t86",
+      "name": "MAGSPEED RACING",
+      "members": [
+        "10127163445"
+      ]
+    },
+    {
+      "id": "t87",
+      "name": "OLANDA BASE/WATERSLEY",
+      "members": [
+        "10021324321"
+      ]
+    },
+    {
+      "id": "t88",
+      "name": "LIV RACING JAPAN",
+      "members": [
+        "10020779606"
+      ]
+    },
+    {
+      "id": "t89",
+      "name": "CC PAVÉ 76",
+      "members": [
+        "10061143023"
+      ]
+    },
+    {
+      "id": "t90",
+      "name": "VELO CLUB SAN VENDEMIANO",
+      "members": [
+        "10031321583"
+      ]
+    },
+    {
+      "id": "t91",
+      "name": "INDIVIDUEEL",
+      "members": [
+        "10014850983"
+      ]
+    },
+    {
+      "id": "t92",
+      "name": "ETOILE CYCLISTE CHATEAU THIERRY",
+      "members": [
+        "10077030209"
+      ]
+    },
+    {
+      "id": "t93",
+      "name": "VÉLO CLUB COMMUNAUTÉ HETTANGE",
+      "members": [
+        "10114581636"
+      ]
+    },
+    {
+      "id": "t94",
+      "name": "ACROG-TORMANS",
+      "members": [
+        "10065232985"
+      ]
+    },
+    {
+      "id": "t95",
+      "name": "VC ESCHENBACH",
+      "members": [
+        "10109635848"
       ]
     }
   ],
