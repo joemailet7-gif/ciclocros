@@ -1,5 +1,68 @@
 [
   {
+    "id": "hofstade22m",
+    "date": "2026-12-22",
+    "tag": "Resultats",
+    "title": "Gerben Kuypers guanya a Hofstade",
+    "body": "Foto d’arxiu: Joris Nieuwenhuis. Kuypers ha guanyat amb un temps de 57:25, dotze segons per davant de Nieuwenhuis i Michael Vanthourenhout. Thibau Nys ha acabat desè, a 1:03.",
+    "race": "x1222M",
+    "people": [
+      "10016322757",
+      "10008705833",
+      "10007155651",
+      "10065004835"
+    ],
+    "url": "https://plagecross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Cyclocross_Troyes_2023_ME_002.jpg/500px-Cyclocross_Troyes_2023_ME_002.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Cyclocross_Troyes_2023_ME_002.jpg",
+    "imageAuthor": "Rz98",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "hofstade22f",
+    "date": "2026-12-22",
+    "tag": "Resultats",
+    "title": "Lucinda Brand guanya un final ajustat a Hofstade",
+    "body": "Foto d’arxiu: Lucinda Brand. Brand ha completat la cursa en 45:47, dos segons per davant de Ceylin Alvarado i tres per davant de Manon Bakker. Fem van Empel ha estat quarta.",
+    "race": "x1222F",
+    "people": [
+      "10006605680",
+      "10009857305",
+      "10009521643",
+      "10059824126"
+    ],
+    "url": "https://plagecross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-22",
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Lucinda_Brand_%282020%29.jpg/500px-Lucinda_Brand_%282020%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Lucinda_Brand_(2020).jpg",
+    "imageAuthor": "Joost Pauwels",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "id": "vanaertnamur",
+    "date": "2026-12-21",
+    "tag": "Prèvia",
+    "title": "Van Aert afegeix Namur al seu calendari",
+    "body": "Foto d’arxiu: Wout van Aert. Segons el comunicat del seu equip recollit per Cyclingnews, el belga preveu disputar la cita de la Copa del Món del 27 de desembre a Namur, afegida al programa després dels dos podis del cap de setmana.",
+    "race": "cup1227M",
+    "people": [
+      "WvA"
+    ],
+    "url": "https://www.cyclingnews.com/pro-cycling/racing/wout-van-aert-adds-an-extra-cyclo-cross-world-cup-to-his-calendar-and-its-one-that-mathieu-van-der-poel-isnt-racing/",
+    "checked": "2026-12-22",
+    "status": "provisional",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Wout_Van_Aert_%2824505479255%29.jpg/500px-Wout_Van_Aert_%2824505479255%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Wout_Van_Aert_(24505479255).jpg",
+    "imageAuthor": "Flowizm ...",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
     "id": "zolder25",
     "date": "2026-12-21",
     "tag": "Prèvia",

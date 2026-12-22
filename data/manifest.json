@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": 9,
-  "changes": "21/12/2026 · Actes oficials de Koksijde: 139 resultats i 95 files de generals confirmades; diferències en voltes, dues prèvies i fotos verificades per URL de 14 ciclistes i 22 notícies.",
+  "version": 10,
+  "changes": "22/12/2026 · Hofstade: 106 resultats oficials, llistes de sortida i 3 notícies; 3 fotos de corredors noves. Generals pendents de renovació oficial.",
   "files": {
     "calendar": "181ae2f3f42cf284a1efa47b12e2f2ac7a605b0ec494614baf60559b66b5242b",
-    "races": "e19d30da2da92b856e4f32e5a321a4bbf926de3fa8d39ee3a67849c9cb931a78",
-    "riders": "5138cb5b1aa4bb1c50d09600d8520fda666552e3df482c94de6d0879c3438eba",
-    "results": "38d83efcb668c33a11190471e2b234ffc68efb2ef0e9e708205a43fde2e5fc5a",
+    "races": "4719e0308acdbc98d2e612f208c4c299836b3d28652269276a8be9b3bbcd939d",
+    "riders": "c4946a34cda4af5f309cc2d0e413a3362963f4fc73da7de145867972343ad73b",
+    "results": "0fc1053531e5986848e48194c656475a9a89998eef61317b0135742787821ead",
     "standings": "3d9e077cfd174c4dceb33b7aa8c61ddcc440ff0b42f5f20f97daf97e0f722789",
-    "news": "25562b3f20ca21501724cc7867660330996d983000e2adda9f1aa46929335864",
+    "news": "bd1c2cc74e50c33fd633f73c60fdb7f3987963e982311b568ebf074138df3fb7",
     "broadcasts": "9cc18a26504ed57f87bad6a7dcd6964bb32d509fdd52a94ae97d77c5b560250e",
     "circuits": "d776545f88be5330cc3e2b62f25111f48327cf38e63ad8f2b9b2b609e17c5819",
-    "teams": "ff19c2841e3453a2f64b4416c0ac981c1ebf8167ab6fa09f08a8dd798db3802f",
+    "teams": "06b50f27580803802bdcd376136769a001b964aa083f11dccc5004fa97f5347c",
     "archive": "a15ebf06fb744b167398a15dd28937d493cfba5192a50624f8a3545d2dddff46"
   }
 }
