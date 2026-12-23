@@ -26,7 +26,12 @@
     "status": "confirmed",
     "team": "TEAM SD WORX - PROTIME",
     "birth": "2003-04-17",
-    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/96afb52b-f210-11f1-bd5d-0050569301fd/1796628848"
+    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/96afb52b-f210-11f1-bd5d-0050569301fd/1796628848",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/2026_Cyclocross_Maasmechelen_women_Marie_Schreiber.jpg/500px-2026_Cyclocross_Maasmechelen_women_Marie_Schreiber.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Marie_Schreiber.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "10009857305",
@@ -229,7 +234,12 @@
     "status": "confirmed",
     "team": "CHARLES LIEGEOIS CX TEAM",
     "birth": "2002-12-23",
-    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/96afb52b-f210-11f1-bd5d-0050569301fd/1796628848"
+    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/96afb52b-f210-11f1-bd5d-0050569301fd/1796628848",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2026_Cyclocross_Maasmechelen_women_Julie_Brouwers.jpg/500px-2026_Cyclocross_Maasmechelen_women_Julie_Brouwers.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Julie_Brouwers.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "10009420704",
@@ -4003,5 +4013,322 @@
     "checked": "2026-12-22",
     "status": "confirmed",
     "team": "VC ESCHENBACH"
+  },
+  {
+    "id": "10068081250",
+    "name": "Damien Beton",
+    "nation": "FRA",
+    "cat": "M",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Men-Elite.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "UNION CYCLISTE PELUSSIN"
+  },
+  {
+    "id": "10015530589",
+    "name": "Rune Smits",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Men-Elite.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT"
+  },
+  {
+    "id": "10015532310",
+    "name": "Yvonnick Lauger",
+    "nation": "FRA",
+    "cat": "M",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Men-Elite.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "VS FERTOIS"
+  },
+  {
+    "id": "10022796596",
+    "name": "Mike Bronswijk",
+    "nation": "NED",
+    "cat": "M",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Men-Elite.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "EEW-VDK CYCLINGTEAM"
+  },
+  {
+    "id": "10013304744",
+    "name": "Lars Quaedvlieg",
+    "nation": "NED",
+    "cat": "M",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Men-Elite.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "UNIVERSE CYCLING TEAM"
+  },
+  {
+    "id": "10155206549",
+    "name": "Lennert Lardenoit",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Men-Elite.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "DVZ-CYCLING"
+  },
+  {
+    "id": "10014423577",
+    "name": "Mathieu Taburet",
+    "nation": "FRA",
+    "cat": "M",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Men-Elite.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "EC MAYENNAISE"
+  },
+  {
+    "id": "10062380680",
+    "name": "Rafaelle Carrier",
+    "nation": "CAN",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "TRINITY RACING"
+  },
+  {
+    "id": "10014819964",
+    "name": "Letizia Borghesi",
+    "nation": "ITA",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "AG INSURANCE - SOUDAL TEAM"
+  },
+  {
+    "id": "10061536275",
+    "name": "Matilde Carretta",
+    "nation": "ITA",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "ALE CX TEAM"
+  },
+  {
+    "id": "10033802965",
+    "name": "Rachele Cafueri",
+    "nation": "ITA",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "ASD DP66 PINARELLO"
+  },
+  {
+    "id": "10023415578",
+    "name": "Bibi Verzijl",
+    "nation": "NED",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "UWTC DE VOLHARDING"
+  },
+  {
+    "id": "10023311912",
+    "name": "Emma Brouwer",
+    "nation": "NED",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "UWTC DE VOLHARDING"
+  },
+  {
+    "id": "10168302357",
+    "name": "Zoe Mcguire",
+    "nation": "USA",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed"
+  },
+  {
+    "id": "10173299372",
+    "name": "Charlotte Walters",
+    "nation": "USA",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "EUROCROSSACADEMY"
+  },
+  {
+    "id": "10125195052",
+    "name": "Alessia Brollo",
+    "nation": "ITA",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "A.S.D. G.C. MONTEGRAPPA"
+  },
+  {
+    "id": "10122388722",
+    "name": "Elena Svenstrup",
+    "nation": "USA",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "EUROCROSSACADEMY"
+  },
+  {
+    "id": "10122302533",
+    "name": "Camille Culbertson",
+    "nation": "USA",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "FLANDERS DEVO CYCLING"
+  },
+  {
+    "id": "10175294138",
+    "name": "Ava Silva",
+    "nation": "USA",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "BEAR CYCLING"
+  },
+  {
+    "id": "10108115978",
+    "name": "Robin Super",
+    "nation": "NED",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "WEDSTRIJD- EN TOURCLUB NIJERIEDERS"
+  },
+  {
+    "id": "10175587158",
+    "name": "Morgan Filer",
+    "nation": "USA",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "EUROCROSSACADEMY"
+  },
+  {
+    "id": "10134918900",
+    "name": "Penny Jones",
+    "nation": "USA",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "EUROCROSSACADEMY"
+  },
+  {
+    "id": "10118282487",
+    "name": "Anna Reková",
+    "nation": "CZE",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "BRILON RACING TEAM MB"
+  },
+  {
+    "id": "10090182193",
+    "name": "Jitske Orban",
+    "nation": "BEL",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "WAC - PART OF MERCI POUPOU ACADEMY"
+  },
+  {
+    "id": "10165259284",
+    "name": "Jasmyn Perrin",
+    "nation": "GBR",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "EUROCROSSACADEMY"
+  },
+  {
+    "id": "10107898639",
+    "name": "Emma Dall' Antonia",
+    "nation": "ITA",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "VELO CLUB SAN VENDEMIANO"
+  },
+  {
+    "id": "10082108561",
+    "name": "Elisa Tomasella",
+    "nation": "ITA",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "SPORTIVI DEL PONTE"
+  },
+  {
+    "id": "10135256578",
+    "name": "Anna Pearlman",
+    "nation": "USA",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "EUROCROSSACADEMY"
+  },
+  {
+    "id": "10156343671",
+    "name": "Jessica Oldham",
+    "nation": "GBR",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "HOPE TECH FACTORY RACING"
+  },
+  {
+    "id": "10097828928",
+    "name": "Hazel Roberts",
+    "nation": "CAN",
+    "cat": "F",
+    "url": "https://azencross.be/wp-content/uploads/sites/256/2026/12/Loenhout-Startlist-Women-Elite-1.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "team": "PEAK PURSUITS"
+  },
+  {
+    "id": "10120959283",
+    "name": "Lilliana O'Donnell",
+    "nation": "USA",
+    "cat": "F",
+    "url": "https://assets.usacycling.org/prod/documents/2026-DET-Women.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed"
+  },
+  {
+    "id": "10065452752",
+    "name": "Nele De Vos",
+    "nation": "BEL",
+    "cat": "F",
+    "url": "https://uitslagen.kbwb-rlvb.com/uitslagen/CCRANKING/CCRANKINGNATDames.pdf",
+    "checked": "2026-12-23",
+    "status": "confirmed"
   }
 ]

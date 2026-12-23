@@ -1,5 +1,91 @@
 [
   {
+    "id": "loenhout23m",
+    "date": "2026-12-23",
+    "tag": "Resultats",
+    "title": "Nieuwenhuis s’imposa a Loenhout",
+    "body": "Foto d’arxiu. Joris Nieuwenhuis ha guanyat l’Azencross en 59:02; Jente Michels ha estat segon a nou segons i Gerben Kuypers tercer a setze. Thibau Nys, cinquè; Felipe Orts, novè.",
+    "race": "x1223M",
+    "people": [
+      "10008705833",
+      "10065014333",
+      "10016322757",
+      "10065004835",
+      "10009004715"
+    ],
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Cyclocross_Troyes_2023_ME_002.jpg/500px-Cyclocross_Troyes_2023_ME_002.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Cyclocross_Troyes_2023_ME_002.jpg",
+    "imageAuthor": "Rz98",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "loenhout23f",
+    "date": "2026-12-23",
+    "tag": "Resultats",
+    "title": "Brand supera Casasola a l’Azencross",
+    "body": "Foto d’arxiu. Lucinda Brand i Sara Casasola han marcat el mateix temps, 46:27, amb Brand primera a la classificació. Marie Schreiber ha completat el podi a 31 segons.",
+    "race": "x1223F",
+    "people": [
+      "10006605680",
+      "10010998972",
+      "10034998489"
+    ],
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Lucinda_Brand_%282020%29.jpg/500px-Lucinda_Brand_%282020%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Lucinda_Brand_(2020).jpg",
+    "imageAuthor": "Joost Pauwels",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "id": "loenhout23general",
+    "date": "2026-12-23",
+    "tag": "Resultats",
+    "title": "Vanthourenhout i Brand lideren l’X²O",
+    "body": "Foto d’arxiu. Segons Veldritkrant, Vanthourenhout té 26 segons sobre Kuypers i 44 sobre Nys; Brand manté 6:06 sobre Casasola. Top cinc provisional fins a l’acta general de l’organitzador.",
+    "race": "x1223M",
+    "people": [
+      "10007155651",
+      "10016322757",
+      "10065004835",
+      "10006605680",
+      "10010998972"
+    ],
+    "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
+    "checked": "2026-12-23",
+    "status": "provisional",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/053_michael_vanthourenhout_%2821452993963%29.jpg/500px-053_michael_vanthourenhout_%2821452993963%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:053_michael_vanthourenhout_(21452993963).jpg",
+    "imageAuthor": "filip bossuyt from Kortrijk, Belgium",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "id": "orts23benidorm",
+    "date": "2026-12-23",
+    "tag": "Prèvia",
+    "title": "Felipe Orts vol repetir el podi a Benidorm",
+    "body": "Foto d’arxiu. Orts ha explicat que un refredat l’ha limitat durant les darreres curses de Copa del Món i aspira a tornar a lluitar pel podi a Benidorm el 17 de gener.",
+    "race": "cup0117M",
+    "people": [
+      "10009004715"
+    ],
+    "url": "https://as.com/ciclismo/mas_ciclismo/felipe-orts-el-ano-pasado-vivi-un-sueno-y-voy-a-intentar-repetirlo-f202612-n/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/F-Orts_Training-106.jpg/500px-F-Orts_Training-106.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:F-Orts_Training-106.jpg",
+    "imageAuthor": "BCF-gebruiker",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
     "id": "hofstade22m",
     "date": "2026-12-22",
     "tag": "Resultats",
