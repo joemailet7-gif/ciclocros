@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": 10,
-  "changes": "22/12/2026 · Hofstade: 106 resultats oficials, llistes de sortida i 3 notícies; 3 fotos de corredors noves. Generals pendents de renovació oficial.",
+  "version": 11,
+  "changes": "23/12/2026 · Loenhout: 138 classificats oficials, generals X²O top 5 provisionals i 4 notícies.",
   "files": {
     "calendar": "181ae2f3f42cf284a1efa47b12e2f2ac7a605b0ec494614baf60559b66b5242b",
-    "races": "4719e0308acdbc98d2e612f208c4c299836b3d28652269276a8be9b3bbcd939d",
-    "riders": "c4946a34cda4af5f309cc2d0e413a3362963f4fc73da7de145867972343ad73b",
-    "results": "0fc1053531e5986848e48194c656475a9a89998eef61317b0135742787821ead",
-    "standings": "3d9e077cfd174c4dceb33b7aa8c61ddcc440ff0b42f5f20f97daf97e0f722789",
-    "news": "bd1c2cc74e50c33fd633f73c60fdb7f3987963e982311b568ebf074138df3fb7",
+    "races": "66f88850c8e95f5de81125f8dce2397f5187cc64dcadc409348171471b7b8f87",
+    "riders": "4dbeb1698c72521202889056e6a90ec21b1bb0b1bc8b14d4db4c5fd190755480",
+    "results": "3e8dcac7661e0530926d6001c22047610e9347e16a8feb31c5ea367132b2eb1e",
+    "standings": "efd5d1e09816a690199d2d11b45e7cf3a4cd07e50f1e4671123a57172d545c6e",
+    "news": "3dc6dc733c5a746af627e3064e3c5bf77538b22052c6573bc343aee50f55e186",
     "broadcasts": "9cc18a26504ed57f87bad6a7dcd6964bb32d509fdd52a94ae97d77c5b560250e",
     "circuits": "d776545f88be5330cc3e2b62f25111f48327cf38e63ad8f2b9b2b609e17c5819",
-    "teams": "06b50f27580803802bdcd376136769a001b964aa083f11dccc5004fa97f5347c",
+    "teams": "d79b375fdadb3ba380316fecf1dbeead9788e3e9eb22cdaa6168898dedf728c9",
     "archive": "a15ebf06fb744b167398a15dd28937d493cfba5192a50624f8a3545d2dddff46"
   }
 }

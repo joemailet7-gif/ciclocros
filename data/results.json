@@ -11883,5 +11883,1349 @@
     "checked": "2026-12-22",
     "status": "confirmed",
     "gap": "-3 voltes"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10006605680",
+    "pos": 1,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "46:27",
+    "gap": "-"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10010998972",
+    "pos": 2,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "46:27",
+    "gap": "+0:00"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10034998489",
+    "pos": 3,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "46:58",
+    "gap": "+0:31"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10009521643",
+    "pos": 4,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "47:00",
+    "gap": "+0:33"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10007654694",
+    "pos": 5,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "47:28",
+    "gap": "+1:01"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10065009885",
+    "pos": 6,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "47:38",
+    "gap": "+1:11"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10062380680",
+    "pos": 7,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "47:49",
+    "gap": "+1:22"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Flaurenmolengraaf",
+    "pos": 8,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "47:51",
+    "gap": "+1:24"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10008128984",
+    "pos": 9,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "47:56",
+    "gap": "+1:29"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10009420704",
+    "pos": 10,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "48:00",
+    "gap": "+1:33"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Falyssasarkisov",
+    "pos": 11,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "48:06",
+    "gap": "+1:39"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fannemarieworst",
+    "pos": 12,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "48:18",
+    "gap": "+1:51"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10120959283",
+    "pos": 13,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "48:24",
+    "gap": "+1:57"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10036382660",
+    "pos": 14,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "48:32",
+    "gap": "+2:05"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10022713946",
+    "pos": 15,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "48:33",
+    "gap": "+2:06"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Flivwenzel",
+    "pos": 16,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "48:34",
+    "gap": "+2:07"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fzoeroche",
+    "pos": 17,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "48:48",
+    "gap": "+2:21"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10014819964",
+    "pos": 18,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "48:49",
+    "gap": "+2:22"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10011037772",
+    "pos": 19,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "49:06",
+    "gap": "+2:39"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fnicoleazzetti",
+    "pos": 20,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "49:20",
+    "gap": "+2:53"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fanniekmos",
+    "pos": 21,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "49:26",
+    "gap": "+2:59"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fnoimoes",
+    "pos": 22,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "49:38",
+    "gap": "+3:11"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10061143023",
+    "pos": 23,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "49:41",
+    "gap": "+3:14"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Froxanneporlier",
+    "pos": 24,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "49:41",
+    "gap": "+3:14"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fannakay",
+    "pos": 25,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "49:53",
+    "gap": "+3:26"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fmaitebarthels",
+    "pos": 26,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "50:13",
+    "gap": "+3:46"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fanaismorichon",
+    "pos": 27,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "50:15",
+    "gap": "+3:48"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fbarborabukovska",
+    "pos": 28,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "50:30",
+    "gap": "+4:03"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fperrineclauzel",
+    "pos": 29,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "50:36",
+    "gap": "+4:09"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fadelehurteloup",
+    "pos": 30,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "50:50",
+    "gap": "+4:23"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fsarasonnemans",
+    "pos": 31,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:04",
+    "gap": "+4:37"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Ffemkelenferink",
+    "pos": 32,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:09",
+    "gap": "+4:42"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Famyperryman",
+    "pos": 33,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:10",
+    "gap": "+4:43"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10061536275",
+    "pos": 34,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:13",
+    "gap": "+4:46"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fjinsepeeters",
+    "pos": 35,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:15",
+    "gap": "+4:48"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Falicecolling",
+    "pos": 36,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:16",
+    "gap": "+4:49"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fantoninabialek",
+    "pos": 37,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:20",
+    "gap": "+4:53"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Felenavanderveken",
+    "pos": 38,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:27",
+    "gap": "+5:00"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Ffreyawhiteside",
+    "pos": 39,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:30",
+    "gap": "+5:03"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10033802965",
+    "pos": 40,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:30",
+    "gap": "+5:03"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fhankavikova",
+    "pos": 41,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:34",
+    "gap": "+5:07"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fnynkemoen",
+    "pos": 42,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:35",
+    "gap": "+5:08"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Flaylabarthels",
+    "pos": 43,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:37",
+    "gap": "+5:10"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fjulinedelcommune",
+    "pos": 44,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:40",
+    "gap": "+5:13"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Freginabruchner",
+    "pos": 45,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:43",
+    "gap": "+5:16"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fbeatricefontana",
+    "pos": 46,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:45",
+    "gap": "+5:18"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Femelinedetilleux",
+    "pos": 47,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:55",
+    "gap": "+5:28"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Flaradefour",
+    "pos": 48,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "51:56",
+    "gap": "+5:29"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fmeadowwillems",
+    "pos": 49,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "52:01",
+    "gap": "+5:34"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fcarmelasolaresgonzalez",
+    "pos": 50,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "52:01",
+    "gap": "+5:34"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fnettecoppens",
+    "pos": 51,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "52:04",
+    "gap": "+5:37"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fjanadobbelaere",
+    "pos": 52,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "52:24",
+    "gap": "+5:57"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10023415578",
+    "pos": 53,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "52:32",
+    "gap": "+6:05"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10077030209",
+    "pos": 54,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "52:38",
+    "gap": "+6:11"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Frebeccawoodvine",
+    "pos": 55,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "52:40",
+    "gap": "+6:13"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10023311912",
+    "pos": 56,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "52:54",
+    "gap": "+6:27"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Ftessazwaenepoel",
+    "pos": 57,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "53:06",
+    "gap": "+6:39"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fgaiasantin",
+    "pos": 58,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "53:10",
+    "gap": "+6:43"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10051132320",
+    "pos": 59,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "53:16",
+    "gap": "+6:49"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10168302357",
+    "pos": 60,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "53:17",
+    "gap": "+6:50"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10031321583",
+    "pos": 61,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "53:20",
+    "gap": "+6:53"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Femilydecuyper",
+    "pos": 62,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "53:35",
+    "gap": "+7:08"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Filariatambosco",
+    "pos": 63,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "53:35",
+    "gap": "+7:08"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fdianasteffenhagen",
+    "pos": 64,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "53:35",
+    "gap": "+7:08"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10173299372",
+    "pos": 65,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "53:41",
+    "gap": "+7:14"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fpemhoefmans",
+    "pos": 66,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "53:41",
+    "gap": "+7:14"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10125195052",
+    "pos": 67,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "53:45",
+    "gap": "+7:18"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10122388722",
+    "pos": 68,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "53:53",
+    "gap": "+7:26"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10009112526",
+    "pos": 69,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "54:06",
+    "gap": "+7:39"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10014850983",
+    "pos": 70,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "54:11",
+    "gap": "+7:44"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10122302533",
+    "pos": 71,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "54:23",
+    "gap": "+7:56"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10175294138",
+    "pos": 72,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "54:37",
+    "gap": "+8:10"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10108115978",
+    "pos": 73,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "54:37",
+    "gap": "+8:10"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10065452752",
+    "pos": 74,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "55:34",
+    "gap": "+9:07"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10175587158",
+    "pos": 75,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "55:35",
+    "gap": "+9:08"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10134918900",
+    "pos": 76,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "55:35",
+    "gap": "+9:08"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Faliciareynolds",
+    "pos": 77,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "55:50",
+    "gap": "+9:23"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Felsawestenfelder",
+    "pos": 78,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "55:53",
+    "gap": "+9:26"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10109635848",
+    "pos": 79,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "56:09",
+    "gap": "+9:42"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10118282487",
+    "pos": 80,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "56:17",
+    "gap": "+9:50"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10090182193",
+    "pos": 81,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "56:55",
+    "gap": "+10:28"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10165259284",
+    "pos": 82,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10107898639",
+    "pos": 83,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10082108561",
+    "pos": 84,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223F",
+    "rider": "Fidaullstrand",
+    "pos": 85,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-2 voltes"
+  },
+  {
+    "race": "x1223F",
+    "rider": "10135256578",
+    "pos": 86,
+    "url": "https://azencross.be/uitslagen-elite-vrouwen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-2 voltes"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10008705833",
+    "pos": 1,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "59:02",
+    "gap": "-"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10065014333",
+    "pos": 2,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "59:11",
+    "gap": "+0:09"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10016322757",
+    "pos": 3,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "59:18",
+    "gap": "+0:16"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10064931679",
+    "pos": 4,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "59:21",
+    "gap": "+0:19"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10065004835",
+    "pos": 5,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "59:36",
+    "gap": "+0:34"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10007155651",
+    "pos": 6,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "59:38",
+    "gap": "+0:36"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10016225959",
+    "pos": 7,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "59:47",
+    "gap": "+0:45"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mfilippofontana",
+    "pos": 8,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "59:48",
+    "gap": "+0:46"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10009004715",
+    "pos": 9,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "59:56",
+    "gap": "+0:54"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10007945189",
+    "pos": 10,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "59:57",
+    "gap": "+0:55"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10023574923",
+    "pos": 11,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "59:57",
+    "gap": "+0:55"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10023356166",
+    "pos": 12,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "59:59",
+    "gap": "+0:57"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mtoonvandebosch",
+    "pos": 13,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "1:00:05",
+    "gap": "+1:03"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mgiannivermeersch",
+    "pos": 14,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "1:00:10",
+    "gap": "+1:08"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mjarnobellens",
+    "pos": 15,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "1:00:26",
+    "gap": "+1:24"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mgonzaloinguanzomacho",
+    "pos": 16,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "1:00:30",
+    "gap": "+1:28"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10007946102",
+    "pos": 17,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "1:00:39",
+    "gap": "+1:37"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10006912646",
+    "pos": 18,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "1:00:51",
+    "gap": "+1:49"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Memielverstrynge",
+    "pos": 19,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "1:00:54",
+    "gap": "+1:52"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mtimerlier",
+    "pos": 20,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "1:01:00",
+    "gap": "+1:58"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mantonferdinande",
+    "pos": 21,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "time": "1:01:11",
+    "gap": "+2:09"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mdavidhaverdings",
+    "pos": 22,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mkaydebruyckere",
+    "pos": 23,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mandrewstrohmeyer",
+    "pos": 24,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10075473458",
+    "pos": 25,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mkenaydemoyer",
+    "pos": 26,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Marnebaers",
+    "pos": 27,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mremondelnoije",
+    "pos": 28,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10068081250",
+    "pos": 29,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mugoananie",
+    "pos": 30,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mwoutjanssen",
+    "pos": 31,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mmielstorms",
+    "pos": 32,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mmiguelrodrigueznovoa",
+    "pos": 33,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10046134190",
+    "pos": 34,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10040928425",
+    "pos": 35,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mmilandenys",
+    "pos": 36,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10015530589",
+    "pos": 37,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10015532310",
+    "pos": 38,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10022796596",
+    "pos": 39,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mthomasverheyen",
+    "pos": 40,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mfilippocecchi",
+    "pos": 41,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "Mnicolaparenti",
+    "pos": 42,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10009347346",
+    "pos": 43,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10023442052",
+    "pos": 44,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10013304744",
+    "pos": 45,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10064969065",
+    "pos": 46,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-1 volta"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10155206549",
+    "pos": 47,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-2 voltes"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10036592525",
+    "pos": 48,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-2 voltes"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10014423577",
+    "pos": 49,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-2 voltes"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10004858367",
+    "pos": 50,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-3 voltes"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10064771732",
+    "pos": 51,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-3 voltes"
+  },
+  {
+    "race": "x1223M",
+    "rider": "10127163445",
+    "pos": 52,
+    "url": "https://azencross.be/uitslagen-elite-mannen/",
+    "checked": "2026-12-23",
+    "status": "confirmed",
+    "gap": "-4 voltes"
   }
 ]
