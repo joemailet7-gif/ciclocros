@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": 11,
-  "changes": "23/12/2026 · Loenhout: 138 classificats oficials, generals X²O top 5 provisionals i 4 notícies.",
+  "version": 12,
+  "changes": "24/12/2026 · Inscrits de Zolder, Gavere i Namur; tornada de Pieterse i horaris TV de Nadal.",
   "files": {
     "calendar": "181ae2f3f42cf284a1efa47b12e2f2ac7a605b0ec494614baf60559b66b5242b",
-    "races": "66f88850c8e95f5de81125f8dce2397f5187cc64dcadc409348171471b7b8f87",
-    "riders": "4dbeb1698c72521202889056e6a90ec21b1bb0b1bc8b14d4db4c5fd190755480",
+    "races": "1efefd780a5ab285d9e13d41633721e16dfe0cd27804e47f6789c960eb00aa5d",
+    "riders": "51c50a52d2d9536f7eb16f7163893d896cc0cfdf874389a60af587b848092485",
     "results": "3e8dcac7661e0530926d6001c22047610e9347e16a8feb31c5ea367132b2eb1e",
     "standings": "9d138d8c70bd95c06d4236da08ac974a653c2a1cd39f62f087b56fe4203a2f18",
-    "news": "3dc6dc733c5a746af627e3064e3c5bf77538b22052c6573bc343aee50f55e186",
-    "broadcasts": "9cc18a26504ed57f87bad6a7dcd6964bb32d509fdd52a94ae97d77c5b560250e",
+    "news": "8a11d4a2f1ecd0cc1752ffdb6d746e351b31b213fd46a9773e8ea367428a12b8",
+    "broadcasts": "bf6819c167d1a95da86a202c3614db14a9593db21d0a56f9a6fd316b22f004bd",
     "circuits": "d776545f88be5330cc3e2b62f25111f48327cf38e63ad8f2b9b2b609e17c5819",
-    "teams": "d79b375fdadb3ba380316fecf1dbeead9788e3e9eb22cdaa6168898dedf728c9",
+    "teams": "3ab76c09aa773573ce2037e39e9d841987b7693f3b9ef399c1436bd4164d3a03",
     "archive": "a15ebf06fb744b167398a15dd28937d493cfba5192a50624f8a3545d2dddff46"
   }
 }
