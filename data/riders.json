@@ -4330,5 +4330,266 @@
     "url": "https://uitslagen.kbwb-rlvb.com/uitslagen/CCRANKING/CCRANKINGNATDames.pdf",
     "checked": "2026-12-23",
     "status": "confirmed"
+  },
+  {
+    "id": "10023433665",
+    "name": "Puck Pieterse",
+    "nation": "NED",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/425/425.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "FENIX-PREMIER TECH",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/2026_Cyclocross_Maasmechelen_women_1_Puck_Pieterse.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_1_Puck_Pieterse.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "10085524880",
+    "name": "Lukene Trujillano Gotxi",
+    "nation": "ESP",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/425/425.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "KUSKUMENDI MBT"
+  },
+  {
+    "id": "10065065560",
+    "name": "Febe De Smedt",
+    "nation": "BEL",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/425/425.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "10023267654",
+    "name": "Judith Alleleijn",
+    "nation": "NED",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/425/425.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "WIELERVERENIGING BREDA"
+  },
+  {
+    "id": "10010779310",
+    "name": "Hijiri Oda",
+    "nation": "JPN",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "10068220282",
+    "name": "Henry Coote",
+    "nation": "USA",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "10066699406",
+    "name": "Caliste Chainel",
+    "nation": "FRA",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "CLUB CYCLISTE LUNIFEEL"
+  },
+  {
+    "id": "10023052335",
+    "name": "Michiel Mouris",
+    "nation": "NED",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "RED BULL - BORA - HANSGROHE"
+  },
+  {
+    "id": "10035006775",
+    "name": "Rick Meylender",
+    "nation": "LUX",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "UC DIPPACH"
+  },
+  {
+    "id": "10023072341",
+    "name": "Senna Remijn",
+    "nation": "NED",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "ALPECIN-PREMIER TECH"
+  },
+  {
+    "id": "10023116090",
+    "name": "Max Rijvers",
+    "nation": "NED",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "COPPI BO.BURO CYCLING TEAM"
+  },
+  {
+    "id": "10138094941",
+    "name": "François Jacoby",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "BRUSSELS BIG BRACKETS"
+  },
+  {
+    "id": "10127339257",
+    "name": "Kosuke Endo",
+    "nation": "JPN",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "OLANDA BASE/WATERSLEY"
+  },
+  {
+    "id": "10030353809",
+    "name": "Simone Zecchini",
+    "nation": "ITA",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "BELTRAMI TSA - LA RISORSA UMANA"
+  },
+  {
+    "id": "10121126510",
+    "name": "Declan Oldham",
+    "nation": "GBR",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "HOPE FACTORY RACING"
+  },
+  {
+    "id": "10065141039",
+    "name": "Yoren Vanhoudt",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT"
+  },
+  {
+    "id": "10021011796",
+    "name": "Shuntaro Yamada",
+    "nation": "JPN",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "10077030411",
+    "name": "Aubin Villar Thiery",
+    "nation": "FRA",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "ETOILE CYCLISTE CHATEAU THIERRY"
+  },
+  {
+    "id": "10136061678",
+    "name": "Takumi Matsumura",
+    "nation": "JPN",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "NATIONAL INSTITUTE OF TECHNOLOGY GUNMA COLLEGE"
+  },
+  {
+    "id": "10077916848",
+    "name": "Len Geerts",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "WAC - PART OF MERCI POUPOU ACADEMY"
+  },
+  {
+    "id": "10112786328",
+    "name": "Vince Ivens",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "SPORT EN MOEDIG GENK"
+  },
+  {
+    "id": "10064336848",
+    "name": "Jody Mills",
+    "nation": "GBR",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "HUP CC"
+  },
+  {
+    "id": "10140454768",
+    "name": "Mathis Richez",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "PIERRE & SOL - OG CYCLES"
+  },
+  {
+    "id": "10086695146",
+    "name": "Jack Lucas",
+    "nation": "GBR",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "SPECTRUM RACING"
+  },
+  {
+    "id": "10132356985",
+    "name": "Axel Schepens",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "ATAR - VAN GORP PROJECTS CT"
+  },
+  {
+    "id": "10084296620",
+    "name": "Grégoire Wautelet",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "team": "ENTENTE CYCLISTE DE WALLONIE"
   }
 ]

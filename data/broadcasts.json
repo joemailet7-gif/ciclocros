@@ -38,5 +38,165 @@
     "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-16-al-23-de-diciembre",
     "checked": "2026-12-18",
     "status": "confirmed"
+  },
+  {
+    "id": "cup1226F",
+    "platform": "Teledeporte / RTVE Play",
+    "region": "Espanya · gratuït",
+    "time": "13:25",
+    "watch": "https://www.rtve.es/play/videos/directo/ciclocross-copa-mundo-26-diciembre/",
+    "url": "https://www.rtve.es/tve/b/teledeporte/modulos/tdp_table_parrilla.php?dia=sabado",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup1226M",
+    "platform": "Teledeporte / RTVE Play",
+    "region": "Espanya · gratuït",
+    "time": "14:55",
+    "watch": "https://www.rtve.es/play/videos/directo/ciclocross-copa-mundo-26-diciembre/",
+    "url": "https://www.rtve.es/tve/b/teledeporte/modulos/tdp_table_parrilla.php?dia=sabado",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup1227F",
+    "platform": "Teledeporte / RTVE Play",
+    "region": "Espanya · gratuït",
+    "time": "13:25",
+    "watch": "https://www.rtve.es/play/videos/directo/ciclocross-copa-mundo-27-diciembre/",
+    "url": "https://www.rtve.es/tve/b/teledeporte/modulos/tdp_table_parrilla.php?dia=domingo",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup1227M",
+    "platform": "Teledeporte / RTVE Play",
+    "region": "Espanya · gratuït",
+    "time": "14:55",
+    "watch": "https://www.rtve.es/play/videos/directo/ciclocross-copa-mundo-27-diciembre/",
+    "url": "https://www.rtve.es/tve/b/teledeporte/modulos/tdp_table_parrilla.php?dia=domingo",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "sp1225F",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "13:35",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "sp1225M",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "15:05",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup1229F",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "13:30",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup1229M",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "15:00",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "sp1230F",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "18:25",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "sp1230M",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "19:55",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "x0101F",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "13:40",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "x0101M",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "14:55",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "sp0102F",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "13:35",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "sp0102M",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "15:15",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup0103F",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "13:30",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
+    "id": "cup0103M",
+    "platform": "HBO Max",
+    "region": "Espanya · subscripció d’esports",
+    "time": "15:00",
+    "watch": "https://www.hbomax.com/es",
+    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+    "checked": "2026-12-24",
+    "status": "confirmed"
   }
 ]

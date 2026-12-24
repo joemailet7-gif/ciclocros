@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 11,
-  "changes": "23/12/2026 · Loenhout: 138 classificats oficials, generals X²O top 5 provisionals i 4 notícies.",
+  "version": 12,
+  "changes": "24/12/2026 · Inscrits de Zolder, Gavere i Namur; tornada de Pieterse i horaris TV de Nadal.",
   "calendar": [
     {
       "id": "cup1127",
@@ -680,9 +680,75 @@
       "cat": "F",
       "date": "2026-12-26",
       "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/gavere-4",
-      "checked": "2026-12-18",
+      "checked": "2026-12-24",
       "status": "confirmed",
-      "time": "13:40"
+      "time": "13:40",
+      "entries": [
+        "10006605680",
+        "10009857305",
+        "10009521643",
+        "10010592885",
+        "10015541303",
+        "Fshirinvananrooij",
+        "10007654694",
+        "Fannemarieworst",
+        "10059824126",
+        "Fmaecabaca",
+        "Fnoimoes",
+        "10066772861",
+        "10009876806",
+        "Flisondesprez",
+        "10066750027",
+        "Falexandravalade",
+        "10011037772",
+        "10005976190",
+        "Fsaracuetovega",
+        "Fanalopezburgos",
+        "Fmariaivarssirera",
+        "Fnoavegabilbao",
+        "Frebekkaestermann",
+        "Fsiobhankelly",
+        "Falyssasarkisov",
+        "Felizabethgunsalus",
+        "Fmiaaseltine",
+        "Flidiacusack",
+        "Flaurenzoerner",
+        "Flylliesonnemann",
+        "Fjorjabond",
+        "Fannaolesen",
+        "Fzoebackstedt",
+        "10023505811",
+        "Famyperryman",
+        "10047782887",
+        "Fbarborabukovska",
+        "Fjitkacabelicka",
+        "Flaylabarthels",
+        "Fmaitebarthels",
+        "Fblankavas",
+        "Freginabruchner",
+        "Faliciareynolds",
+        "10065009885",
+        "10065040807",
+        "Fkionacrabbe",
+        "Fjinsepeeters",
+        "Femelinedetilleux",
+        "Filkenseynave",
+        "Fxennadebruyckere",
+        "Fjanadobbelaere",
+        "10010998972",
+        "10030539523",
+        "Fgiorgiapellizotti",
+        "10029177580",
+        "Felisaferri",
+        "Fnicoleazzetti",
+        "10014819964",
+        "Fnadjaheigl",
+        "Fnorafischer",
+        "Fviktoriachladonova",
+        "Fdorotavojtiskova",
+        "Fidaullstrand"
+      ],
+      "entryUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/570/570.pdf?t=1797933229"
     },
     {
       "id": "cup1226M",
@@ -690,9 +756,87 @@
       "cat": "M",
       "date": "2026-12-26",
       "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/gavere-4",
-      "checked": "2026-12-18",
+      "checked": "2026-12-24",
       "status": "confirmed",
-      "time": "15:10"
+      "time": "15:10",
+      "entries": [
+        "MvdP",
+        "Mtibordelgrosso",
+        "10008705833",
+        "10016519484",
+        "10023356166",
+        "10023320093",
+        "Mdavidhaverdings",
+        "Mremondelnoije",
+        "Mmielstorms",
+        "Mnickklijn",
+        "10065004835",
+        "10007155651",
+        "10064921777",
+        "10016322757",
+        "10065014333",
+        "10064931679",
+        "Memielverstrynge",
+        "WvA",
+        "Mviktorvandenberghe",
+        "Mwoutjanssen",
+        "Msildebrauwere",
+        "Mjarnobellens",
+        "Mmartingroslambert",
+        "Mtimothegabriel",
+        "10067510566",
+        "10072513948",
+        "Mjorisdelbove",
+        "Mugoananie",
+        "10040928425",
+        "Mmariojunquerasanmillan",
+        "Mgonzaloinguanzomacho",
+        "Mmiguelrodrigueznovoa",
+        "Munaxgalancortazar",
+        "Mmartinfernandezgarcia",
+        "Mjoelpastorteruel",
+        "10009746763",
+        "10034779534",
+        "10048529282",
+        "10036400848",
+        "10131361929",
+        "10046134190",
+        "Mfilippofontana",
+        "10007946102",
+        "10011230055",
+        "Mettorefabbro",
+        "Mnicolaparenti",
+        "Mfilippocecchi",
+        "10030353809",
+        "10023574923",
+        "10016225959",
+        "10006629326",
+        "Mkrystofbazant",
+        "10092747542",
+        "Mmaximiliankerl",
+        "Mdylanzakrajsek",
+        "Mandrewstrohmeyer",
+        "Mjulesvankempen",
+        "Mcalvinconaway",
+        "Maidanvollmuth",
+        "Methanbrown",
+        "10068220282",
+        "Mcardenking",
+        "Mlukewalter",
+        "Mfrederickjunge",
+        "Mdavidrisberg",
+        "Mpaulgreijus",
+        "Mvilmerekman",
+        "10022873085",
+        "Mtylerclark",
+        "Mrhettbates",
+        "Mmarkfagnan",
+        "Mloicsavard",
+        "10036592525",
+        "Mdriesbruynseels",
+        "10016653264"
+      ],
+      "entryUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/615/615.pdf?t=1797933230"
     },
     {
       "id": "cup1227F",
@@ -700,9 +844,86 @@
       "cat": "F",
       "date": "2026-12-27",
       "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/namur-7",
-      "checked": "2026-12-18",
+      "checked": "2026-12-24",
       "status": "confirmed",
-      "time": "13:40"
+      "time": "13:40",
+      "entries": [
+        "10006605680",
+        "10009857305",
+        "10009521643",
+        "10010592885",
+        "10015541303",
+        "10023433665",
+        "Fshirinvananrooij",
+        "10007654694",
+        "Fannemarieworst",
+        "10059824126",
+        "Fmaecabaca",
+        "10066772861",
+        "10009876806",
+        "Flisondesprez",
+        "10066750027",
+        "Falexandravalade",
+        "Froxanneporlier",
+        "10011037772",
+        "10005976190",
+        "Fsaracuetovega",
+        "Fanalopezburgos",
+        "Fmariaivarssirera",
+        "Fnoavegabilbao",
+        "Flunacarriohernandez",
+        "Frebekkaestermann",
+        "Fsidneymcgill",
+        "10062380680",
+        "Fsiobhankelly",
+        "Falyssasarkisov",
+        "Felizabethgunsalus",
+        "Fkayamusgrave",
+        "Fmiaaseltine",
+        "Flidiacusack",
+        "Flylliesonnemann",
+        "Fjorjabond",
+        "Fannaolesen",
+        "Fzoebackstedt",
+        "10023505811",
+        "Fannakay",
+        "Fhopeinglis",
+        "Famyperryman",
+        "10047782887",
+        "10047765309",
+        "Fbarborasislova",
+        "Fjitkacabelicka",
+        "10034998489",
+        "Flivwenzel",
+        "Freginabruchner",
+        "Faliciareynolds",
+        "Fmillenielsen",
+        "10065009885",
+        "10008128984",
+        "10065040807",
+        "Femelinedetilleux",
+        "10065219144",
+        "Filkenseynave",
+        "Fxennadebruyckere",
+        "Fjulinedelcommune",
+        "Fsannelaurijssen",
+        "Fjanadobbelaere",
+        "10010998972",
+        "10030539523",
+        "10009420704",
+        "Fgiorgiapellizotti",
+        "Felisaferri",
+        "Fnicoleazzetti",
+        "Fkaijabudde",
+        "Fdianasteffenhagen",
+        "Fnadjaheigl",
+        "Fnorafischer",
+        "Fviktoriachladonova",
+        "Fdorotavojtiskova",
+        "Ffreyawhiteside",
+        "Fidaullstrand"
+      ],
+      "entryUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/608/608.pdf?t=1797935071"
     },
     {
       "id": "cup1227M",
@@ -710,9 +931,88 @@
       "cat": "M",
       "date": "2026-12-27",
       "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/namur-7",
-      "checked": "2026-12-18",
+      "checked": "2026-12-24",
       "status": "confirmed",
-      "time": "15:10"
+      "time": "15:10",
+      "entries": [
+        "Mtibordelgrosso",
+        "10008705833",
+        "10016519484",
+        "10023356166",
+        "10023320093",
+        "Mdavidhaverdings",
+        "Mremondelnoije",
+        "Mmielstorms",
+        "10023072341",
+        "10065004835",
+        "10007155651",
+        "10064921777",
+        "10016322757",
+        "10065014333",
+        "10064931679",
+        "Memielverstrynge",
+        "Mtoonvandebosch",
+        "WvA",
+        "Mclementhorny",
+        "Mantoinejamin",
+        "Mlarsdaelmans",
+        "Maubinsparfel",
+        "Mmartingroslambert",
+        "Mtimothegabriel",
+        "10067510566",
+        "10072513948",
+        "Mjorisdelbove",
+        "Mtristanverrier",
+        "10077030411",
+        "10009004715",
+        "10040928425",
+        "Mmariojunquerasanmillan",
+        "Mgonzaloinguanzomacho",
+        "Mmiguelrodrigueznovoa",
+        "Munaxgalancortazar",
+        "Mmartinfernandezgarcia",
+        "Mjoelpastorteruel",
+        "10009746763",
+        "10034779534",
+        "10048529282",
+        "Mmaxheineroertzen",
+        "10036469556",
+        "10036400848",
+        "10131361929",
+        "10046134190",
+        "Mtomwendel",
+        "Mfilippofontana",
+        "10007946102",
+        "10011230055",
+        "Mettorefabbro",
+        "10023574923",
+        "10006629326",
+        "10092747542",
+        "Mmaximiliankerl",
+        "Mpatriklienert",
+        "Mericbrunner",
+        "Mmilesmattern",
+        "Mdylanzakrajsek",
+        "Mandrewstrohmeyer",
+        "Maidanvollmuth",
+        "Mdylanhaynes",
+        "Mcardenking",
+        "Mlukewalter",
+        "Mjackbillowitz",
+        "Mfinnwestover",
+        "Mdavidrisberg",
+        "Mpaulgreijus",
+        "Mvilmerekman",
+        "10022873085",
+        "Mtylerclark",
+        "Mrhettbates",
+        "Mmarkfagnan",
+        "Mloicsavard",
+        "10036592525",
+        "Mdriesbruynseels",
+        "10016653264"
+      ],
+      "entryUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/609/609.pdf?t=1797935072"
     },
     {
       "id": "cup1229F",
@@ -910,9 +1210,57 @@
       "cat": "F",
       "date": "2026-12-25",
       "url": "https://www.superprestigecyclocross.be/nl/kalender/2026-2027/heusden-zolder",
-      "checked": "2026-12-20",
+      "checked": "2026-12-24",
       "status": "confirmed",
-      "time": "13:40"
+      "time": "13:40",
+      "entries": [
+        "10066772861",
+        "10034998489",
+        "10010592885",
+        "10015541303",
+        "10023433665",
+        "10007654694",
+        "10023336564",
+        "10065009885",
+        "10009876806",
+        "10011037772",
+        "10009420704",
+        "Fgiorgiapellizotti",
+        "Felizabethgunsalus",
+        "10029177580",
+        "Fkayamusgrave",
+        "10008128984",
+        "Frebekkaestermann",
+        "Fzoeroche",
+        "10022713946",
+        "Freginabruchner",
+        "10061143023",
+        "Fanniekmos",
+        "Fzitapeeters",
+        "10020779606",
+        "Ffreyawhiteside",
+        "Fhankavikova",
+        "Fdianasteffenhagen",
+        "Fpemhoefmans",
+        "Fidaullstrand",
+        "Felsawestenfelder",
+        "10065232985",
+        "Falicecolling",
+        "Fsannelaurijssen",
+        "Fnettecoppens",
+        "Faliciareynolds",
+        "Ffemkelenferink",
+        "10109635848",
+        "Fselenabas",
+        "10077030209",
+        "10051132320",
+        "Fsterrehendrickx",
+        "10085524880",
+        "Fmeadowwillems",
+        "10065065560",
+        "10023267654"
+      ],
+      "entryUrl": "https://www.superprestigecyclocross.be/storage/programs/file_participants/425/425.pdf?t=1798009137"
     },
     {
       "id": "sp1225M",
@@ -920,9 +1268,86 @@
       "cat": "M",
       "date": "2026-12-25",
       "url": "https://www.superprestigecyclocross.be/nl/kalender/2026-2027/heusden-zolder",
-      "checked": "2026-12-20",
+      "checked": "2026-12-24",
       "status": "confirmed",
-      "time": "15:10"
+      "time": "15:10",
+      "entries": [
+        "10064921777",
+        "10009004715",
+        "10016519484",
+        "Myordicorsus",
+        "10040928425",
+        "Mericbrunner",
+        "Mtoonvandebosch",
+        "10006912646",
+        "10016225959",
+        "Mwoutjanssen",
+        "Mandrewstrohmeyer",
+        "Mclementhorny",
+        "10010779310",
+        "Mkenaydemoyer",
+        "Maidanvollmuth",
+        "Mmatsvandeneynde",
+        "10068220282",
+        "Mpatriklienert",
+        "10016653264",
+        "Mkaydebruyckere",
+        "Mantonferdinande",
+        "Mrhettbates",
+        "Mmielstorms",
+        "Mcardenking",
+        "Mmartinfernandezgarcia",
+        "10046134190",
+        "10065005542",
+        "10068081250",
+        "Marnebaers",
+        "10036592525",
+        "Mantoinejamin",
+        "10066699406",
+        "Mangelfernandezechevarria",
+        "10075473458",
+        "Mmarkfagnan",
+        "10021324321",
+        "Mnicolaparenti",
+        "Mjackbillowitz",
+        "10023052335",
+        "Mfilippocecchi",
+        "10035006775",
+        "10023072341",
+        "10023116090",
+        "Mmariovegagonzalez",
+        "10138094941",
+        "Mwiesnuyens",
+        "Mfinnwestover",
+        "Mstanvangrieken",
+        "Mgiannivermeersch",
+        "Mloicsavard",
+        "10127339257",
+        "10007945189",
+        "Mjoelpastorteruel",
+        "10030353809",
+        "10121126510",
+        "10065141039",
+        "10021011796",
+        "Mkeanogeens",
+        "10077030411",
+        "10136061678",
+        "Mtimerlier",
+        "10064771732",
+        "10077916848",
+        "10014423577",
+        "10112786328",
+        "10127163445",
+        "Mlevivandijk",
+        "10015530589",
+        "10064336848",
+        "10140454768",
+        "10015532310",
+        "10086695146",
+        "10132356985",
+        "10084296620"
+      ],
+      "entryUrl": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137"
     },
     {
       "id": "sp1230F",
@@ -5766,6 +6191,267 @@
       "url": "https://uitslagen.kbwb-rlvb.com/uitslagen/CCRANKING/CCRANKINGNATDames.pdf",
       "checked": "2026-12-23",
       "status": "confirmed"
+    },
+    {
+      "id": "10023433665",
+      "name": "Puck Pieterse",
+      "nation": "NED",
+      "cat": "F",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/425/425.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "FENIX-PREMIER TECH",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/2026_Cyclocross_Maasmechelen_women_1_Puck_Pieterse.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_1_Puck_Pieterse.jpg",
+      "imageAuthor": "Hoebele",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "10085524880",
+      "name": "Lukene Trujillano Gotxi",
+      "nation": "ESP",
+      "cat": "F",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/425/425.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "KUSKUMENDI MBT"
+    },
+    {
+      "id": "10065065560",
+      "name": "Febe De Smedt",
+      "nation": "BEL",
+      "cat": "F",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/425/425.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "10023267654",
+      "name": "Judith Alleleijn",
+      "nation": "NED",
+      "cat": "F",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/425/425.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "WIELERVERENIGING BREDA"
+    },
+    {
+      "id": "10010779310",
+      "name": "Hijiri Oda",
+      "nation": "JPN",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "10068220282",
+      "name": "Henry Coote",
+      "nation": "USA",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "10066699406",
+      "name": "Caliste Chainel",
+      "nation": "FRA",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "CLUB CYCLISTE LUNIFEEL"
+    },
+    {
+      "id": "10023052335",
+      "name": "Michiel Mouris",
+      "nation": "NED",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "RED BULL - BORA - HANSGROHE"
+    },
+    {
+      "id": "10035006775",
+      "name": "Rick Meylender",
+      "nation": "LUX",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "UC DIPPACH"
+    },
+    {
+      "id": "10023072341",
+      "name": "Senna Remijn",
+      "nation": "NED",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "ALPECIN-PREMIER TECH"
+    },
+    {
+      "id": "10023116090",
+      "name": "Max Rijvers",
+      "nation": "NED",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "COPPI BO.BURO CYCLING TEAM"
+    },
+    {
+      "id": "10138094941",
+      "name": "François Jacoby",
+      "nation": "BEL",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "BRUSSELS BIG BRACKETS"
+    },
+    {
+      "id": "10127339257",
+      "name": "Kosuke Endo",
+      "nation": "JPN",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "OLANDA BASE/WATERSLEY"
+    },
+    {
+      "id": "10030353809",
+      "name": "Simone Zecchini",
+      "nation": "ITA",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "BELTRAMI TSA - LA RISORSA UMANA"
+    },
+    {
+      "id": "10121126510",
+      "name": "Declan Oldham",
+      "nation": "GBR",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "HOPE FACTORY RACING"
+    },
+    {
+      "id": "10065141039",
+      "name": "Yoren Vanhoudt",
+      "nation": "BEL",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT"
+    },
+    {
+      "id": "10021011796",
+      "name": "Shuntaro Yamada",
+      "nation": "JPN",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "10077030411",
+      "name": "Aubin Villar Thiery",
+      "nation": "FRA",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "ETOILE CYCLISTE CHATEAU THIERRY"
+    },
+    {
+      "id": "10136061678",
+      "name": "Takumi Matsumura",
+      "nation": "JPN",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "NATIONAL INSTITUTE OF TECHNOLOGY GUNMA COLLEGE"
+    },
+    {
+      "id": "10077916848",
+      "name": "Len Geerts",
+      "nation": "BEL",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "WAC - PART OF MERCI POUPOU ACADEMY"
+    },
+    {
+      "id": "10112786328",
+      "name": "Vince Ivens",
+      "nation": "BEL",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "SPORT EN MOEDIG GENK"
+    },
+    {
+      "id": "10064336848",
+      "name": "Jody Mills",
+      "nation": "GBR",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "HUP CC"
+    },
+    {
+      "id": "10140454768",
+      "name": "Mathis Richez",
+      "nation": "BEL",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "PIERRE & SOL - OG CYCLES"
+    },
+    {
+      "id": "10086695146",
+      "name": "Jack Lucas",
+      "nation": "GBR",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "SPECTRUM RACING"
+    },
+    {
+      "id": "10132356985",
+      "name": "Axel Schepens",
+      "nation": "BEL",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "ATAR - VAN GORP PROJECTS CT"
+    },
+    {
+      "id": "10084296620",
+      "name": "Grégoire Wautelet",
+      "nation": "BEL",
+      "cat": "M",
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "team": "ENTENTE CYCLISTE DE WALLONIE"
     }
   ],
   "results": [
@@ -26125,6 +26811,44 @@
   ],
   "news": [
     {
+      "id": "zolderpuck24",
+      "date": "2026-12-24",
+      "tag": "Prèvia",
+      "title": "Puck Pieterse, inscrita a la cursa de Nadal de Zolder",
+      "body": "Foto d’arxiu. La neerlandesa figura a la llista oficial amb el dorsal 5, al costat de Marie Schreiber, Inge van der Heijden i Amandine Fouquenet. L’elit femenina surt a les 13:40 i la masculina a les 15:10. Les inscripcions no garanteixen la sortida.",
+      "race": "sp1225F",
+      "people": [
+        "10023433665",
+        "10034998489",
+        "10010592885",
+        "10066772861"
+      ],
+      "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/425/425.pdf?t=1798009137",
+      "checked": "2026-12-24",
+      "status": "confirmed",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/2026_Cyclocross_Maasmechelen_women_1_Puck_Pieterse.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_1_Puck_Pieterse.jpg",
+      "imageAuthor": "Hoebele",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "gavere-namur24",
+      "date": "2026-12-24",
+      "tag": "Prèvia",
+      "title": "Gavere i Namur: publicades les llistes de la Copa del Món",
+      "body": "Van der Poel, Van Aert i Thibau Nys són a la llista d’inscrits de Gavere. Van Aert també figura a la de Namur. L’agenda incorpora les identitats verificades de les llistes (sense suplents); no són resultats ni garantia de participació.",
+      "race": "cup1226M",
+      "people": [
+        "MvdP",
+        "WvA",
+        "10065004835"
+      ],
+      "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/615/615.pdf?t=1797933230",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
       "id": "loenhout23m",
       "date": "2026-12-23",
       "tag": "Resultats",
@@ -26779,6 +27503,166 @@
       "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-16-al-23-de-diciembre",
       "checked": "2026-12-18",
       "status": "confirmed"
+    },
+    {
+      "id": "cup1226F",
+      "platform": "Teledeporte / RTVE Play",
+      "region": "Espanya · gratuït",
+      "time": "13:25",
+      "watch": "https://www.rtve.es/play/videos/directo/ciclocross-copa-mundo-26-diciembre/",
+      "url": "https://www.rtve.es/tve/b/teledeporte/modulos/tdp_table_parrilla.php?dia=sabado",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "cup1226M",
+      "platform": "Teledeporte / RTVE Play",
+      "region": "Espanya · gratuït",
+      "time": "14:55",
+      "watch": "https://www.rtve.es/play/videos/directo/ciclocross-copa-mundo-26-diciembre/",
+      "url": "https://www.rtve.es/tve/b/teledeporte/modulos/tdp_table_parrilla.php?dia=sabado",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "cup1227F",
+      "platform": "Teledeporte / RTVE Play",
+      "region": "Espanya · gratuït",
+      "time": "13:25",
+      "watch": "https://www.rtve.es/play/videos/directo/ciclocross-copa-mundo-27-diciembre/",
+      "url": "https://www.rtve.es/tve/b/teledeporte/modulos/tdp_table_parrilla.php?dia=domingo",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "cup1227M",
+      "platform": "Teledeporte / RTVE Play",
+      "region": "Espanya · gratuït",
+      "time": "14:55",
+      "watch": "https://www.rtve.es/play/videos/directo/ciclocross-copa-mundo-27-diciembre/",
+      "url": "https://www.rtve.es/tve/b/teledeporte/modulos/tdp_table_parrilla.php?dia=domingo",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "sp1225F",
+      "platform": "HBO Max",
+      "region": "Espanya · subscripció d’esports",
+      "time": "13:35",
+      "watch": "https://www.hbomax.com/es",
+      "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "sp1225M",
+      "platform": "HBO Max",
+      "region": "Espanya · subscripció d’esports",
+      "time": "15:05",
+      "watch": "https://www.hbomax.com/es",
+      "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "cup1229F",
+      "platform": "HBO Max",
+      "region": "Espanya · subscripció d’esports",
+      "time": "13:30",
+      "watch": "https://www.hbomax.com/es",
+      "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "cup1229M",
+      "platform": "HBO Max",
+      "region": "Espanya · subscripció d’esports",
+      "time": "15:00",
+      "watch": "https://www.hbomax.com/es",
+      "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "sp1230F",
+      "platform": "HBO Max",
+      "region": "Espanya · subscripció d’esports",
+      "time": "18:25",
+      "watch": "https://www.hbomax.com/es",
+      "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "sp1230M",
+      "platform": "HBO Max",
+      "region": "Espanya · subscripció d’esports",
+      "time": "19:55",
+      "watch": "https://www.hbomax.com/es",
+      "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "x0101F",
+      "platform": "HBO Max",
+      "region": "Espanya · subscripció d’esports",
+      "time": "13:40",
+      "watch": "https://www.hbomax.com/es",
+      "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "x0101M",
+      "platform": "HBO Max",
+      "region": "Espanya · subscripció d’esports",
+      "time": "14:55",
+      "watch": "https://www.hbomax.com/es",
+      "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "sp0102F",
+      "platform": "HBO Max",
+      "region": "Espanya · subscripció d’esports",
+      "time": "13:35",
+      "watch": "https://www.hbomax.com/es",
+      "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "sp0102M",
+      "platform": "HBO Max",
+      "region": "Espanya · subscripció d’esports",
+      "time": "15:15",
+      "watch": "https://www.hbomax.com/es",
+      "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "cup0103F",
+      "platform": "HBO Max",
+      "region": "Espanya · subscripció d’esports",
+      "time": "13:30",
+      "watch": "https://www.hbomax.com/es",
+      "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+      "checked": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "id": "cup0103M",
+      "platform": "HBO Max",
+      "region": "Espanya · subscripció d’esports",
+      "time": "15:00",
+      "watch": "https://www.hbomax.com/es",
+      "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
+      "checked": "2026-12-24",
+      "status": "confirmed"
     }
   ],
   "circuits": [
@@ -26916,7 +27800,8 @@
       "name": "FENIX-PREMIER TECH",
       "members": [
         "10009857305",
-        "Fbarborabukovska"
+        "Fbarborabukovska",
+        "10023433665"
       ]
     },
     {
@@ -27100,7 +27985,8 @@
       "id": "t22",
       "name": "HOPE FACTORY RACING",
       "members": [
-        "10016225959"
+        "10016225959",
+        "10121126510"
       ]
     },
     {
@@ -27233,7 +28119,8 @@
       "name": "ALPECIN-PREMIER TECH",
       "members": [
         "Mtibordelgrosso",
-        "MvdP"
+        "MvdP",
+        "10023072341"
       ]
     },
     {
@@ -27458,7 +28345,8 @@
       "id": "t68",
       "name": "ATAR - VAN GORP PROJECTS CT",
       "members": [
-        "Mthomasverheyen"
+        "Mthomasverheyen",
+        "10132356985"
       ]
     },
     {
@@ -27480,7 +28368,8 @@
       "id": "t71",
       "name": "RED BULL - BORA - HANSGROHE",
       "members": [
-        "Mgiannivermeersch"
+        "Mgiannivermeersch",
+        "10023052335"
       ]
     },
     {
@@ -27592,7 +28481,8 @@
       "id": "t87",
       "name": "OLANDA BASE/WATERSLEY",
       "members": [
-        "10021324321"
+        "10021324321",
+        "10127339257"
       ]
     },
     {
@@ -27628,7 +28518,8 @@
       "id": "t92",
       "name": "ETOILE CYCLISTE CHATEAU THIERRY",
       "members": [
-        "10077030209"
+        "10077030209",
+        "10077030411"
       ]
     },
     {
@@ -27663,7 +28554,8 @@
       "id": "t97",
       "name": "CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT",
       "members": [
-        "10015530589"
+        "10015530589",
+        "10065141039"
       ]
     },
     {
@@ -27774,7 +28666,8 @@
       "id": "t112",
       "name": "WAC - PART OF MERCI POUPOU ACADEMY",
       "members": [
-        "10090182193"
+        "10090182193",
+        "10077916848"
       ]
     },
     {
@@ -27796,6 +28689,97 @@
       "name": "PEAK PURSUITS",
       "members": [
         "10097828928"
+      ]
+    },
+    {
+      "id": "t116",
+      "name": "KUSKUMENDI MBT",
+      "members": [
+        "10085524880"
+      ]
+    },
+    {
+      "id": "t117",
+      "name": "WIELERVERENIGING BREDA",
+      "members": [
+        "10023267654"
+      ]
+    },
+    {
+      "id": "t118",
+      "name": "CLUB CYCLISTE LUNIFEEL",
+      "members": [
+        "10066699406"
+      ]
+    },
+    {
+      "id": "t119",
+      "name": "UC DIPPACH",
+      "members": [
+        "10035006775"
+      ]
+    },
+    {
+      "id": "t120",
+      "name": "COPPI BO.BURO CYCLING TEAM",
+      "members": [
+        "10023116090"
+      ]
+    },
+    {
+      "id": "t121",
+      "name": "BRUSSELS BIG BRACKETS",
+      "members": [
+        "10138094941"
+      ]
+    },
+    {
+      "id": "t122",
+      "name": "BELTRAMI TSA - LA RISORSA UMANA",
+      "members": [
+        "10030353809"
+      ]
+    },
+    {
+      "id": "t123",
+      "name": "NATIONAL INSTITUTE OF TECHNOLOGY GUNMA COLLEGE",
+      "members": [
+        "10136061678"
+      ]
+    },
+    {
+      "id": "t124",
+      "name": "SPORT EN MOEDIG GENK",
+      "members": [
+        "10112786328"
+      ]
+    },
+    {
+      "id": "t125",
+      "name": "HUP CC",
+      "members": [
+        "10064336848"
+      ]
+    },
+    {
+      "id": "t126",
+      "name": "PIERRE & SOL - OG CYCLES",
+      "members": [
+        "10140454768"
+      ]
+    },
+    {
+      "id": "t127",
+      "name": "SPECTRUM RACING",
+      "members": [
+        "10086695146"
+      ]
+    },
+    {
+      "id": "t128",
+      "name": "ENTENTE CYCLISTE DE WALLONIE",
+      "members": [
+        "10084296620"
       ]
     }
   ],

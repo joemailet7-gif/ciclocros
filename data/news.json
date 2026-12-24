@@ -1,5 +1,43 @@
 [
   {
+    "id": "zolderpuck24",
+    "date": "2026-12-24",
+    "tag": "Prèvia",
+    "title": "Puck Pieterse, inscrita a la cursa de Nadal de Zolder",
+    "body": "Foto d’arxiu. La neerlandesa figura a la llista oficial amb el dorsal 5, al costat de Marie Schreiber, Inge van der Heijden i Amandine Fouquenet. L’elit femenina surt a les 13:40 i la masculina a les 15:10. Les inscripcions no garanteixen la sortida.",
+    "race": "sp1225F",
+    "people": [
+      "10023433665",
+      "10034998489",
+      "10010592885",
+      "10066772861"
+    ],
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/425/425.pdf?t=1798009137",
+    "checked": "2026-12-24",
+    "status": "confirmed",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/2026_Cyclocross_Maasmechelen_women_1_Puck_Pieterse.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_1_Puck_Pieterse.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "gavere-namur24",
+    "date": "2026-12-24",
+    "tag": "Prèvia",
+    "title": "Gavere i Namur: publicades les llistes de la Copa del Món",
+    "body": "Van der Poel, Van Aert i Thibau Nys són a la llista d’inscrits de Gavere. Van Aert també figura a la de Namur. L’agenda incorpora les identitats verificades de les llistes (sense suplents); no són resultats ni garantia de participació.",
+    "race": "cup1226M",
+    "people": [
+      "MvdP",
+      "WvA",
+      "10065004835"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/615/615.pdf?t=1797933230",
+    "checked": "2026-12-24",
+    "status": "confirmed"
+  },
+  {
     "id": "loenhout23m",
     "date": "2026-12-23",
     "tag": "Resultats",
