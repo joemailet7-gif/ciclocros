@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "version": 13,
-  "changes": "25/12/2026 · Resultats i generals oficials de Zolder; inscrits de Besançon.",
+  "changes": "25/12/2026 · Resultats de Zolder, enllaços a les generals oficials SP i inscrits de Besançon.",
   "files": {
     "calendar": "181ae2f3f42cf284a1efa47b12e2f2ac7a605b0ec494614baf60559b66b5242b",
     "races": "65bd5f89f41d5e4d8dcd9f0fd195ae8775f63f9063748dbec8357290699ed7ac",
     "riders": "51c50a52d2d9536f7eb16f7163893d896cc0cfdf874389a60af587b848092485",
     "results": "80510da9573c486204fd4b340cc1f848d7a242ca650dc0a36a0b6041fa9838c7",
-    "standings": "686a62750948278779c4111f26b820f357985a8847cd5a20748c0608d3764f81",
-    "news": "6b046a3b7c0197f88d1811818396200f3ec7e588063bb269735d94557ab71a1d",
+    "standings": "9d138d8c70bd95c06d4236da08ac974a653c2a1cd39f62f087b56fe4203a2f18",
+    "news": "7957fd96edb03faa51ed223fa4173ccacf3672d763348cf9eacc471cf872743b",
     "broadcasts": "bf6819c167d1a95da86a202c3614db14a9593db21d0a56f9a6fd316b22f004bd",
     "circuits": "d776545f88be5330cc3e2b62f25111f48327cf38e63ad8f2b9b2b609e17c5819",
     "teams": "3ab76c09aa773573ce2037e39e9d841987b7693f3b9ef399c1436bd4164d3a03",
