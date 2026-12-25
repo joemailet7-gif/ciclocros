@@ -1,5 +1,47 @@
 [
   {
+    "id": "zolderresultF25",
+    "date": "2026-12-25",
+    "tag": "Superprestige",
+    "title": "Van Alphen guanya a Zolder; Pieterse, segona en la tornada",
+    "body": "Aniek van Alphen s’imposa en 51:01, set segons davant Puck Pieterse segons l’acta. Kata Blanka Vas és tercera a 17 s. General oficial: Van Alphen 80, Van der Heijden 74 i Betsema 69 punts. La taula de l’app conserva la jornada anterior perquè no admet posicions compartides; consulteu la general completa a l’enllaç. Foto d’arxiu de Pieterse.",
+    "race": "sp1225F",
+    "people": [
+      "10015541303",
+      "10023433665",
+      "Fblankavas"
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1798208062",
+    "checked": "2026-12-25",
+    "status": "confirmed",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/2026_Cyclocross_Maasmechelen_women_1_Puck_Pieterse.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_1_Puck_Pieterse.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "zolderresultM25",
+    "date": "2026-12-25",
+    "tag": "Superprestige",
+    "title": "Joran Wyseure guanya a Zolder i Felipe Orts puja al podi",
+    "body": "Wyseure guanya en 58:23; Yordi Corsus segon a 19 s i Felipe Orts tercer a 25. General oficial: Wyseure 80, Orts 69 i Kevin Kuhn 58 punts. La taula de l’app conserva la jornada anterior perquè no admet posicions compartides; consulteu la general completa a l’enllaç. Foto d’arxiu de Wyseure.",
+    "race": "sp1225M",
+    "people": [
+      "10064921777",
+      "Myordicorsus",
+      "10009004715"
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1798213719",
+    "checked": "2026-12-25",
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Cyclocross_Troyes_2023_ME_016_%28cropped%29.jpg/500px-Cyclocross_Troyes_2023_ME_016_%28cropped%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Cyclocross_Troyes_2023_ME_016_(cropped).jpg",
+    "imageAuthor": "Rz98",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
     "id": "zolderpuck24",
     "date": "2026-12-24",
     "tag": "Prèvia",
