@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": 13,
-  "changes": "25/12/2026 · Resultats de Zolder, enllaços a les generals oficials SP i inscrits de Besançon.",
+  "version": 14,
+  "changes": "26/12/2026 · Actes completes de Gavere i generals UCI; ampliació d’inscrits de Namur i Besançon, horaris i fotos.",
   "files": {
     "calendar": "181ae2f3f42cf284a1efa47b12e2f2ac7a605b0ec494614baf60559b66b5242b",
-    "races": "65bd5f89f41d5e4d8dcd9f0fd195ae8775f63f9063748dbec8357290699ed7ac",
-    "riders": "51c50a52d2d9536f7eb16f7163893d896cc0cfdf874389a60af587b848092485",
-    "results": "80510da9573c486204fd4b340cc1f848d7a242ca650dc0a36a0b6041fa9838c7",
-    "standings": "9d138d8c70bd95c06d4236da08ac974a653c2a1cd39f62f087b56fe4203a2f18",
-    "news": "7957fd96edb03faa51ed223fa4173ccacf3672d763348cf9eacc471cf872743b",
+    "races": "57ccebcdd7104af7301ed05ae874e860c0fe886d1755a8c90a76ce7e31a93f16",
+    "riders": "a6087dd574c0a0198d10beba042028de15cf59893f00330bd8b14009dc2fb158",
+    "results": "97bad9f7b6ca227ff05743d6045b6a6f07f4f9367c8b9b69baf3c1f673831766",
+    "standings": "d8d7e6f76a95317e6a4c378051df09702f4e83cf6fd2d3262993a8a1e06e1149",
+    "news": "605f0e5c761ae37e89b743f8ca651fe8192028df0918c63fde48a23a95e754ba",
     "broadcasts": "bf6819c167d1a95da86a202c3614db14a9593db21d0a56f9a6fd316b22f004bd",
     "circuits": "d776545f88be5330cc3e2b62f25111f48327cf38e63ad8f2b9b2b609e17c5819",
-    "teams": "3ab76c09aa773573ce2037e39e9d841987b7693f3b9ef399c1436bd4164d3a03",
+    "teams": "1ddcd78f1b396b0c8320dad223521af8e048c9fd53457a0f3c12522b80bfe1ab",
     "archive": "a15ebf06fb744b167398a15dd28937d493cfba5192a50624f8a3545d2dddff46"
   }
 }

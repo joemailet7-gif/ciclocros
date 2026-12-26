@@ -25,7 +25,8 @@
     "members": [
       "10009857305",
       "Fbarborabukovska",
-      "10023433665"
+      "10023433665",
+      "Fliserevol"
     ]
   },
   {
@@ -50,7 +51,8 @@
     "members": [
       "10007654694",
       "10009420704",
-      "Fzitapeeters"
+      "Fzitapeeters",
+      "Fjinsepeeters"
     ]
   },
   {
@@ -76,7 +78,9 @@
     "name": "FAS AIRPORT SERVICES - GUERCIOTTI",
     "members": [
       "10030539523",
-      "10011230055"
+      "10011230055",
+      "Felisaferri",
+      "10030718971"
     ]
   },
   {
@@ -89,7 +93,8 @@
       "10016322757",
       "Myordicorsus",
       "Mviktorvandenberghe",
-      "Mkaydebruyckere"
+      "Mkaydebruyckere",
+      "Msildebrauwere"
     ]
   },
   {
@@ -97,7 +102,8 @@
     "name": "SPECIALIZED TMRW",
     "members": [
       "10059824126",
-      "Famandinemuller"
+      "Famandinemuller",
+      "Fanjagrossmann"
     ]
   },
   {
@@ -178,7 +184,8 @@
       "10023320093",
       "10048529282",
       "10046134190",
-      "Fmaecabaca"
+      "Fmaecabaca",
+      "Mcastimmermans"
     ]
   },
   {
@@ -202,7 +209,8 @@
     "members": [
       "10072513948",
       "10067510566",
-      "Flisondesprez"
+      "Flisondesprez",
+      "10091433291"
     ]
   },
   {
@@ -226,7 +234,8 @@
     "members": [
       "10007946102",
       "Fnicoleazzetti",
-      "10061536275"
+      "10061536275",
+      "Mettorefabbro"
     ]
   },
   {
@@ -270,7 +279,8 @@
       "Flidiacusack",
       "Fjorjabond",
       "Mmilesmattern",
-      "Mdylanhaynes"
+      "Mdylanhaynes",
+      "Flylliesonnemann"
     ]
   },
   {
@@ -649,7 +659,8 @@
     "id": "t79",
     "name": "ACT CYCLING APE",
     "members": [
-      "10075473458"
+      "10075473458",
+      "Mlouistanguy"
     ]
   },
   {
@@ -1004,6 +1015,50 @@
     "name": "ENTENTE CYCLISTE DE WALLONIE",
     "members": [
       "10084296620"
+    ]
+  },
+  {
+    "id": "t129",
+    "name": "MA PETITE ENTREPRISE",
+    "members": [
+      "10122009412"
+    ]
+  },
+  {
+    "id": "t130",
+    "name": "UNICAJA - GIJON",
+    "members": [
+      "Flunacarriohernandez",
+      "Mmariojunquerasanmillan",
+      "Madrianpelaezfernandez"
+    ]
+  },
+  {
+    "id": "t131",
+    "name": "TOTALENERGIES",
+    "members": [
+      "Mjorisdelbove"
+    ]
+  },
+  {
+    "id": "t132",
+    "name": "LUCKY SPORT CYCLING TEAM",
+    "members": [
+      "Mvilmerekman"
+    ]
+  },
+  {
+    "id": "t133",
+    "name": "CHARLES LIÉGEOIS CX TEAM",
+    "members": [
+      "Mkeijesolen"
+    ]
+  },
+  {
+    "id": "t134",
+    "name": "TRINX FACTORY TEAM",
+    "members": [
+      "Mpietrocao"
     ]
   }
 ]

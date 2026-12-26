@@ -130,7 +130,12 @@
     "status": "confirmed",
     "team": "777TV CX TEAM",
     "birth": "1999-02-01",
-    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/96afb52b-f210-11f1-bd5d-0050569301fd/1796628848"
+    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/96afb52b-f210-11f1-bd5d-0050569301fd/1796628848",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/2026_Cyclocross_Maasmechelen_women_Aniek_van_Alphen.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Aniek_van_Alphen.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "10030539523",
@@ -166,7 +171,12 @@
     "status": "confirmed",
     "team": "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM",
     "birth": "2001-02-19",
-    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/96afb52b-f210-11f1-bd5d-0050569301fd/1796628848"
+    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/96afb52b-f210-11f1-bd5d-0050569301fd/1796628848",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/2026_Cyclocross_Maasmechelen_women_Amandine_Fouquenet_1.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Amandine_Fouquenet_1.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "10059824126",
@@ -456,7 +466,12 @@
     "status": "confirmed",
     "team": "777TV CX TEAM",
     "birth": "2000-08-18",
-    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/e9c27316-e043-11f1-bd5d-0050569301fd/1794671771"
+    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/e9c27316-e043-11f1-bd5d-0050569301fd/1794671771",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Cameron_Mason_at_Diegem_cyclocross_2025.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Cameron_Mason_at_Diegem_cyclocross_2025.jpg",
+    "imageAuthor": "Spudem",
+    "imageLicense": "CC BY 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
   },
   {
     "id": "10009004715",
@@ -2261,11 +2276,12 @@
     "name": "Sil De Brauwere",
     "nation": "BEL",
     "cat": "M",
-    "url": "https://www.superprestigecyclocross.be/nl/files/5ab96bc7-d089-11f1-bd5d-0050569301fd/1792942377",
-    "checked": "2026-12-18",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702",
+    "checked": "2026-12-26",
     "status": "confirmed",
     "birth": "2005-04-11",
-    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/5a1dbb68-f23c-11f1-bd5d-0050569301fd/1796647644"
+    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/5a1dbb68-f23c-11f1-bd5d-0050569301fd/1796647644",
+    "team": "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM"
   },
   {
     "id": "Mtoonvandebosch",
@@ -3208,9 +3224,10 @@
     "cat": "F",
     "birth": "2007",
     "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
-    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
-    "checked": "2026-12-20",
-    "status": "confirmed"
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/513/513.pdf?t=1798293370",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "team": "CXD TREK BIKES"
   },
   {
     "id": "Fcarmelasolaresgonzalez",
@@ -3241,9 +3258,10 @@
     "cat": "F",
     "birth": "2007",
     "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
-    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/504/504.pdf?t=1797688656",
-    "checked": "2026-12-20",
-    "status": "confirmed"
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/513/513.pdf?t=1798293370",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "team": "UNICAJA - GIJON"
   },
   {
     "id": "Fgaiasantin",
@@ -3417,9 +3435,10 @@
     "cat": "M",
     "birth": "2000",
     "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
-    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
-    "checked": "2026-12-20",
-    "status": "confirmed"
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "team": "TOTALENERGIES"
   },
   {
     "id": "Msoenlepann",
@@ -3461,9 +3480,10 @@
     "cat": "M",
     "birth": "1997",
     "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
-    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
-    "checked": "2026-12-20",
-    "status": "confirmed"
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "team": "UNICAJA - GIJON"
   },
   {
     "id": "Mpaulgreijus",
@@ -3516,9 +3536,10 @@
     "cat": "M",
     "birth": "2007",
     "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
-    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
-    "checked": "2026-12-20",
-    "status": "confirmed"
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "team": "ALE CX TEAM"
   },
   {
     "id": "Mlukewalter",
@@ -3549,9 +3570,10 @@
     "cat": "M",
     "birth": "2007",
     "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
-    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
-    "checked": "2026-12-20",
-    "status": "confirmed"
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "team": "LUCKY SPORT CYCLING TEAM"
   },
   {
     "id": "Mjoelpastorteruel",
@@ -3761,9 +3783,10 @@
     "cat": "F",
     "birth": "2007",
     "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/593/593.pdf?t=1797337119",
-    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/593/593.pdf?t=1797337119",
-    "checked": "2026-12-20",
-    "status": "confirmed"
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/513/513.pdf?t=1798293370",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "team": "FAS AIRPORT SERVICES - GUERCIOTTI"
   },
   {
     "id": "Fjinsepeeters",
@@ -3772,9 +3795,10 @@
     "cat": "F",
     "birth": "1999",
     "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/593/593.pdf?t=1797337119",
-    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/593/593.pdf?t=1797337119",
-    "checked": "2026-12-20",
-    "status": "confirmed"
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/513/513.pdf?t=1798293370",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "team": "DE CEUSTER BOUWKRANEN"
   },
   {
     "id": "10007945189",
@@ -4591,5 +4615,279 @@
     "checked": "2026-12-24",
     "status": "confirmed",
     "team": "ENTENTE CYCLISTE DE WALLONIE"
+  },
+  {
+    "id": "10122009412",
+    "name": "Léa Stern",
+    "nation": "SUI",
+    "cat": "F",
+    "url": "https://www.uec.ch/resources/2025%2520Events/cyclocross%2520youth%2520masters/liste/entry/entry_wom_el.pdf#page=1",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2001",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/513/513.pdf?t=1798293370",
+    "team": "MA PETITE ENTREPRISE"
+  },
+  {
+    "id": "10155902424",
+    "name": "Uxue Galan Cortazar",
+    "nation": "ESP",
+    "cat": "F",
+    "url": "https://www.febici.eus/wp-content/uploads/2025/12/20251213-Clasificaciones-Gorliz.pdf#page=3",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2010",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/513/513.pdf?t=1798293370"
+  },
+  {
+    "id": "10117883272",
+    "name": "Lennox Papi",
+    "nation": "LUX",
+    "cat": "M",
+    "url": "https://acccontern.lu/English/2026F/cross26classements.htm",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2007",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702"
+  },
+  {
+    "id": "10091433291",
+    "name": "Alexis David",
+    "nation": "FRA",
+    "cat": "M",
+    "url": "https://www.uec.ch/resources/2026%20Events/ciclocross/liste/res/59_Results_MU.pdf#page=1",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2005",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702",
+    "team": "AS BIKE RACING / FRANCE LITERIE"
+  },
+  {
+    "id": "10059206154",
+    "name": "Fabian Eder",
+    "nation": "GER",
+    "cat": "M",
+    "url": "https://cyclingaustria.at/images/Resultate/2025/Cyclocross/20250106_3KoniXcrosS.pdf#page=3",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2003",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702"
+  },
+  {
+    "id": "10011196511",
+    "name": "Florian Hamm",
+    "nation": "GER",
+    "cat": "M",
+    "url": "https://www.uec.ch/resources/2021%20Events/cyclocross/liste/entry/entry_mel.pdf#page=1",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "1999",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702"
+  },
+  {
+    "id": "10030718971",
+    "name": "Tommaso Ferri",
+    "nation": "ITA",
+    "cat": "M",
+    "url": "https://www.tagracer.com/public/rte/file/2023/8A41F_20231104_Ospitaletto_Iscritti_C.pdf#page=1",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2004",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702",
+    "team": "FAS AIRPORT SERVICES - GUERCIOTTI"
+  },
+  {
+    "id": "10059315480",
+    "name": "Michael Gaßner",
+    "nation": "GER",
+    "cat": "M",
+    "url": "https://cyclingaustria.at/images/Resultate/2025/Cyclocross/20250106_3KoniXcrosS.pdf#page=3",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "1999",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702"
+  },
+  {
+    "id": "10066151152",
+    "name": "Matteo Garnier",
+    "nation": "FRA",
+    "cat": "M",
+    "url": "https://competitions.ffc.fr/calendrier/competition/2027/C4335091115/vern-sur-seiche-championnat-de-bretagne-u23-h-seniors-h/",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2005",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702"
+  },
+  {
+    "id": "Madrianpelaezfernandez",
+    "name": "Adrian Pelaez Fernandez",
+    "nation": "ESP",
+    "cat": "M",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2008",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702",
+    "team": "UNICAJA - GIJON"
+  },
+  {
+    "id": "10097771536",
+    "name": "Unax Lombraña Velasco",
+    "nation": "ESP",
+    "cat": "M",
+    "url": "https://www.febici.eus/wp-content/uploads/2025/11/20251116-Clasificaciones-Lezama.pdf#page=11",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2005",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702"
+  },
+  {
+    "id": "Fanjagrossmann",
+    "name": "Anja Grossmann",
+    "nation": "SUI",
+    "cat": "F",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/608/608.pdf?t=1797935071",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2008",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/608/608.pdf?t=1797935071",
+    "team": "SPECIALIZED TMRW"
+  },
+  {
+    "id": "Flenaschartl",
+    "name": "Lena Schärtl",
+    "nation": "GER",
+    "cat": "F",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/608/608.pdf?t=1797935071",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "1988",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/608/608.pdf?t=1797935071"
+  },
+  {
+    "id": "Fclarawidell",
+    "name": "Clara Widell",
+    "nation": "SWE",
+    "cat": "F",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/608/608.pdf?t=1797935071",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2007",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/608/608.pdf?t=1797935071"
+  },
+  {
+    "id": "Mkeijesolen",
+    "name": "Keije Solen",
+    "nation": "NED",
+    "cat": "M",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/609/609.pdf?t=1797935072",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2006",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/609/609.pdf?t=1797935072",
+    "team": "CHARLES LIÉGEOIS CX TEAM"
+  },
+  {
+    "id": "Mcastimmermans",
+    "name": "Cas Timmermans",
+    "nation": "NED",
+    "cat": "M",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/609/609.pdf?t=1797935072",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2008",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/609/609.pdf?t=1797935072",
+    "team": "HEIZOMAT - CUBE"
+  },
+  {
+    "id": "Mlouistanguy",
+    "name": "Louis Tanguy",
+    "nation": "FRA",
+    "cat": "M",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/609/609.pdf?t=1797935072",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2006",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/609/609.pdf?t=1797935072",
+    "team": "ACT CYCLING APE"
+  },
+  {
+    "id": "Mpietrocao",
+    "name": "Pietro Cao",
+    "nation": "ITA",
+    "cat": "M",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/609/609.pdf?t=1797935072",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2007",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/609/609.pdf?t=1797935072",
+    "team": "TRINX FACTORY TEAM"
+  },
+  {
+    "id": "Mthierrylaliberte",
+    "name": "Thierry Laliberte",
+    "nation": "CAN",
+    "cat": "M",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/609/609.pdf?t=1797935072",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "1979",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/609/609.pdf?t=1797935072"
+  },
+  {
+    "id": "Fliserevol",
+    "name": "Lise Revol",
+    "nation": "FRA",
+    "cat": "F",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/596/596.pdf?t=1798100162",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2008",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/596/596.pdf?t=1798100162",
+    "team": "FENIX-PREMIER TECH"
+  },
+  {
+    "id": "Flalypichon",
+    "name": "Laly Pichon",
+    "nation": "FRA",
+    "cat": "F",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/596/596.pdf?t=1798100162",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2008",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/596/596.pdf?t=1798100162"
+  },
+  {
+    "id": "Fangelicacoluccini",
+    "name": "Angelica Coluccini",
+    "nation": "ITA",
+    "cat": "F",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/596/596.pdf?t=1798100162",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2007",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/596/596.pdf?t=1798100162"
+  },
+  {
+    "id": "Fmariannaangelicagilioli",
+    "name": "Marianna Angelica Gilioli",
+    "nation": "ITA",
+    "cat": "F",
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/596/596.pdf?t=1798100162",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "birth": "2000",
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/596/596.pdf?t=1798100162"
+  },
+  {
+    "id": "10007573660",
+    "name": "Daan Soete",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/238/238.pdf?t=1640539098",
+    "birth": "1994",
+    "birthUrl": "https://chronorace.blob.core.windows.net/webresources/20211010_cro/entrylist.pdf",
+    "checked": "2026-12-26",
+    "status": "confirmed"
   }
 ]

@@ -1,5 +1,77 @@
 [
   {
+    "id": "gavere26f",
+    "date": "2026-12-26",
+    "tag": "Resultats",
+    "title": "Casasola guanya a Gavere i amplia el lideratge",
+    "body": "Sara Casasola s’imposa en 55:28, amb Zoe Bäckstedt segona a 1:30 i Lucinda Brand tercera a 1:31. A la general de la Copa del Món després de Gavere, Casasola suma 215 punts, Brand 142 i Bäckstedt 136. L’acta també recull una no sortida (Carlotta Borello). Foto d’arxiu de Casasola.",
+    "race": "cup1226F",
+    "people": [
+      "10010998972",
+      "Fzoebackstedt",
+      "10006605680"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/513/513.pdf?t=1798293370",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg/500px-2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_Sara_Casasola.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "gavere26m",
+    "date": "2026-12-26",
+    "tag": "Resultats",
+    "title": "Van der Poel guanya a Gavere davant Nys i Del Grosso",
+    "body": "Mathieu van der Poel és primer en 1:04:06; Thibau Nys acaba a 11 segons i Tibor Del Grosso a 18. Wout van Aert és cinquè a 34 segons. La general segueix encapçalada per Michael Vanthourenhout (150), amb Del Grosso (133) i Joran Wyseure (127). Foto d’arxiu de Van der Poel.",
+    "race": "cup1226M",
+    "people": [
+      "MvdP",
+      "10065004835",
+      "Mtibordelgrosso",
+      "WvA",
+      "10007155651",
+      "10064921777"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/514/514.pdf?t=1798299702",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Mathieu_van_der_Poel_%2824397231172%29.jpg/500px-Mathieu_van_der_Poel_%2824397231172%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mathieu_van_der_Poel_(24397231172).jpg",
+    "imageAuthor": "Flowizm",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "id": "gullegembevestigden26",
+    "date": "2026-12-26",
+    "tag": "Superprestige",
+    "title": "Pieterse i Felipe Orts, entre els primers confirmats a Gullegem",
+    "body": "L’organització de la final del Superprestige del 2 de gener anuncia una primera llista parcial de 12 corredors. Entre les dones, Puck Pieterse, Amandine Fouquenet, Inge van der Heijden, Aniek van Alphen i Leonie Bentveld; entre els homes, Felipe Orts, Joran Wyseure, Michael Vanthourenhout i Tim Merlier. No és encara la llista definitiva. Foto d’arxiu de Pieterse.",
+    "race": "sp0102F",
+    "people": [
+      "10023433665",
+      "10066772861",
+      "10010592885",
+      "10015541303",
+      "10023336564",
+      "10009004715",
+      "10064921777",
+      "10007155651",
+      "Mtimerlier"
+    ],
+    "url": "https://cyclocrossgullegem.be/bevestigde-deelnemers/",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/2026_Cyclocross_Maasmechelen_women_1_Puck_Pieterse.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cyclocross_Maasmechelen_women_1_Puck_Pieterse.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
     "id": "zolderresultF25",
     "date": "2026-12-25",
     "tag": "Superprestige",

@@ -538,7 +538,7 @@
     "cat": "F",
     "date": "2026-12-27",
     "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/namur-7",
-    "checked": "2026-12-24",
+    "checked": "2026-12-26",
     "status": "confirmed",
     "time": "13:40",
     "entries": [
@@ -615,7 +615,16 @@
       "Fviktoriachladonova",
       "Fdorotavojtiskova",
       "Ffreyawhiteside",
-      "Fidaullstrand"
+      "Fidaullstrand",
+      "Flaurenmolengraaf",
+      "Famandinemuller",
+      "Fzelielambert",
+      "Felsawestenfelder",
+      "Fbarborabukovska",
+      "10122009412",
+      "Fanjagrossmann",
+      "Flenaschartl",
+      "Fclarawidell"
     ],
     "entryUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/608/608.pdf?t=1797935071"
   },
@@ -625,7 +634,7 @@
     "cat": "M",
     "date": "2026-12-27",
     "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/namur-7",
-    "checked": "2026-12-24",
+    "checked": "2026-12-26",
     "status": "confirmed",
     "time": "15:10",
     "entries": [
@@ -704,7 +713,18 @@
       "Mloicsavard",
       "10036592525",
       "Mdriesbruynseels",
-      "10016653264"
+      "10016653264",
+      "Mkeijesolen",
+      "Mcastimmermans",
+      "Mlouistanguy",
+      "10097771536",
+      "Madrianpelaezfernandez",
+      "10059206154",
+      "10011196511",
+      "10059315480",
+      "Mpietrocao",
+      "Mthierrylaliberte",
+      "10117883272"
     ],
     "entryUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/609/609.pdf?t=1797935072"
   },
@@ -714,7 +734,7 @@
     "cat": "F",
     "date": "2026-12-29",
     "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/besancon-2",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "status": "confirmed",
     "time": "13:40",
     "entries": [
@@ -775,7 +795,16 @@
       "10029177580",
       "Fdianasteffenhagen",
       "Fnorafischer",
-      "Fidaullstrand"
+      "Fidaullstrand",
+      "Ffleurmoors",
+      "Filkenseynave",
+      "10122009412",
+      "Fanjagrossmann",
+      "Fclarawidell",
+      "Fliserevol",
+      "Flalypichon",
+      "Fangelicacoluccini",
+      "Fmariannaangelicagilioli"
     ],
     "entryUrl": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/596/596.pdf?t=1798100162"
   },
@@ -1157,36 +1186,58 @@
     "event": "sp1230",
     "cat": "F",
     "date": "2026-12-30",
-    "url": "https://www.superprestigecyclocross.be/nl/kalender",
-    "checked": "2026-12-18",
-    "status": "confirmed"
+    "url": "https://www.superprestigecyclocross.be/nl/kalender/2026-2027/diegem",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "time": "18:30"
   },
   {
     "id": "sp1230M",
     "event": "sp1230",
     "cat": "M",
     "date": "2026-12-30",
-    "url": "https://www.superprestigecyclocross.be/nl/kalender",
-    "checked": "2026-12-18",
-    "status": "confirmed"
+    "url": "https://www.superprestigecyclocross.be/nl/kalender/2026-2027/diegem",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "time": "20:00"
   },
   {
     "id": "sp0102F",
     "event": "sp0102",
     "cat": "F",
     "date": "2027-01-02",
-    "url": "https://www.superprestigecyclocross.be/nl/kalender",
-    "checked": "2026-12-18",
-    "status": "confirmed"
+    "url": "https://www.superprestigecyclocross.be/nl/kalender/2026-2027/gullegem",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "time": "13:40",
+    "entries": [
+      "10023433665",
+      "10066772861",
+      "10010592885",
+      "10015541303",
+      "10023336564"
+    ],
+    "entryUrl": "https://cyclocrossgullegem.be/bevestigde-deelnemers/"
   },
   {
     "id": "sp0102M",
     "event": "sp0102",
     "cat": "M",
     "date": "2027-01-02",
-    "url": "https://www.superprestigecyclocross.be/nl/kalender",
-    "checked": "2026-12-18",
-    "status": "confirmed"
+    "url": "https://www.superprestigecyclocross.be/nl/kalender/2026-2027/gullegem",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "time": "15:10",
+    "entries": [
+      "10007155651",
+      "10064921777",
+      "10009004715",
+      "Mtimerlier",
+      "10007573660",
+      "Mgiannivermeersch",
+      "10007945189"
+    ],
+    "entryUrl": "https://cyclocrossgullegem.be/bevestigde-deelnemers/"
   },
   {
     "id": "x1101F",
@@ -1572,18 +1623,20 @@
     "event": "x0101",
     "cat": "F",
     "date": "2027-01-01",
-    "url": "https://x2otrofee.be/",
-    "checked": "2026-12-18",
-    "status": "confirmed"
+    "url": "https://gpsvennys.be/programma/",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "time": "13:45"
   },
   {
     "id": "x0101M",
     "event": "x0101",
     "cat": "M",
     "date": "2027-01-01",
-    "url": "https://x2otrofee.be/",
-    "checked": "2026-12-18",
-    "status": "confirmed"
+    "url": "https://gpsvennys.be/programma/",
+    "checked": "2026-12-26",
+    "status": "confirmed",
+    "time": "15:00"
   },
   {
     "id": "x0207F",
