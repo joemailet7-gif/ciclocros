@@ -101,12 +101,12 @@
   },
   {
     "id": "cup1229F",
-    "platform": "HBO Max",
-    "region": "Espanya · subscripció d’esports",
-    "time": "13:30",
-    "watch": "https://www.hbomax.com/es",
-    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
-    "checked": "2026-12-24",
+    "platform": "RTVE Play",
+    "region": "Espanya · gratuït · emissió de la jornada",
+    "time": "13:25",
+    "watch": "https://www.rtve.es/play/videos/directo/canales-lineales/ciclocross-copa-mundo-29-diciembre/",
+    "url": "https://www.rtve.es/play/videos/directo/canales-lineales/ciclocross-copa-mundo-29-diciembre/",
+    "checked": "2026-12-27",
     "status": "confirmed"
   },
   {
@@ -181,12 +181,12 @@
   },
   {
     "id": "cup0103F",
-    "platform": "HBO Max",
-    "region": "Espanya · subscripció d’esports",
-    "time": "13:30",
-    "watch": "https://www.hbomax.com/es",
-    "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-23-de-diciembre-al-6-de-enero",
-    "checked": "2026-12-24",
+    "platform": "RTVE Play",
+    "region": "Espanya · gratuït · emissió de la jornada",
+    "time": "13:25",
+    "watch": "https://www.rtve.es/play/videos/directo/deportes/ciclocross-copa-mundo-3-enero/",
+    "url": "https://www.rtve.es/play/videos/directo/deportes/ciclocross-copa-mundo-3-enero/",
+    "checked": "2026-12-27",
     "status": "confirmed"
   },
   {
