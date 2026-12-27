@@ -1,5 +1,72 @@
 [
   {
+    "id": "namur27f",
+    "date": "2026-12-27",
+    "tag": "Resultats",
+    "title": "Lucinda Brand guanya a Namur; Casasola conserva el lideratge",
+    "body": "Brand guanya a la Ciutadella de Namur en 50:13. Sara Casasola és segona a 26 segons i Puck Pieterse tercera a 1:18. A la general de la Copa del Món després de set jornades, Casasola té 245 punts, Brand 182 i Manon Bakker 146. Tres corredores no han pres la sortida. Foto d’arxiu de Brand.",
+    "race": "cup1227F",
+    "people": [
+      "10006605680",
+      "10010998972",
+      "10023433665"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/520/520.pdf?t=1798379353",
+    "checked": "2026-12-27",
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Lucinda_Brand_%282020%29.jpg/500px-Lucinda_Brand_%282020%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Lucinda_Brand_(2020).jpg",
+    "imageAuthor": "Joost Pauwels",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "id": "namur27m",
+    "date": "2026-12-27",
+    "tag": "Resultats",
+    "title": "Wout van Aert s’imposa a la Copa del Món de Namur",
+    "body": "Van Aert guanya en 56:57, amb Tibor Del Grosso a 16 segons i Emiel Verstrynge a 21. Felipe Orts acaba quinzè a 2:55. A la general després de Namur lidera Michael Vanthourenhout amb 169 punts, seguit de Del Grosso (163) i Joran Wyseure (142). Foto d’arxiu de Van Aert.",
+    "race": "cup1227M",
+    "people": [
+      "WvA",
+      "Mtibordelgrosso",
+      "Memielverstrynge",
+      "10009004715"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/521/521.pdf?t=1798384777",
+    "checked": "2026-12-27",
+    "status": "confirmed",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Wout_Van_Aert_%2824505479255%29.jpg/500px-Wout_Van_Aert_%2824505479255%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Wout_Van_Aert_(24505479255).jpg",
+    "imageAuthor": "Flowizm",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "id": "besancon29tv",
+    "date": "2026-12-27",
+    "tag": "Televisió",
+    "title": "RTVE Play anuncia la jornada de Besançon",
+    "body": "RTVE Play anuncia l’emissió gratuïta de la Copa del Món a Besançon el dimarts 29 de desembre a partir de les 13:25 (hora peninsular). Les sortides són a les 13:40 i 15:10. L’hora específica d’inici de retransmissió de la prova masculina encara no consta a la fitxa de RTVE.",
+    "race": "cup1229F",
+    "people": [],
+    "url": "https://www.rtve.es/play/videos/directo/canales-lineales/ciclocross-copa-mundo-29-diciembre/",
+    "checked": "2026-12-27",
+    "status": "confirmed"
+  },
+  {
+    "id": "zonhoven03tv",
+    "date": "2026-12-27",
+    "tag": "Televisió",
+    "title": "RTVE Play també anuncia la jornada de Zonhoven",
+    "body": "RTVE Play anuncia l’emissió gratuïta de la Copa del Món a Zonhoven el diumenge 3 de gener, a partir de les 13:25 (hora peninsular). Les sortides són a les 13:40 i 15:10. L’hora específica d’inici de retransmissió de la prova masculina encara no consta a la fitxa de RTVE.",
+    "race": "cup0103F",
+    "people": [],
+    "url": "https://www.rtve.es/play/videos/directo/deportes/ciclocross-copa-mundo-3-enero/",
+    "checked": "2026-12-27",
+    "status": "confirmed"
+  },
+  {
     "id": "gavere26f",
     "date": "2026-12-26",
     "tag": "Resultats",

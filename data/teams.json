@@ -80,7 +80,8 @@
       "10030539523",
       "10011230055",
       "Felisaferri",
-      "10030718971"
+      "10030718971",
+      "Fgiorgiapellizotti"
     ]
   },
   {
@@ -94,7 +95,8 @@
       "Myordicorsus",
       "Mviktorvandenberghe",
       "Mkaydebruyckere",
-      "Msildebrauwere"
+      "Msildebrauwere",
+      "Mlarsdaelmans"
     ]
   },
   {
@@ -103,7 +105,8 @@
     "members": [
       "10059824126",
       "Famandinemuller",
-      "Fanjagrossmann"
+      "Fanjagrossmann",
+      "10062380680"
     ]
   },
   {
@@ -302,7 +305,8 @@
       "Fmiaaseltine",
       "Mericbrunner",
       "Mdylanzakrajsek",
-      "Mandrewstrohmeyer"
+      "Mandrewstrohmeyer",
+      "Maidanvollmuth"
     ]
   },
   {
@@ -499,7 +503,8 @@
     "id": "t57",
     "name": "BH-WALLONIE MTB TEAM",
     "members": [
-      "Mclementhorny"
+      "Mclementhorny",
+      "Mantoinejamin"
     ]
   },
   {
@@ -535,13 +540,6 @@
     "name": "D.O.S. VZW",
     "members": [
       "Mgiellejeune"
-    ]
-  },
-  {
-    "id": "t63",
-    "name": "AARCO",
-    "members": [
-      "Mantoinejamin"
     ]
   },
   {
@@ -581,13 +579,6 @@
     "members": [
       "Mthomasverheyen",
       "10132356985"
-    ]
-  },
-  {
-    "id": "t69",
-    "name": "U.V.C.A. TROYES",
-    "members": [
-      "Froxanneporlier"
     ]
   },
   {
@@ -660,7 +651,8 @@
     "name": "ACT CYCLING APE",
     "members": [
       "10075473458",
-      "Mlouistanguy"
+      "Mlouistanguy",
+      "Froxanneporlier"
     ]
   },
   {
@@ -826,13 +818,6 @@
     "name": "EC MAYENNAISE",
     "members": [
       "10014423577"
-    ]
-  },
-  {
-    "id": "t103",
-    "name": "TRINITY RACING",
-    "members": [
-      "10062380680"
     ]
   },
   {
@@ -1059,6 +1044,13 @@
     "name": "TRINX FACTORY TEAM",
     "members": [
       "Mpietrocao"
+    ]
+  },
+  {
+    "id": "t135",
+    "name": "DECATHLON CMA CGM",
+    "members": [
+      "Maubinsparfel"
     ]
   }
 ]
