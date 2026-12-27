@@ -398,12 +398,16 @@
       "highlight": "14. general Copa del Món (26/12/2026)",
       "snapshot": "2026-12-26",
       "rankingUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
-      "photoAvailable": false,
+      "photoAvailable": true,
       "x": 1200,
       "y": 0,
       "width": 600,
       "height": 900,
-      "sprite": "fitxes-ciclocros-3.webp"
+      "sprite": "fitxes-ciclocros-7.webp",
+      "photoAuthor": "Joost Pauwels",
+      "photoLicense": "CC0",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Danny_Van_Lierop_(2021).jpg",
+      "photoLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "10016519484",
@@ -544,12 +548,16 @@
       "highlight": "22. general Copa del Món (26/12/2026)",
       "snapshot": "2026-12-26",
       "rankingUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/490/490.pdf?t=1797843808",
-      "photoAvailable": false,
-      "x": 600,
+      "photoAvailable": true,
+      "x": 1800,
       "y": 0,
       "width": 600,
       "height": 900,
-      "sprite": "fitxes-ciclocros-4.webp"
+      "sprite": "fitxes-ciclocros-7.webp",
+      "photoAuthor": "Joost Pauwels",
+      "photoLicense": "CC0",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Bailey_Groenendaal_(2021).jpg",
+      "photoLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "Mjarnobellens",
@@ -1012,12 +1020,16 @@
       "highlight": "22. general Copa del Món (26/12/2026)",
       "snapshot": "2026-12-26",
       "rankingUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/489/489.pdf?t=1798293389",
-      "photoAvailable": false,
-      "x": 1800,
+      "photoAvailable": true,
+      "x": 0,
       "y": 900,
       "width": 600,
       "height": 900,
-      "sprite": "fitxes-ciclocros-6.webp"
+      "sprite": "fitxes-ciclocros-7.webp",
+      "photoAuthor": "Cs-wolves",
+      "photoLicense": "CC BY-SA 4.0",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Alyssa_Sarkisov_-_2026_UCI_Road_World_Championships_(Women%27s_under-23_road_race).jpg",
+      "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "10009876806",
