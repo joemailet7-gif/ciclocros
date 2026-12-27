@@ -1,0 +1,656 @@
+{
+  "version": 1,
+  "checked": "2026-12-27",
+  "races": {
+    "cup1127F": [
+      {
+        "date": "2026-11-27",
+        "category": "F",
+        "event": "cup1127",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-01-ostrava-full-race-ladies/",
+        "title": "Cyclo-Cross World Cup 2027 – 01 – Ostrava [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 27, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      },
+      {
+        "date": "2026-11-27",
+        "category": "F",
+        "event": "cup1127",
+        "provider": "RTVE Play",
+        "kind": "combined",
+        "url": "https://www.rtve.es/play/videos/ciclismo/campeonato-mundo-prueba-elite-femenina-masculina/17334990/",
+        "title": "Ostrava · Proves elit femenina i masculina",
+        "checked": "2026-12-27",
+        "duration": "2 h 43 min",
+        "note": "La fitxa de RTVE anomena «Campeonato del Mundo» el vídeo d’Ostrava del 27/11."
+      }
+    ],
+    "cup1127M": [
+      {
+        "date": "2026-11-27",
+        "category": "M",
+        "event": "cup1127",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-01-ostrava-full-race/",
+        "title": "Cyclo-Cross World Cup 2027 – 01 – Ostrava [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 27, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      },
+      {
+        "date": "2026-11-27",
+        "category": "M",
+        "event": "cup1127",
+        "provider": "RTVE Play",
+        "kind": "combined",
+        "url": "https://www.rtve.es/play/videos/ciclismo/campeonato-mundo-prueba-elite-femenina-masculina/17334990/",
+        "title": "Ostrava · Proves elit femenina i masculina",
+        "checked": "2026-12-27",
+        "duration": "2 h 43 min",
+        "note": "La fitxa de RTVE anomena «Campeonato del Mundo» el vídeo d’Ostrava del 27/11."
+      }
+    ],
+    "cup1129F": [
+      {
+        "date": "2026-11-29",
+        "category": "F",
+        "event": "cup1129",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-02-tabor-full-race-ladies/",
+        "title": "Cyclo-Cross World Cup 2027 – 02 – Tabor [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 29, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      },
+      {
+        "date": "2026-11-29",
+        "category": "F",
+        "event": "cup1129",
+        "provider": "RTVE Play",
+        "kind": "broadcast",
+        "url": "https://www.rtve.es/play/videos/ciclismo/campeonato-mundo-prueba-elite-femenina/17336064/",
+        "title": "Tábor · Prova elit femenina",
+        "checked": "2026-12-27",
+        "duration": "1 h 14 min",
+        "note": ""
+      }
+    ],
+    "cup1129M": [
+      {
+        "date": "2026-11-29",
+        "category": "M",
+        "event": "cup1129",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-02-tabor-full-race/",
+        "title": "Cyclo-Cross World Cup 2027 – 02 – Tabor [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 29, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      },
+      {
+        "date": "2026-11-29",
+        "category": "M",
+        "event": "cup1129",
+        "provider": "RTVE Play",
+        "kind": "broadcast",
+        "url": "https://www.rtve.es/play/videos/ciclismo/campeonato-mundo-prueba-elite-masculina/17336204/",
+        "title": "Tábor · Prova elit masculina",
+        "checked": "2026-12-27",
+        "duration": "1 h 17 min",
+        "note": ""
+      }
+    ],
+    "cup1213F": [
+      {
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-03-glasgow-full-race-ladies/",
+        "date": "2026-12-13",
+        "category": "F",
+        "event": "cup1213",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "title": "Cyclo-Cross World Cup 2027 – 03 – Glasgow [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 13, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/",
+        "verification": "public search detail metadata"
+      },
+      {
+        "date": "2026-12-13",
+        "category": "F",
+        "event": "cup1213",
+        "provider": "RTVE Play",
+        "kind": "event",
+        "url": "https://www.rtve.es/play/videos/ciclismo/ciclocross-copa-del-mundo/17355704/",
+        "title": "Glasgow · Emissió de la jornada",
+        "checked": "2026-12-27",
+        "duration": "2 h 57 min",
+        "note": "La fitxa del programa no separa les categories."
+      }
+    ],
+    "cup1213M": [
+      {
+        "date": "2026-12-13",
+        "category": "M",
+        "event": "cup1213",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-03-glasgow-full-race/",
+        "title": "Cyclo-Cross World Cup 2027 – 03 – Glasgow [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 13, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      },
+      {
+        "date": "2026-12-13",
+        "category": "M",
+        "event": "cup1213",
+        "provider": "RTVE Play",
+        "kind": "event",
+        "url": "https://www.rtve.es/play/videos/ciclismo/ciclocross-copa-del-mundo/17355704/",
+        "title": "Glasgow · Emissió de la jornada",
+        "checked": "2026-12-27",
+        "duration": "2 h 57 min",
+        "note": "La fitxa del programa no separa les categories."
+      }
+    ],
+    "cup1219F": [
+      {
+        "date": "2026-12-19",
+        "category": "F",
+        "event": "cup1219",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-04-antwerpen-full-race-ladies/",
+        "title": "Cyclo-Cross World Cup 2027 – 04 – Antwerpen [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 19, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      },
+      {
+        "date": "2026-12-19",
+        "category": "F",
+        "event": "cup1219",
+        "provider": "RTVE Play",
+        "kind": "broadcast",
+        "url": "https://www.rtve.es/play/videos/ciclismo/ciclo-cross-copa-del-mundo-prueba-elite-femenina/17367456/",
+        "title": "Antwerpen · Prova elit femenina",
+        "checked": "2026-12-27",
+        "duration": "1 h 18 min",
+        "note": ""
+      }
+    ],
+    "cup1219M": [
+      {
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-04-antwerpen-full-race/",
+        "date": "2026-12-19",
+        "category": "M",
+        "event": "cup1219",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "title": "Cyclo-Cross World Cup 2027 – 04 – Antwerpen [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 19, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/",
+        "verification": "public search detail metadata"
+      },
+      {
+        "date": "2026-12-19",
+        "category": "M",
+        "event": "cup1219",
+        "provider": "RTVE Play",
+        "kind": "broadcast",
+        "url": "https://www.rtve.es/play/videos/ciclismo/ciclo-cross-copa-del-mundo-prueba-elite-masculina/17367510/",
+        "title": "Antwerpen · Prova elit masculina",
+        "checked": "2026-12-27",
+        "duration": "1 h 23 min",
+        "note": ""
+      }
+    ],
+    "cup1220F": [
+      {
+        "date": "2026-12-20",
+        "category": "F",
+        "event": "cup1220",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-05-koksijde-full-race-ladies/",
+        "title": "Cyclo-Cross World Cup 2027 – 05 – Koksijde [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 20, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      },
+      {
+        "date": "2026-12-20",
+        "category": "F",
+        "event": "cup1220",
+        "provider": "RTVE Play",
+        "kind": "broadcast",
+        "url": "https://www.rtve.es/play/videos/ciclismo/ciclocross-copa-del-mundo-prueba-elite-femenina/17368135/",
+        "title": "Koksijde · Prova elit femenina",
+        "checked": "2026-12-27",
+        "duration": "53 min",
+        "note": ""
+      }
+    ],
+    "cup1220M": [
+      {
+        "date": "2026-12-20",
+        "category": "M",
+        "event": "cup1220",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-05-koksijde-full-race/",
+        "title": "Cyclo-Cross World Cup 2027 – 05 – Koksijde [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 20, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      },
+      {
+        "date": "2026-12-20",
+        "category": "M",
+        "event": "cup1220",
+        "provider": "RTVE Play",
+        "kind": "partial",
+        "url": "https://www.rtve.es/play/videos/ciclismo/ciclocross-copa-del-mundo-prueba-elite-masculina/17368220/",
+        "title": "Koksijde · Prova elit masculina",
+        "checked": "2026-12-27",
+        "duration": "32 min",
+        "note": "Durada inferior a la de la cursa; no és l’emissió íntegra."
+      }
+    ],
+    "cup1226F": [
+      {
+        "date": "2026-12-26",
+        "category": "F",
+        "event": "cup1226",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-06-gavere-full-race-ladies/",
+        "title": "Cyclo-Cross World Cup 2027 – 06 – Gavere [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 26, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      },
+      {
+        "date": "2026-12-26",
+        "category": "F",
+        "event": "cup1226",
+        "provider": "RTVE Play",
+        "kind": "combined",
+        "url": "https://www.rtve.es/play/videos/ciclismo/ciclocross-copa-del-mundo-prueba-elite-femenina-masculina/17374963/",
+        "title": "Gavere · Proves elit femenina i masculina",
+        "checked": "2026-12-27",
+        "duration": "3 h 05 min",
+        "note": ""
+      }
+    ],
+    "cup1226M": [
+      {
+        "date": "2026-12-26",
+        "category": "M",
+        "event": "cup1226",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-06-gavere-full-race/",
+        "title": "Cyclo-Cross World Cup 2027 – 06 – Gavere [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 26, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      },
+      {
+        "date": "2026-12-26",
+        "category": "M",
+        "event": "cup1226",
+        "provider": "RTVE Play",
+        "kind": "combined",
+        "url": "https://www.rtve.es/play/videos/ciclismo/ciclocross-copa-del-mundo-prueba-elite-femenina-masculina/17374963/",
+        "title": "Gavere · Proves elit femenina i masculina",
+        "checked": "2026-12-27",
+        "duration": "3 h 05 min",
+        "note": ""
+      }
+    ],
+    "sp1025F": [
+      {
+        "date": "2026-10-25",
+        "category": "F",
+        "event": "sp1025",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/superprestige-2027-1-overijse-full-race-ladies/",
+        "title": "Superprestige 2027 – 1 – Overijse [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "October 25, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/superprestige-2027/"
+      }
+    ],
+    "sp1025M": [
+      {
+        "date": "2026-10-25",
+        "category": "M",
+        "event": "sp1025",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/superprestige-2027-1-overijse-full-race/",
+        "title": "Superprestige 2027 – 1 – Overijse [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "October 25, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/superprestige-2027/"
+      }
+    ],
+    "sp1105F": [
+      {
+        "date": "2026-11-05",
+        "category": "F",
+        "event": "sp1105",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/superprestige-2027-2-middelkerke-full-race-ladies/",
+        "title": "Superprestige 2027 – 2 – Middelkerke [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 5, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/superprestige-2027/"
+      }
+    ],
+    "sp1105M": [
+      {
+        "date": "2026-11-05",
+        "category": "M",
+        "event": "sp1105",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/superprestige-2027-2-middelkerke-full-race/",
+        "title": "Superprestige 2027 – 2 – Middelkerke [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 5, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/superprestige-2027/"
+      }
+    ],
+    "sp1111F": [
+      {
+        "date": "2026-11-11",
+        "category": "F",
+        "event": "sp1111",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/superprestige-2027-3-niel-full-race-ladies/",
+        "title": "Superprestige 2027 – 3 – Niel [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 11, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/superprestige-2027/"
+      }
+    ],
+    "sp1111M": [
+      {
+        "date": "2026-11-11",
+        "category": "M",
+        "event": "sp1111",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/superprestige-2027-3-niel-full-race/",
+        "title": "Superprestige 2027 – 3 – Niel [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 11, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/superprestige-2027/"
+      }
+    ],
+    "sp1114F": [
+      {
+        "date": "2026-11-14",
+        "category": "F",
+        "event": "sp1114",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/superprestige-2027-4-merksplas-full-race-ladies/",
+        "title": "Superprestige 2027 – 4 – Merksplas [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 14, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/superprestige-2027/"
+      }
+    ],
+    "sp1114M": [
+      {
+        "date": "2026-11-14",
+        "category": "M",
+        "event": "sp1114",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/superprestige-2027-4-merksplas-full-race/",
+        "title": "Superprestige 2027 – 4 – Merksplas [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 14, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/superprestige-2027/"
+      }
+    ],
+    "sp1206F": [
+      {
+        "date": "2026-12-06",
+        "category": "F",
+        "event": "sp1206",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/superprestige-2027-5-ruddervoorde-full-race-ladies/",
+        "title": "Superprestige 2027 – 5 – Ruddervoorde [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 6, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/superprestige-2027/"
+      }
+    ],
+    "sp1206M": [
+      {
+        "date": "2026-12-06",
+        "category": "M",
+        "event": "sp1206",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/superprestige-2027-5-ruddervoorde-full-race/",
+        "title": "Superprestige 2027 – 5 – Ruddervoorde [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 6, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/superprestige-2027/"
+      }
+    ],
+    "sp1225F": [
+      {
+        "date": "2026-12-25",
+        "category": "F",
+        "event": "sp1225",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/superprestige-2027-6-heusden-zolder-full-race-ladies/",
+        "title": "Superprestige 2027 – 6 – Heusden-Zolder [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 25, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/superprestige-2027/"
+      }
+    ],
+    "sp1225M": [
+      {
+        "date": "2026-12-25",
+        "category": "M",
+        "event": "sp1225",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/superprestige-2027-6-heusden-zolder-full-race/",
+        "title": "Superprestige 2027 – 6 – Heusden-Zolder [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 25, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/superprestige-2027/"
+      }
+    ],
+    "x1101F": [
+      {
+        "date": "2026-11-01",
+        "category": "F",
+        "event": "x1101",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/x%c2%b2o-badkamers-trophy-2027-1-oudenaarde-full-race-ladies/",
+        "title": "X²O Badkamers Trophy 2027 – 1 – Oudenaarde [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 1, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/x%C2%B20-badkamers-trofee-2027/"
+      }
+    ],
+    "x1101M": [
+      {
+        "date": "2026-11-01",
+        "category": "M",
+        "event": "x1101",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/x%c2%b2o-badkamers-trophy-2027-1-oudenaarde-full-race/",
+        "title": "X²O Badkamers Trophy 2027 – 1 – Oudenaarde [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 1, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/x%C2%B20-badkamers-trofee-2027/"
+      }
+    ],
+    "x1122F": [
+      {
+        "date": "2026-11-22",
+        "category": "F",
+        "event": "x1122",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/x%c2%b2o-badkamers-trophy-2027-3-beringen-full-race-ladies/",
+        "title": "X²O Badkamers Trophy 2027 – 3 – Beringen [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 22, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/x%C2%B20-badkamers-trofee-2027/"
+      }
+    ],
+    "x1122M": [
+      {
+        "date": "2026-11-22",
+        "category": "M",
+        "event": "x1122",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/x%c2%b2o-badkamers-trophy-2027-3-beringen-full-race/",
+        "title": "X²O Badkamers Trophy 2027 – 3 – Beringen [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 22, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/x%C2%B20-badkamers-trofee-2027/"
+      }
+    ],
+    "x1222F": [
+      {
+        "date": "2026-12-22",
+        "category": "F",
+        "event": "x1222",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/x%c2%b2o-badkamers-trophy-2027-4-hofstade-full-race-ladies/",
+        "title": "X²O Badkamers Trophy 2027 – 4 – Hofstade [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 22, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/x%C2%B20-badkamers-trofee-2027/"
+      }
+    ],
+    "x1222M": [
+      {
+        "date": "2026-12-22",
+        "category": "M",
+        "event": "x1222",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/x%c2%b2o-badkamers-trophy-2027-4-hofstade-full-race/",
+        "title": "X²O Badkamers Trophy 2027 – 4 – Hofstade [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 22, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/x%C2%B20-badkamers-trofee-2027/"
+      }
+    ],
+    "x1223F": [
+      {
+        "date": "2026-12-23",
+        "category": "F",
+        "event": "x1223",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/x%c2%b2o-badkamers-trophy-2027-5-loenhout-full-race-ladies/",
+        "title": "X²O Badkamers Trophy 2027 – 5 – Loenhout [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 23, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/x%C2%B20-badkamers-trofee-2027/"
+      }
+    ],
+    "x1223M": [
+      {
+        "date": "2026-12-23",
+        "category": "M",
+        "event": "x1223",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/x%c2%b2o-badkamers-trophy-2027-5-loenhout-full-race/",
+        "title": "X²O Badkamers Trophy 2027 – 5 – Loenhout [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "December 23, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/x%C2%B20-badkamers-trofee-2027/"
+      }
+    ],
+    "eu1107F": [
+      {
+        "date": "2026-11-07",
+        "category": "F",
+        "event": "eu1107",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-european-championships-2026-full-race-ladies/",
+        "title": "Cyclo-Cross European Championships 2026 [FULL RACE] (ladies)",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 7, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-european-championships-2026/"
+      }
+    ],
+    "eu1107M": [
+      {
+        "date": "2026-11-08",
+        "category": "M",
+        "event": "eu1107",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-european-championships-2026-full-race/",
+        "title": "Cyclo-Cross European Championships 2026 [FULL RACE]",
+        "checked": "2026-12-27",
+        "evidenceDate": "November 8, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-european-championships-2026/"
+      }
+    ],
+    "x1115F": [
+      {
+        "date": "2026-11-15",
+        "category": "F",
+        "event": "x1115",
+        "provider": "TNT Sports Cycling",
+        "kind": "highlights",
+        "url": "https://www.youtube.com/watch?v=j8rui8NbmbA",
+        "title": "Hamme · Resum de la cursa femenina",
+        "checked": "2026-12-27",
+        "duration": "",
+        "note": ""
+      }
+    ],
+    "x1115M": [
+      {
+        "date": "2026-11-15",
+        "category": "M",
+        "event": "x1115",
+        "provider": "TNT Sports Cycling",
+        "kind": "highlights",
+        "url": "https://www.youtube.com/watch?v=YzRtBpbDqe0",
+        "title": "Hamme · Resum de la cursa masculina",
+        "checked": "2026-12-27",
+        "duration": "",
+        "note": ""
+      }
+    ]
+  }
+}

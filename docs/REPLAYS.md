@@ -1,0 +1,11 @@
+# Catàleg web de repeticions
+`replays.json` és un catàleg web independent de les dades de l'APK. No modifica `data/manifest.json`, `seed.json` ni l'esquema de les dades esportives. La interfície refresca el catàleg amb les dades; el service worker prova la xarxa abans de la còpia desada.
+
+- Clau de `races`: identificador existent a `data/races.json` (p. ex. `cup1226M`).
+- Cada entrada conté `date`, `category`, `event` exactament iguals als de la cursa, `provider`, `kind`, `url`, `title`, `checked` (ISO YYYY-MM-DD). `duration` i `note` són opcionals.
+- `kind` admet `full` (la font anuncia cursa completa), `broadcast` (emissió individual), `combined` (homes i dones en un sol vídeo), `event` (emissió general de la jornada), `partial` (no és la cursa íntegra) i `highlights` (resum).
+- Proveïdors admesos: Tiz-Cycling (només pàgines individuals `https://tiz-cycling.tv/video/...-full-race.../`), RTVE Play (fitxa de vídeo a la carta), TNT Sports Cycling (resum de YouTube del canal oficial amb ID verificat). No s'emmagatzemen URLs de reproductors, retransmissions directes ni mitjans.
+- Comprova títol, seu, temporada, data i categoria amb la pàgina individual i l'arxiu; no construeixis URLs per patrons, no utilitzis un altre any, no facis passar un resum, emissió parcial o antic directe per una cursa completa. No cal reproduir, descarregar o allotjar cap vídeo. Les dates de comprovació es refereixen a la fitxa; la disponibilitat de reproducció no està garantida.
+- Per a la Copa del Món 2026/27, consulta l'arxiu de Tiz-Cycling «Cyclo-Cross World Cup 2027», Superprestige «2027», X²O «2027» i Europeu «2026». Verifica sempre l'enllaç individual concret. Un catàleg sense entrada per a una cursa no mostra cap botó.
+- Prioritza la fitxa de la cursa individual; quan la font oficial té vídeo combinat o parcial, etiqueta'l adequadament. Mantén en primer lloc l'enllaç Tiz complet verificat que l'usuari va sol·licitar, i les alternatives oficials verificades després.
+- Abans de publicar verifica que els IDs existeixen, que cadascuna de les categories i dates coincideix, URL HTTPS, tipus de vídeo correcte i que no hi ha duplicats dins una cursa. Les edicions només necessiten canviar aquest JSON; no cal modificar codi, APK ni ampliar revisions de dades si no hi ha novetat esportiva.
