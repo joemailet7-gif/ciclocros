@@ -53,7 +53,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 1
   },
   {
     "league": "sp",
@@ -109,7 +110,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 2
   },
   {
     "league": "sp",
@@ -165,7 +167,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 3
   },
   {
     "league": "sp",
@@ -221,7 +224,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 4
   },
   {
     "league": "sp",
@@ -277,7 +281,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 5
   },
   {
     "league": "sp",
@@ -333,7 +338,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 6
   },
   {
     "league": "sp",
@@ -375,7 +381,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 7
   },
   {
     "league": "sp",
@@ -424,7 +431,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 8
   },
   {
     "league": "sp",
@@ -480,7 +488,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 9
   },
   {
     "league": "sp",
@@ -522,7 +531,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 10
   },
   {
     "league": "sp",
@@ -578,13 +588,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 11
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "10034998489",
-    "pos": 11,
+    "pos": 12,
     "value": "23 punts",
     "points": [
       0,
@@ -606,7 +617,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 11
   },
   {
     "league": "sp",
@@ -662,7 +674,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 13
   },
   {
     "league": "sp",
@@ -682,7 +695,8 @@
     "checked": "2026-12-28",
     "status": "confirmed",
     "after": "sp1225F",
-    "history": []
+    "history": [],
+    "sourcePos": 14
   },
   {
     "league": "sp",
@@ -717,13 +731,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 15
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "Fblankavas",
-    "pos": 15,
+    "pos": 16,
     "value": "13 punts",
     "points": [
       0,
@@ -737,7 +752,8 @@
     "checked": "2026-12-28",
     "status": "confirmed",
     "after": "sp1225F",
-    "history": []
+    "history": [],
+    "sourcePos": 15
   },
   {
     "league": "sp",
@@ -793,7 +809,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 17
   },
   {
     "league": "sp",
@@ -828,13 +845,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 18
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "Ffleurmoors",
-    "pos": 18,
+    "pos": 19,
     "value": "10 punts",
     "points": [
       0,
@@ -848,7 +866,8 @@
     "checked": "2026-12-28",
     "status": "confirmed",
     "after": "sp1225F",
-    "history": []
+    "history": [],
+    "sourcePos": 18
   },
   {
     "league": "sp",
@@ -904,7 +923,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 20
   },
   {
     "league": "sp",
@@ -953,13 +973,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 21
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "10023505811",
-    "pos": 21,
+    "pos": 22,
     "value": "7 punts",
     "points": [
       0,
@@ -1002,13 +1023,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 21
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "Fmarionnorbertriberolle",
-    "pos": 21,
+    "pos": 23,
     "value": "7 punts",
     "points": [
       0,
@@ -1030,7 +1052,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 21
   },
   {
     "league": "sp",
@@ -1079,13 +1102,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 24
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "Fgraceinglis",
-    "pos": 24,
+    "pos": 25,
     "value": "6 punts",
     "points": [
       0,
@@ -1121,13 +1145,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 24
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "10022713946",
-    "pos": 24,
+    "pos": 26,
     "value": "6 punts",
     "points": [
       0,
@@ -1141,7 +1166,8 @@
     "checked": "2026-12-28",
     "status": "confirmed",
     "after": "sp1225F",
-    "history": []
+    "history": [],
+    "sourcePos": 24
   },
   {
     "league": "sp",
@@ -1190,13 +1216,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 27
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "Flaurenmolengraaf",
-    "pos": 27,
+    "pos": 28,
     "value": "5 punts",
     "points": [
       0,
@@ -1239,13 +1266,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 27
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "Fnoimoes",
-    "pos": 27,
+    "pos": 29,
     "value": "5 punts",
     "points": [
       0,
@@ -1267,7 +1295,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 27
   },
   {
     "league": "sp",
@@ -1323,13 +1352,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 30
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "Froxanneporlier",
-    "pos": 30,
+    "pos": 31,
     "value": "4 punts",
     "points": [
       0,
@@ -1351,7 +1381,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 30
   },
   {
     "league": "sp",
@@ -1407,13 +1438,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 32
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "Fcamilledevigne",
-    "pos": 32,
+    "pos": 33,
     "value": "3 punts",
     "points": [
       0,
@@ -1449,13 +1481,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 32
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "Fkionacrabbe",
-    "pos": 32,
+    "pos": 34,
     "value": "3 punts",
     "points": [
       2,
@@ -1505,13 +1538,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 32
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "Fperrineclauzel",
-    "pos": 32,
+    "pos": 35,
     "value": "3 punts",
     "points": [
       0,
@@ -1533,13 +1567,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 32
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "10029177580",
-    "pos": 32,
+    "pos": 36,
     "value": "3 punts",
     "points": [
       0,
@@ -1553,7 +1588,8 @@
     "checked": "2026-12-28",
     "status": "confirmed",
     "after": "sp1225F",
-    "history": []
+    "history": [],
+    "sourcePos": 32
   },
   {
     "league": "sp",
@@ -1602,13 +1638,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 37
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "Ffemkelenferink",
-    "pos": 37,
+    "pos": 38,
     "value": "2 punts",
     "points": [
       0,
@@ -1644,13 +1681,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 37
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "Fjanadobbelaere",
-    "pos": 37,
+    "pos": 39,
     "value": "2 punts",
     "points": [
       0,
@@ -1672,13 +1710,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 37
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "Fkayamusgrave",
-    "pos": 37,
+    "pos": 40,
     "value": "2 punts",
     "points": [
       0,
@@ -1692,7 +1731,8 @@
     "checked": "2026-12-28",
     "status": "confirmed",
     "after": "sp1225F",
-    "history": []
+    "history": [],
+    "sourcePos": 37
   },
   {
     "league": "sp",
@@ -1748,13 +1788,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 41
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "Fjulinedelcommune",
-    "pos": 41,
+    "pos": 42,
     "value": "1 punts",
     "points": [
       0,
@@ -1797,13 +1838,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 41
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "10065040807",
-    "pos": 41,
+    "pos": 43,
     "value": "1 punts",
     "points": [
       0,
@@ -1832,13 +1874,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/1a077c28-d07a-11f1-bd5d-0050569301fd/1796647384",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 41
   },
   {
     "league": "sp",
     "cat": "F",
     "rider": "10011037772",
-    "pos": 41,
+    "pos": 44,
     "value": "1 punts",
     "points": [
       0,
@@ -1852,7 +1895,8 @@
     "checked": "2026-12-28",
     "status": "confirmed",
     "after": "sp1225F",
-    "history": []
+    "history": [],
+    "sourcePos": 41
   },
   {
     "league": "sp",
@@ -1908,7 +1952,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 1
   },
   {
     "league": "sp",
@@ -1964,7 +2009,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 2
   },
   {
     "league": "sp",
@@ -2020,7 +2066,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 3
   },
   {
     "league": "sp",
@@ -2076,7 +2123,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 4
   },
   {
     "league": "sp",
@@ -2132,7 +2180,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 5
   },
   {
     "league": "sp",
@@ -2188,7 +2237,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 6
   },
   {
     "league": "sp",
@@ -2223,7 +2273,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 7
   },
   {
     "league": "sp",
@@ -2272,7 +2323,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 8
   },
   {
     "league": "sp",
@@ -2314,7 +2366,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 9
   },
   {
     "league": "sp",
@@ -2370,7 +2423,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 10
   },
   {
     "league": "sp",
@@ -2426,7 +2480,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 11
   },
   {
     "league": "sp",
@@ -2475,13 +2530,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 12
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "Mwoutjanssen",
-    "pos": 12,
+    "pos": 13,
     "value": "21 punts",
     "points": [
       0,
@@ -2524,7 +2580,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 12
   },
   {
     "league": "sp",
@@ -2566,7 +2623,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 14
   },
   {
     "league": "sp",
@@ -2622,13 +2680,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 15
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "Mkaydebruyckere",
-    "pos": 15,
+    "pos": 16,
     "value": "14 punts",
     "points": [
       0,
@@ -2650,7 +2709,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 15
   },
   {
     "league": "sp",
@@ -2685,7 +2745,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 17
   },
   {
     "league": "sp",
@@ -2727,13 +2788,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 18
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "Mtoonvandebosch",
-    "pos": 18,
+    "pos": 19,
     "value": "11 punts",
     "points": [
       0,
@@ -2776,13 +2838,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 18
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "Mguusvandeneijnden",
-    "pos": 18,
+    "pos": 20,
     "value": "11 punts",
     "points": [
       0,
@@ -2804,7 +2867,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 18
   },
   {
     "league": "sp",
@@ -2853,13 +2917,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 21
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "Mviktorvandenberghe",
-    "pos": 21,
+    "pos": 22,
     "value": "10 punts",
     "points": [
       6,
@@ -2909,13 +2974,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 21
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "Mjarivanlee",
-    "pos": 21,
+    "pos": 23,
     "value": "10 punts",
     "points": [
       0,
@@ -2929,7 +2995,8 @@
     "checked": "2026-12-28",
     "status": "confirmed",
     "after": "sp1225M",
-    "history": []
+    "history": [],
+    "sourcePos": 21
   },
   {
     "league": "sp",
@@ -2957,7 +3024,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 24
   },
   {
     "league": "sp",
@@ -3013,13 +3081,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 25
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "Mjarnobellens",
-    "pos": 25,
+    "pos": 26,
     "value": "8 punts",
     "points": [
       0,
@@ -3062,13 +3131,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 25
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "Mantonferdinande",
-    "pos": 25,
+    "pos": 27,
     "value": "8 punts",
     "points": [
       0,
@@ -3090,13 +3160,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 25
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "10007945189",
-    "pos": 25,
+    "pos": 28,
     "value": "8 punts",
     "points": [
       0,
@@ -3110,7 +3181,8 @@
     "checked": "2026-12-28",
     "status": "confirmed",
     "after": "sp1225M",
-    "history": []
+    "history": [],
+    "sourcePos": 25
   },
   {
     "league": "sp",
@@ -3130,7 +3202,8 @@
     "checked": "2026-12-28",
     "status": "confirmed",
     "after": "sp1225M",
-    "history": []
+    "history": [],
+    "sourcePos": 29
   },
   {
     "league": "sp",
@@ -3186,13 +3259,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 30
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "Mryanlaenen",
-    "pos": 30,
+    "pos": 31,
     "value": "5 punts",
     "points": [
       0,
@@ -3214,7 +3288,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 30
   },
   {
     "league": "sp",
@@ -3270,13 +3345,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 32
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "10006629326",
-    "pos": 32,
+    "pos": 33,
     "value": "4 punts",
     "points": [
       0,
@@ -3305,13 +3381,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 32
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "Marnebaers",
-    "pos": 32,
+    "pos": 34,
     "value": "4 punts",
     "points": [
       0,
@@ -3325,7 +3402,8 @@
     "checked": "2026-12-28",
     "status": "confirmed",
     "after": "sp1225M",
-    "history": []
+    "history": [],
+    "sourcePos": 32
   },
   {
     "league": "sp",
@@ -3381,13 +3459,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 35
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "Msildebrauwere",
-    "pos": 35,
+    "pos": 36,
     "value": "3 punts",
     "points": [
       0,
@@ -3409,13 +3488,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 35
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "Mericbrunner",
-    "pos": 35,
+    "pos": 37,
     "value": "3 punts",
     "points": [
       0,
@@ -3429,7 +3509,8 @@
     "checked": "2026-12-28",
     "status": "confirmed",
     "after": "sp1225M",
-    "history": []
+    "history": [],
+    "sourcePos": 35
   },
   {
     "league": "sp",
@@ -3485,13 +3566,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 38
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "10006912646",
-    "pos": 38,
+    "pos": 39,
     "value": "2 punts",
     "points": [
       0,
@@ -3534,13 +3616,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 38
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "Mugoananie",
-    "pos": 38,
+    "pos": 40,
     "value": "2 punts",
     "points": [
       0,
@@ -3562,7 +3645,8 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 38
   },
   {
     "league": "sp",
@@ -3590,13 +3674,14 @@
         "url": "https://www.superprestigecyclocross.be/nl/files/9de221ba-d08b-11f1-bd5d-0050569301fd/1796647872",
         "status": "confirmed"
       }
-    ]
+    ],
+    "sourcePos": 41
   },
   {
     "league": "sp",
     "cat": "M",
     "rider": "10065005542",
-    "pos": 41,
+    "pos": 42,
     "value": "1 punts",
     "points": [
       0,
@@ -3610,7 +3695,8 @@
     "checked": "2026-12-28",
     "status": "confirmed",
     "after": "sp1225M",
-    "history": []
+    "history": [],
+    "sourcePos": 41
   },
   {
     "league": "x",
