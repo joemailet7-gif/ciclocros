@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": 15,
-  "changes": "27/12/2026 · Actes completes i generals UCI de Namur; noves notícies, dades de corredors i emissions RTVE.",
+  "version": 16,
+  "changes": "28/12/2026 · Generals oficials del Superprestige després de Heusden-Zolder i rècord de Brand a Namur.",
   "files": {
     "calendar": "181ae2f3f42cf284a1efa47b12e2f2ac7a605b0ec494614baf60559b66b5242b",
     "races": "ae82b029102d835c68b6a3a43f1f4506d65d1f12e40b7f61923d5e3823818cdc",
     "riders": "fa99e78799bffb6cf3ef2ece40dfd87f4d88646122c7cd54c045c0f63048644b",
     "results": "ceb96da3192a87ded6bb07787f4326ef7178bfc4dcf2eb190a3ca1c7c8f29a5b",
-    "standings": "9bea3f2c6dab1cb7d5f0cfee38eff0a768d83d398470986fbd80121d4c3bd655",
-    "news": "a8fbf2f0d4a64e41d0ed6e515666d53dff663d8ee77ffe88f1d99e96184254d5",
+    "standings": "0a15ad36fdacebc9306f30ea09a8581237097b31177cbb4b25cb2eea16f3732c",
+    "news": "00eae97059569d935feaf13558f5dfbbbeac5d67b286f7bdffe93a0b90443d8d",
     "broadcasts": "26204768a8598e186b60d2863a65b0dd48b9875148c1b526ff79e2a35575d277",
     "circuits": "d776545f88be5330cc3e2b62f25111f48327cf38e63ad8f2b9b2b609e17c5819",
     "teams": "99ab60dcc06ba8d721beb782fa55552fca89c46fecdafba2d9d5e075c2673575",
