@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "races": {
     "cup1127F": [
       {
@@ -650,6 +650,46 @@
         "checked": "2026-12-27",
         "duration": "",
         "note": ""
+      }
+    ],
+    "cup1227F": [
+      {
+        "date": "2026-12-27",
+        "category": "F",
+        "event": "cup1227",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-07-namur-full-race-ladies/",
+        "title": "Cyclo-Cross World Cup 2027 – 07 – Namur [FULL RACE] (ladies)",
+        "checked": "2026-12-28",
+        "evidenceDate": "December 27, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      }
+    ],
+    "cup1227M": [
+      {
+        "date": "2026-12-27",
+        "category": "M",
+        "event": "cup1227",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-07-namur-full-race/",
+        "title": "Cyclo-Cross World Cup 2027 – 07 – Namur [FULL RACE]",
+        "checked": "2026-12-28",
+        "evidenceDate": "December 27, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      },
+      {
+        "date": "2026-12-27",
+        "category": "M",
+        "event": "cup1227",
+        "provider": "RTVE Play",
+        "kind": "highlights",
+        "url": "https://www.rtve.es/play/videos/ciclismo/wout-van-aert-se-repone-contratiempos-para-volver-ganar-namur-nueve-anos-despues/17375430/",
+        "title": "Namur · Resum de la victòria de Wout van Aert",
+        "checked": "2026-12-28",
+        "duration": "1 min 57 s",
+        "note": "Resum en castellà; no és la cursa íntegra."
       }
     ]
   }
