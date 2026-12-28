@@ -1,5 +1,38 @@
 [
   {
+    "id": "sp1225general28",
+    "date": "2026-12-28",
+    "tag": "Superprestige",
+    "title": "Felipe Orts, segon de la general abans de Diegem",
+    "body": "Les generals oficials després de Heusden-Zolder situen Joran Wyseure al capdavant amb 80 punts, davant Felipe Orts (69) i Kevin Kuhn (58). A la categoria femenina, Aniek van Alphen suma 80 punts, Inge van der Heijden 74 i Denise Betsema 69. Resten dues cites, Diegem i Gullegem.",
+    "race": "sp1225M",
+    "people": [
+      "10064921777",
+      "10009004715",
+      "10009746763",
+      "10015541303",
+      "10010592885",
+      "10007654694"
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/klassement",
+    "checked": "2026-12-28",
+    "status": "confirmed"
+  },
+  {
+    "id": "brand29namur28",
+    "date": "2026-12-27",
+    "tag": "Rècord",
+    "title": "Lucinda Brand supera el rècord de victòries de Marianne Vos",
+    "body": "Amb la sisena victòria a Namur, Brand arriba a 29 triomfs de Copa del Món; supera els 28 de Marianne Vos, segons la nota de l’organitzador.",
+    "race": "cup1227F",
+    "people": [
+      "10006605680"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/en/news/brand-wins-in-namur-to-end-casasolas-winning-streak",
+    "checked": "2026-12-28",
+    "status": "confirmed"
+  },
+  {
     "id": "namur27f",
     "date": "2026-12-27",
     "tag": "Resultats",
