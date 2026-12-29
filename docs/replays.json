@@ -664,6 +664,18 @@
         "checked": "2026-12-28",
         "evidenceDate": "December 27, 2026",
         "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      },
+      {
+        "date": "2026-12-27",
+        "category": "F",
+        "event": "cup1227",
+        "provider": "RTVE Play",
+        "kind": "combined",
+        "url": "https://www.rtve.es/play/videos/ciclismo/ciclocross-copa-mundo-prueba-elite-femenina-masculina/17375442/",
+        "title": "Namur · Proves elit femenina i masculina",
+        "checked": "2026-12-29",
+        "duration": "3 h 01 min",
+        "note": ""
       }
     ],
     "cup1227M": [
@@ -690,6 +702,32 @@
         "checked": "2026-12-28",
         "duration": "1 min 57 s",
         "note": "Resum en castellà; no és la cursa íntegra."
+      },
+      {
+        "date": "2026-12-27",
+        "category": "M",
+        "event": "cup1227",
+        "provider": "RTVE Play",
+        "kind": "combined",
+        "url": "https://www.rtve.es/play/videos/ciclismo/ciclocross-copa-mundo-prueba-elite-femenina-masculina/17375442/",
+        "title": "Namur · Proves elit femenina i masculina",
+        "checked": "2026-12-29",
+        "duration": "3 h 01 min",
+        "note": ""
+      }
+    ],
+    "cup1229F": [
+      {
+        "date": "2026-12-29",
+        "category": "F",
+        "event": "cup1229",
+        "provider": "TNT Sports Cycling",
+        "kind": "highlights",
+        "url": "https://www.youtube.com/watch?v=X3d0KJuVWXQ",
+        "title": "Besançon · La victòria de Zoe Backstedt",
+        "checked": "2026-12-29",
+        "duration": "",
+        "note": "Fragment de la victòria; no és la cursa íntegra."
       }
     ]
   }
