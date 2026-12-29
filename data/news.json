@@ -1,5 +1,40 @@
 [
   {
+    "id": "besancon29m",
+    "date": "2026-12-29",
+    "tag": "Resultats",
+    "title": "Tibor Del Grosso guanya a Besançon i pren el lideratge de la Copa del Món",
+    "body": "Tibor Del Grosso guanya en 1:00:46, davant Michael Vanthourenhout (+6 segons) i Joran Wyseure (+18). Del Grosso passa al capdavant de la general amb 203 punts, quatre més que Vanthourenhout. Felipe Orts és onzè a la cursa i catorzè a la general amb 74 punts. Thibau Nys no acaba la cursa.",
+    "race": "cup1229M",
+    "people": [
+      "Mtibordelgrosso",
+      "10007155651",
+      "10064921777",
+      "10009004715",
+      "10065004835"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/527/527.pdf?t=1798559005",
+    "checked": "2026-12-29",
+    "status": "confirmed"
+  },
+  {
+    "id": "besancon29f",
+    "date": "2026-12-29",
+    "tag": "Resultats",
+    "title": "Zoe Backstedt guanya a Besançon; Casasola manté el lideratge",
+    "body": "Backstedt guanya en 47:47; Lucinda Brand i Lison Desprez completen el podi a 34 segons. Sara Casasola és sisena i manté el lideratge amb 265 punts, davant Brand (212) i Backstedt (176).",
+    "race": "cup1229F",
+    "people": [
+      "Fzoebackstedt",
+      "10006605680",
+      "Flisondesprez",
+      "10010998972"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/526/526.pdf?t=1798552542",
+    "checked": "2026-12-29",
+    "status": "confirmed"
+  },
+  {
     "id": "sp1225general28",
     "date": "2026-12-28",
     "tag": "Superprestige",
