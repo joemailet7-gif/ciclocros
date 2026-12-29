@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='ciclocros-web-v16';
+const CACHE='ciclocros-web-v16-privacy';
 const ASSETS=['./','./index.html','./cx-analytics.js','./sprint-v12.css','./sprint-v13.js','./credits.html','./replays.json','./cx-0.webp','./cx-1.webp','./cx-2.webp','./cx-3.webp','./400Regular.woff','./700Bold.woff','./700Bold_Italic.woff','./Barlow-OFL.txt','./manifest.webmanifest','./manifest.webmanifest?v=16','./icon-192.png','./icon-512.png','./icon-cx-192.png','./icon-cx-512.png','./icon-cx-maskable-192.png','./icon-cx-maskable-512.png','./apple-touch-icon-cx.png','./ciclista-sprint.webp','./fitxes-ciclocros.webp','./fitxes-v2.json','./fitxes-ciclocros-2.webp','./fitxes-ciclocros-3.webp','./fitxes-ciclocros-4.webp','./fitxes-ciclocros-5.webp','./fitxes-ciclocros-6.webp','./fitxes-ciclocros-7.webp','./fitxes-ciclocros-8.webp','./fitxes-ciclocros-9.webp','./fitxes-ciclocros-10.webp','./CREDITS-fitxes.txt','./seed.json'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(path=>new Request(path,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ciclocros-web-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
