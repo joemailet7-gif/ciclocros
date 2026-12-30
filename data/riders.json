@@ -984,7 +984,12 @@
     "status": "confirmed",
     "team": "FENIX-PREMIER TECH",
     "birth": "2008",
-    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/488/488.pdf?t=1795803823"
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/488/488.pdf?t=1795803823",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/2026_Citadelcross_Namur_training_Barbora_Bukovsk%C3%A1_1.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Citadelcross_Namur_training_Barbora_Bukovsk%C3%A1_1.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "Fannemarieworst",
@@ -3432,7 +3437,12 @@
     "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
     "url": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/505/505.pdf?t=1797695295",
     "checked": "2026-12-20",
-    "status": "confirmed"
+    "status": "confirmed",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/2026_Citadelcross_Namur_training_Filippo_Fontana_1.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Citadelcross_Namur_training_Filippo_Fontana_1.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "Mjorisdelbove",

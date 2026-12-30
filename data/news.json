@@ -1,5 +1,38 @@
 [
   {
+    "id": "diegem30preview26",
+    "date": "2026-12-30",
+    "tag": "Prèvia",
+    "title": "Diegem tanca el 2026 amb el ciclocròs nocturn",
+    "body": "La setena prova del Superprestige es disputa amb llum artificial. Les curses d’elit femenina i masculina tenen sortida a les 18.30 i 20.00 h. Ja s’han publicat les inscripcions oficials, amb Puck Pieterse, Lucinda Brand i Wout van Aert entre els noms anunciats. La llista de l’aplicació conté les coincidències de la base local.",
+    "race": "sp1230F",
+    "people": [
+      "10023433665",
+      "10006605680",
+      "WvA"
+    ],
+    "url": "https://www.superprestigecyclocross.be/nl/kalender/2026-2027/diegem",
+    "checked": "2026-12-30",
+    "status": "confirmed"
+  },
+  {
+    "id": "zonhoven03entries26",
+    "date": "2026-12-30",
+    "tag": "Prèvia",
+    "title": "Zonhoven publica la llista d’inscrits de la Copa del Món",
+    "body": "El diumenge 3 de gener, les curses d’elit passaran per la sorra de la Kuil. La llista inicial inclou Mathieu van der Poel, Wout van Aert, Puck Pieterse i Lucinda Brand. A l’aplicació s’han incorporat els inscrits ja identificats al catàleg, sense comptar reserves. Les inscripcions no garanteixen la participació.",
+    "race": "cup0103F",
+    "people": [
+      "MvdP",
+      "WvA",
+      "10023433665",
+      "10006605680"
+    ],
+    "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/zonhoven-4",
+    "checked": "2026-12-30",
+    "status": "confirmed"
+  },
+  {
     "id": "besancon29m",
     "date": "2026-12-29",
     "tag": "Resultats",
