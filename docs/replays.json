@@ -721,6 +721,18 @@
         "date": "2026-12-29",
         "category": "F",
         "event": "cup1229",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-08-besancon-full-race-ladies/",
+        "title": "Cyclo-Cross World Cup 2027 – 08 – Besançon [FULL RACE] (ladies)",
+        "checked": "2026-12-30",
+        "evidenceDate": "December 29, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      },
+      {
+        "date": "2026-12-29",
+        "category": "F",
+        "event": "cup1229",
         "provider": "TNT Sports Cycling",
         "kind": "highlights",
         "url": "https://www.youtube.com/watch?v=X3d0KJuVWXQ",
@@ -728,6 +740,32 @@
         "checked": "2026-12-29",
         "duration": "",
         "note": "Fragment de la victòria; no és la cursa íntegra."
+      }
+    ],
+    "cup1229M": [
+      {
+        "date": "2026-12-29",
+        "category": "M",
+        "event": "cup1229",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/cyclo-cross-world-cup-2027-08-besancon-full-race/",
+        "title": "Cyclo-Cross World Cup 2027 – 08 – Besançon [FULL RACE]",
+        "checked": "2026-12-30",
+        "evidenceDate": "December 29, 2026",
+        "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      },
+      {
+        "date": "2026-12-29",
+        "category": "M",
+        "event": "cup1229",
+        "provider": "RTVE Play",
+        "kind": "highlights",
+        "url": "https://www.rtve.es/play/videos/programa/tibor-del-grosso-sucesor-van-der-poel-se-estrena-besancon/17377913/",
+        "title": "Besançon · Resum de la cursa masculina",
+        "checked": "2026-12-30",
+        "duration": "3 min 45 s",
+        "note": "Resum en castellà; no és la cursa íntegra."
       }
     ]
   }
