@@ -733,6 +733,18 @@
         "date": "2026-12-29",
         "category": "F",
         "event": "cup1229",
+        "provider": "RTVE Play",
+        "kind": "event",
+        "url": "https://www.rtve.es/play/videos/ciclismo/ciclocross-copa-del-mundo/17377900/",
+        "title": "Besançon · Emissió de RTVE",
+        "checked": "2026-12-30",
+        "duration": "3 h 08 min 37 s",
+        "note": "Emissió en castellà. La fitxa oficial no especifica les categories; no s'han verificat per separat les dues proves."
+      },
+      {
+        "date": "2026-12-29",
+        "category": "F",
+        "event": "cup1229",
         "provider": "TNT Sports Cycling",
         "kind": "highlights",
         "url": "https://www.youtube.com/watch?v=X3d0KJuVWXQ",
@@ -754,6 +766,18 @@
         "checked": "2026-12-30",
         "evidenceDate": "December 29, 2026",
         "categoryPage": "https://tiz-cycling.tv/categories/cyclo-cross-world-cup-2027/"
+      },
+      {
+        "date": "2026-12-29",
+        "category": "M",
+        "event": "cup1229",
+        "provider": "RTVE Play",
+        "kind": "event",
+        "url": "https://www.rtve.es/play/videos/ciclismo/ciclocross-copa-del-mundo/17377900/",
+        "title": "Besançon · Emissió de RTVE",
+        "checked": "2026-12-30",
+        "duration": "3 h 08 min 37 s",
+        "note": "Emissió en castellà. La fitxa oficial no especifica les categories; no s'han verificat per separat les dues proves."
       },
       {
         "date": "2026-12-29",
