@@ -4917,5 +4917,383 @@
     "birthUrl": "https://chronorace.blob.core.windows.net/webresources/20211010_cro/entrylist.pdf",
     "checked": "2026-12-26",
     "status": "confirmed"
+  },
+  {
+    "id": "10035015970",
+    "name": "Nina Berton",
+    "nation": "LUX",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10082775942",
+    "name": "Mathilde Leegaard",
+    "nation": "DEN",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10023155702",
+    "name": "Lonneke Heesemans",
+    "nation": "NED",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10077914929",
+    "name": "Puck Bunning",
+    "nation": "NED",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10066657471",
+    "name": "Lea Coraboeuf",
+    "nation": "FRA",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10117247318",
+    "name": "Greta Andersson",
+    "nation": "SWE",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10111766313",
+    "name": "Sophie Hiswin",
+    "nation": "NZL",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10143099636",
+    "name": "Emma Betuel",
+    "nation": "USA",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10133816534",
+    "name": "Marthe Hoogenboom",
+    "nation": "NED",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10011034237",
+    "name": "Sophie Thackray",
+    "nation": "GBR",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10065253496",
+    "name": "Mart Leyssens",
+    "nation": "BEL",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10070956288",
+    "name": "Itta de Gendt",
+    "nation": "BEL",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10099520667",
+    "name": "Vienna Crul",
+    "nation": "BEL",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10132858153",
+    "name": "Hannah Charlotte Frickenhelm",
+    "nation": "GER",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10053343718",
+    "name": "Alice Viezzi",
+    "nation": "ITA",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10117603689",
+    "name": "Nikita Walrave",
+    "nation": "NED",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10136037127",
+    "name": "Aoi Kobayashi",
+    "nation": "JPN",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10093924070",
+    "name": "Laurine Demeulemeester",
+    "nation": "BEL",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10135510600",
+    "name": "Katie Colling",
+    "nation": "GBR",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10176271111",
+    "name": "Io Noguchi",
+    "nation": "JPN",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10115851427",
+    "name": "Lucy Dalgleish",
+    "nation": "GBR",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10155604249",
+    "name": "Isabelle Dalgleish",
+    "nation": "GBR",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10023137716",
+    "name": "Michelle Druif",
+    "nation": "NED",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10146217174",
+    "name": "Ella Friedlander",
+    "nation": "GBR",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10083889422",
+    "name": "Charlotte Lissaman",
+    "nation": "GBR",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10068237662",
+    "name": "Lise Klaes",
+    "nation": "FRA",
+    "cat": "F",
+    "url": "https://www.superprestigecyclocross.be/nl/files/e6f6ed06-0481-11f2-bd5d-0050569301fd/1798656637",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10066053344",
+    "name": "Gaël Guillaume",
+    "nation": "FRA",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10065106784",
+    "name": "Bram Sprangers",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10065039793",
+    "name": "Rune Ceusters",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10015333155",
+    "name": "Raphaël Kockelmann",
+    "nation": "LUX",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10056761148",
+    "name": "Hippolyte Loete",
+    "nation": "FRA",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10138428276",
+    "name": "Dani Maenen",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10088265334",
+    "name": "Jip Schouren",
+    "nation": "NED",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10083471817",
+    "name": "Spencer Corder",
+    "nation": "GBR",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10023304838",
+    "name": "Mees de Vos",
+    "nation": "NED",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10067127216",
+    "name": "Gabin Gauthier",
+    "nation": "FRA",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10086364336",
+    "name": "Kjell Coopman",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10023553604",
+    "name": "Kengo Kato",
+    "nation": "JPN",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10071786448",
+    "name": "Sjoerd Vander Bracht",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10126807575",
+    "name": "Jorre Cardijn",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10065198330",
+    "name": "Jorit Goovaerts",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "10011058889",
+    "name": "Tetsuki Kaji",
+    "nation": "JPN",
+    "cat": "M",
+    "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
+    "checked": "2026-12-31",
+    "status": "confirmed"
   }
 ]
