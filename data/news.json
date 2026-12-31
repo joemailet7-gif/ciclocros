@@ -932,5 +932,29 @@
     "imageAuthor": "Ivan Dillen",
     "imageLicense": "CC BY 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+    "id": "diegem31official26",
+    "date": "2026-12-31",
+    "tag": "Superprestige",
+    "title": "Actes i classificacions de Diegem actualitzades",
+    "body": "Les dues actes d’elit de la cursa nocturna de Diegem i les classificacions generals del Superprestige després de la setena cita ja són disponibles. La pròxima i darrera prova del circuit és Gullegem, dissabte 2 de gener.",
+    "race": "sp1230F",
+    "people": [],
+    "url": "https://www.superprestigecyclocross.be/nl/uitslagen",
+    "checked": "2026-12-31",
+    "status": "confirmed"
+  },
+  {
+    "id": "baal31entries26",
+    "date": "2026-12-31",
+    "tag": "Prèvia",
+    "title": "Baal publica les inscripcions del GP Sven Nys",
+    "body": "La sisena cita del Trofeu X²O se celebra divendres 1 de gener. Les sortides d’elit femenina i masculina són a les 13.45 i 15.00, respectivament. Les llistes de l’aplicació inclouen les coincidències identificades amb el catàleg local; una inscripció no garanteix la participació.",
+    "race": "x0101F",
+    "people": [],
+    "url": "https://gpsvennys.be/renners/",
+    "checked": "2026-12-31",
+    "status": "confirmed"
   }
 ]
