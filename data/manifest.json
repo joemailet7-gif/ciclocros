@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "version": 20,
-  "changes": "01/01/2027 · Baal: deu primers d’elit masculina i femenina i generals parcials del Trofeu X²O, pendents de les actes oficials; dos retrats amb crèdits.",
+  "changes": "01/01/2027 · Baal: deu primers d’elit masculina i femenina provisionals, notícia amb generals parcials i dos retrats amb crèdits; es conserva la classificació anterior fins a l’acta completa.",
   "files": {
     "calendar": "181ae2f3f42cf284a1efa47b12e2f2ac7a605b0ec494614baf60559b66b5242b",
     "races": "d02509acef09a1763d6c703c703ab3d1b213e1f427d372c71d7b41585118b2c5",
     "riders": "cccfdd87ac48c9644a79e73ee242d25936b91b56331d6952f781c15c11d3b99f",
     "results": "4905dfeaef40aa599dc2022ffc4655279d85ae2de3038ed72259a9336bc2e6c8",
-    "standings": "620b4f1c0fdca7cf56341a293db2e90a6bf149c1336e82af8334ed4c0d3ef82c",
-    "news": "2e61e3230b52286375bf4a0ff07923a72ee496d144319b2b61eae004422edba0",
+    "standings": "1cb986c33ddd9ad941b5289521bab603cb2a0354c594d062cb210eefc5725a9a",
+    "news": "6b1e7958f6cf4dad187945d79705f2e4d09651fe9ff7c76ab1384f18d885d158",
     "broadcasts": "26204768a8598e186b60d2863a65b0dd48b9875148c1b526ff79e2a35575d277",
     "circuits": "d776545f88be5330cc3e2b62f25111f48327cf38e63ad8f2b9b2b609e17c5819",
     "teams": "99ab60dcc06ba8d721beb782fa55552fca89c46fecdafba2d9d5e075c2673575",

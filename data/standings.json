@@ -5,10 +5,10 @@
     "rider": "10006605680",
     "pos": 1,
     "value": "Líder",
-    "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
-    "checked": "2027-01-01",
+    "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
+    "checked": "2026-12-23",
     "status": "provisional",
-    "after": "x0101F",
+    "after": "x1223F",
     "history": [
       {
         "after": "x1115F",
@@ -23,13 +23,6 @@
         "value": "Líder",
         "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
         "status": "confirmed"
-      },
-      {
-        "after": "x1223F",
-        "pos": 1,
-        "value": "Líder",
-        "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
-        "status": "provisional"
       }
     ]
   },
@@ -38,11 +31,11 @@
     "cat": "F",
     "rider": "10010998972",
     "pos": 2,
-    "value": "+11:36",
-    "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
-    "checked": "2027-01-01",
+    "value": "+6:06",
+    "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
+    "checked": "2026-12-23",
     "status": "provisional",
-    "after": "x0101F",
+    "after": "x1223F",
     "history": [
       {
         "after": "x1115F",
@@ -57,13 +50,6 @@
         "value": "+0:41",
         "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
         "status": "confirmed"
-      },
-      {
-        "after": "x1223F",
-        "pos": 2,
-        "value": "+6:06",
-        "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
-        "status": "provisional"
       }
     ]
   },
@@ -72,24 +58,17 @@
     "cat": "F",
     "rider": "10007654694",
     "pos": 3,
-    "value": "+11:48",
-    "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
-    "checked": "2027-01-01",
+    "value": "+8:25",
+    "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
+    "checked": "2026-12-23",
     "status": "provisional",
-    "after": "x0101F",
+    "after": "x1223F",
     "history": [
       {
         "after": "x1122F",
         "pos": 3,
         "value": "+5:44",
         "url": "https://starsport.be/nl/news/x2o-badkamers-trofee-be-mine-cross-sara-casasola-soleert-naar-de-zege-in-beringen",
-        "status": "provisional"
-      },
-      {
-        "after": "x1223F",
-        "pos": 3,
-        "value": "+8:25",
-        "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
         "status": "provisional"
       }
     ]
@@ -127,10 +106,10 @@
     "rider": "10007155651",
     "pos": 1,
     "value": "Líder",
-    "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
-    "checked": "2027-01-01",
+    "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
+    "checked": "2026-12-23",
     "status": "provisional",
-    "after": "x0101M",
+    "after": "x1223M",
     "history": [
       {
         "after": "x1115M",
@@ -145,13 +124,6 @@
         "value": "+0:15",
         "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
         "status": "confirmed"
-      },
-      {
-        "after": "x1223M",
-        "pos": 1,
-        "value": "Líder",
-        "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
-        "status": "provisional"
       }
     ]
   },
@@ -159,12 +131,12 @@
     "league": "x",
     "cat": "M",
     "rider": "10016322757",
-    "pos": 3,
-    "value": "+3:54",
-    "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
-    "checked": "2027-01-01",
+    "pos": 2,
+    "value": "+0:26",
+    "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
+    "checked": "2026-12-23",
     "status": "provisional",
-    "after": "x0101M",
+    "after": "x1223M",
     "history": [
       {
         "after": "x1122M",
@@ -172,13 +144,6 @@
         "value": "+1:03",
         "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
         "status": "confirmed"
-      },
-      {
-        "after": "x1223M",
-        "pos": 2,
-        "value": "+0:26",
-        "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
-        "status": "provisional"
       }
     ]
   },
@@ -198,41 +163,25 @@
     "league": "x",
     "cat": "M",
     "rider": "10023574923",
-    "pos": 2,
-    "value": "+3:42",
-    "after": "x0101M",
-    "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
-    "checked": "2027-01-01",
+    "pos": 5,
+    "value": "+3:37",
+    "after": "x1223M",
+    "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
+    "checked": "2026-12-23",
     "status": "provisional",
-    "history": [
-      {
-        "after": "x1223M",
-        "pos": 5,
-        "value": "+3:37",
-        "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
-        "status": "provisional"
-      }
-    ]
+    "history": []
   },
   {
     "league": "x",
     "cat": "F",
     "rider": "10009521643",
     "pos": 4,
-    "value": "+17:39",
-    "after": "x0101F",
-    "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
-    "checked": "2027-01-01",
+    "value": "+12:09",
+    "after": "x1223F",
+    "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
+    "checked": "2026-12-23",
     "status": "provisional",
-    "history": [
-      {
-        "after": "x1223F",
-        "pos": 4,
-        "value": "+12:09",
-        "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
-        "status": "provisional"
-      }
-    ]
+    "history": []
   },
   {
     "league": "x",
@@ -12082,17 +12031,5 @@
       }
     ],
     "sourcePos": 43
-  },
-  {
-    "league": "x",
-    "cat": "F",
-    "rider": "10059824126",
-    "pos": 5,
-    "value": "+19:49",
-    "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
-    "checked": "2027-01-01",
-    "status": "provisional",
-    "after": "x0101F",
-    "history": []
   }
 ]
