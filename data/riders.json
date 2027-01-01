@@ -1425,7 +1425,12 @@
     "status": "confirmed",
     "team": "BALOISE VERZEKERINGEN - HET POETSBUREAU LIONS",
     "birth": "2000-07-18",
-    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/e9c27316-e043-11f1-bd5d-0050569301fd/1794671771"
+    "birthUrl": "https://www.superprestigecyclocross.be/nl/files/e9c27316-e043-11f1-bd5d-0050569301fd/1794671771",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Jarno_Bellens_-_2026%E2%80%9327_UCI_Cyclo-cross_World_Cup%2C_Glasgow_%28Men%27s_race%2C_lap_4%29.jpg/960px-Jarno_Bellens_-_2026%E2%80%9327_UCI_Cyclo-cross_World_Cup%2C_Glasgow_%28Men%27s_race%2C_lap_4%29.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Jarno_Bellens_-_2026%E2%80%9327_UCI_Cyclo-cross_World_Cup,_Glasgow_(Men%27s_race,_lap_4).jpg",
+    "imageAuthor": "Cs-wolves",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "Mpatriklienert",
@@ -1828,7 +1833,12 @@
     "status": "confirmed",
     "team": "AS BIKE RACING / FRANCE LITERIE",
     "birth": "2007",
-    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/498/498.pdf?t=1795957577"
+    "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/498/498.pdf?t=1795957577",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Lison_Desprez_sur_le_podium_du_Cyclo_cross_de_la_Citadelle_espoirs_2026.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Lison_Desprez_sur_le_podium_du_Cyclo_cross_de_la_Citadelle_espoirs_2026.jpg",
+    "imageAuthor": "Hoebele",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "Famandinemuller",
