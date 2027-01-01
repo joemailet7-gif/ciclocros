@@ -1,5 +1,37 @@
 [
   {
+    "id": "baal01resultsM27",
+    "date": "2027-01-01",
+    "tag": "Resultats",
+    "title": "El GP Sven Nys obre el 2027 al Balenberg",
+    "body": "Mathieu van der Poel s’imposa en 1 h 00 min 09 s. Emiel Verstrynge acaba segon a 34 segons i Michael Vanthourenhout, tercer. La classificació parcial manté Vanthourenhout líder del Trofeu X²O. Els deu primers i els temps publicats són provisionals fins que estigui disponible l’acta.",
+    "race": "x0101M",
+    "people": [
+      "MvdP",
+      "Memielverstrynge",
+      "10007155651"
+    ],
+    "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "id": "baal01resultsF27",
+    "date": "2027-01-01",
+    "tag": "Resultats",
+    "title": "Lucinda Brand arriba a les cent victòries d’elit",
+    "body": "La campiona del món guanya a Baal en 51 min 03 s, seguida de Ceylin del Carmen Alvarado i Fem van Empel. Brand té el primer lloc del Trofeu X²O; el detall de resultats i general és parcial, pendent de les actes definitives.",
+    "race": "x0101F",
+    "people": [
+      "10006605680",
+      "10009857305",
+      "10059824126"
+    ],
+    "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
     "id": "diegem30preview26",
     "date": "2026-12-30",
     "tag": "Prèvia",

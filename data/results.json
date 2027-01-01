@@ -19809,5 +19809,205 @@
     "checked": "2026-12-31",
     "status": "confirmed",
     "gap": "DNF"
+  },
+  {
+    "race": "x0101M",
+    "rider": "MvdP",
+    "pos": 1,
+    "time": "1:00:09",
+    "gap": "-",
+    "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101M",
+    "rider": "Memielverstrynge",
+    "pos": 2,
+    "time": "1:00:43",
+    "gap": "+0:34",
+    "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101M",
+    "rider": "10007155651",
+    "pos": 3,
+    "time": "1:01:46",
+    "gap": "+1:37",
+    "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101M",
+    "rider": "10023574923",
+    "pos": 4,
+    "time": "1:01:52",
+    "gap": "+1:43",
+    "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101M",
+    "rider": "WvA",
+    "pos": 5,
+    "time": "1:02:04",
+    "gap": "+1:55",
+    "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101M",
+    "rider": "10008705833",
+    "pos": 6,
+    "time": "1:02:10",
+    "gap": "+2:01",
+    "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101M",
+    "rider": "Mvictorvandeputte",
+    "pos": 7,
+    "time": "1:02:30",
+    "gap": "+2:21",
+    "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101M",
+    "rider": "10064931679",
+    "pos": 8,
+    "time": "1:03:32",
+    "gap": "+3:23",
+    "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101M",
+    "rider": "10023356166",
+    "pos": 9,
+    "time": "1:03:54",
+    "gap": "+3:45",
+    "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101M",
+    "rider": "10065014333",
+    "pos": 10,
+    "time": "1:04:10",
+    "gap": "+4:01",
+    "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101F",
+    "rider": "10006605680",
+    "pos": 1,
+    "time": "51:03",
+    "gap": "-",
+    "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101F",
+    "rider": "10009857305",
+    "pos": 2,
+    "time": "52:38",
+    "gap": "+1:35",
+    "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101F",
+    "rider": "10059824126",
+    "pos": 3,
+    "time": "53:28",
+    "gap": "+2:25",
+    "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101F",
+    "rider": "10007654694",
+    "pos": 4,
+    "time": "53:56",
+    "gap": "+2:53",
+    "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101F",
+    "rider": "Fannemarieworst",
+    "pos": 5,
+    "time": "54:03",
+    "gap": "+3:00",
+    "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101F",
+    "rider": "10062380680",
+    "pos": 6,
+    "time": "54:55",
+    "gap": "+3:52",
+    "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101F",
+    "rider": "10065009885",
+    "pos": 7,
+    "time": "55:03",
+    "gap": "+4:00",
+    "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101F",
+    "rider": "Fgiorgiapellizotti",
+    "pos": 8,
+    "time": "55:32",
+    "gap": "+4:29",
+    "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101F",
+    "rider": "10066772861",
+    "pos": 9,
+    "time": "55:33",
+    "gap": "+4:30",
+    "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
+  },
+  {
+    "race": "x0101F",
+    "rider": "Flaraliehner",
+    "pos": 10,
+    "time": "55:49",
+    "gap": "+4:46",
+    "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+    "checked": "2027-01-01",
+    "status": "provisional"
   }
 ]

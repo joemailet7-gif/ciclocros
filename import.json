@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 19,
-  "changes": "31/12/2026 · Actes oficials d’elit i generals del Superprestige després de Diegem; inscripcions parcials del GP Sven Nys a Baal.",
+  "version": 20,
+  "changes": "01/01/2027 · Baal: deu primers d’elit masculina i femenina i generals parcials del Trofeu X²O, pendents de les actes oficials; dos retrats amb crèdits.",
   "calendar": [
     {
       "id": "cup1127",
@@ -3868,7 +3868,12 @@
       "status": "confirmed",
       "team": "BALOISE VERZEKERINGEN - HET POETSBUREAU LIONS",
       "birth": "2000-07-18",
-      "birthUrl": "https://www.superprestigecyclocross.be/nl/files/e9c27316-e043-11f1-bd5d-0050569301fd/1794671771"
+      "birthUrl": "https://www.superprestigecyclocross.be/nl/files/e9c27316-e043-11f1-bd5d-0050569301fd/1794671771",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Jarno_Bellens_-_2026%E2%80%9327_UCI_Cyclo-cross_World_Cup%2C_Glasgow_%28Men%27s_race%2C_lap_4%29.jpg/960px-Jarno_Bellens_-_2026%E2%80%9327_UCI_Cyclo-cross_World_Cup%2C_Glasgow_%28Men%27s_race%2C_lap_4%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jarno_Bellens_-_2026%E2%80%9327_UCI_Cyclo-cross_World_Cup,_Glasgow_(Men%27s_race,_lap_4).jpg",
+      "imageAuthor": "Cs-wolves",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "Mpatriklienert",
@@ -4271,7 +4276,12 @@
       "status": "confirmed",
       "team": "AS BIKE RACING / FRANCE LITERIE",
       "birth": "2007",
-      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/498/498.pdf?t=1795957577"
+      "birthUrl": "https://www.ucicyclocrossworldcup.com/storage/rankings/file_results/498/498.pdf?t=1795957577",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Lison_Desprez_sur_le_podium_du_Cyclo_cross_de_la_Citadelle_espoirs_2026.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lison_Desprez_sur_le_podium_du_Cyclo_cross_de_la_Citadelle_espoirs_2026.jpg",
+      "imageAuthor": "Hoebele",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "Famandinemuller",
@@ -27551,6 +27561,206 @@
       "checked": "2026-12-31",
       "status": "confirmed",
       "gap": "DNF"
+    },
+    {
+      "race": "x0101M",
+      "rider": "MvdP",
+      "pos": 1,
+      "time": "1:00:09",
+      "gap": "-",
+      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101M",
+      "rider": "Memielverstrynge",
+      "pos": 2,
+      "time": "1:00:43",
+      "gap": "+0:34",
+      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10007155651",
+      "pos": 3,
+      "time": "1:01:46",
+      "gap": "+1:37",
+      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10023574923",
+      "pos": 4,
+      "time": "1:01:52",
+      "gap": "+1:43",
+      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101M",
+      "rider": "WvA",
+      "pos": 5,
+      "time": "1:02:04",
+      "gap": "+1:55",
+      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10008705833",
+      "pos": 6,
+      "time": "1:02:10",
+      "gap": "+2:01",
+      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101M",
+      "rider": "Mvictorvandeputte",
+      "pos": 7,
+      "time": "1:02:30",
+      "gap": "+2:21",
+      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10064931679",
+      "pos": 8,
+      "time": "1:03:32",
+      "gap": "+3:23",
+      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10023356166",
+      "pos": 9,
+      "time": "1:03:54",
+      "gap": "+3:45",
+      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10065014333",
+      "pos": 10,
+      "time": "1:04:10",
+      "gap": "+4:01",
+      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10006605680",
+      "pos": 1,
+      "time": "51:03",
+      "gap": "-",
+      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10009857305",
+      "pos": 2,
+      "time": "52:38",
+      "gap": "+1:35",
+      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10059824126",
+      "pos": 3,
+      "time": "53:28",
+      "gap": "+2:25",
+      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10007654694",
+      "pos": 4,
+      "time": "53:56",
+      "gap": "+2:53",
+      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fannemarieworst",
+      "pos": 5,
+      "time": "54:03",
+      "gap": "+3:00",
+      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10062380680",
+      "pos": 6,
+      "time": "54:55",
+      "gap": "+3:52",
+      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10065009885",
+      "pos": 7,
+      "time": "55:03",
+      "gap": "+4:00",
+      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fgiorgiapellizotti",
+      "pos": 8,
+      "time": "55:32",
+      "gap": "+4:29",
+      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10066772861",
+      "pos": 9,
+      "time": "55:33",
+      "gap": "+4:30",
+      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Flaraliehner",
+      "pos": 10,
+      "time": "55:49",
+      "gap": "+4:46",
+      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
     }
   ],
   "standings": [
@@ -27560,10 +27770,10 @@
       "rider": "10006605680",
       "pos": 1,
       "value": "Líder",
-      "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
-      "checked": "2026-12-23",
+      "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
+      "checked": "2027-01-01",
       "status": "provisional",
-      "after": "x1223F",
+      "after": "x0101F",
       "history": [
         {
           "after": "x1115F",
@@ -27578,6 +27788,13 @@
           "value": "Líder",
           "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
           "status": "confirmed"
+        },
+        {
+          "after": "x1223F",
+          "pos": 1,
+          "value": "Líder",
+          "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
+          "status": "provisional"
         }
       ]
     },
@@ -27586,11 +27803,11 @@
       "cat": "F",
       "rider": "10010998972",
       "pos": 2,
-      "value": "+6:06",
-      "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
-      "checked": "2026-12-23",
+      "value": "+11:36",
+      "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
+      "checked": "2027-01-01",
       "status": "provisional",
-      "after": "x1223F",
+      "after": "x0101F",
       "history": [
         {
           "after": "x1115F",
@@ -27605,6 +27822,13 @@
           "value": "+0:41",
           "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
           "status": "confirmed"
+        },
+        {
+          "after": "x1223F",
+          "pos": 2,
+          "value": "+6:06",
+          "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
+          "status": "provisional"
         }
       ]
     },
@@ -27613,17 +27837,24 @@
       "cat": "F",
       "rider": "10007654694",
       "pos": 3,
-      "value": "+8:25",
-      "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
-      "checked": "2026-12-23",
+      "value": "+11:48",
+      "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
+      "checked": "2027-01-01",
       "status": "provisional",
-      "after": "x1223F",
+      "after": "x0101F",
       "history": [
         {
           "after": "x1122F",
           "pos": 3,
           "value": "+5:44",
           "url": "https://starsport.be/nl/news/x2o-badkamers-trofee-be-mine-cross-sara-casasola-soleert-naar-de-zege-in-beringen",
+          "status": "provisional"
+        },
+        {
+          "after": "x1223F",
+          "pos": 3,
+          "value": "+8:25",
+          "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
           "status": "provisional"
         }
       ]
@@ -27661,10 +27892,10 @@
       "rider": "10007155651",
       "pos": 1,
       "value": "Líder",
-      "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
-      "checked": "2026-12-23",
+      "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
+      "checked": "2027-01-01",
       "status": "provisional",
-      "after": "x1223M",
+      "after": "x0101M",
       "history": [
         {
           "after": "x1115M",
@@ -27679,6 +27910,13 @@
           "value": "+0:15",
           "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
           "status": "confirmed"
+        },
+        {
+          "after": "x1223M",
+          "pos": 1,
+          "value": "Líder",
+          "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
+          "status": "provisional"
         }
       ]
     },
@@ -27686,12 +27924,12 @@
       "league": "x",
       "cat": "M",
       "rider": "10016322757",
-      "pos": 2,
-      "value": "+0:26",
-      "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
-      "checked": "2026-12-23",
+      "pos": 3,
+      "value": "+3:54",
+      "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
+      "checked": "2027-01-01",
       "status": "provisional",
-      "after": "x1223M",
+      "after": "x0101M",
       "history": [
         {
           "after": "x1122M",
@@ -27699,6 +27937,13 @@
           "value": "+1:03",
           "url": "https://x2otrofee.be/twee-generaties-nys-in-hofstade-tim-merlier-maakt-comeback-in-loenhout/",
           "status": "confirmed"
+        },
+        {
+          "after": "x1223M",
+          "pos": 2,
+          "value": "+0:26",
+          "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
+          "status": "provisional"
         }
       ]
     },
@@ -27718,25 +27963,41 @@
       "league": "x",
       "cat": "M",
       "rider": "10023574923",
-      "pos": 5,
-      "value": "+3:37",
-      "after": "x1223M",
-      "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
-      "checked": "2026-12-23",
+      "pos": 2,
+      "value": "+3:42",
+      "after": "x0101M",
+      "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
+      "checked": "2027-01-01",
       "status": "provisional",
-      "history": []
+      "history": [
+        {
+          "after": "x1223M",
+          "pos": 5,
+          "value": "+3:37",
+          "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
+          "status": "provisional"
+        }
+      ]
     },
     {
       "league": "x",
       "cat": "F",
       "rider": "10009521643",
       "pos": 4,
-      "value": "+12:09",
-      "after": "x1223F",
-      "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
-      "checked": "2026-12-23",
+      "value": "+17:39",
+      "after": "x0101F",
+      "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
+      "checked": "2027-01-01",
       "status": "provisional",
-      "history": []
+      "history": [
+        {
+          "after": "x1223F",
+          "pos": 4,
+          "value": "+12:09",
+          "url": "https://www.veldritkrant.be/kalender/loenhout-azencross",
+          "status": "provisional"
+        }
+      ]
     },
     {
       "league": "x",
@@ -39586,9 +39847,53 @@
         }
       ],
       "sourcePos": 43
+    },
+    {
+      "league": "x",
+      "cat": "F",
+      "rider": "10059824126",
+      "pos": 5,
+      "value": "+19:49",
+      "url": "https://www.veldritkrant.be/kalender/baal-gp-sven-nys",
+      "checked": "2027-01-01",
+      "status": "provisional",
+      "after": "x0101F",
+      "history": []
     }
   ],
   "news": [
+    {
+      "id": "baal01resultsM27",
+      "date": "2027-01-01",
+      "tag": "Resultats",
+      "title": "El GP Sven Nys obre el 2027 al Balenberg",
+      "body": "Mathieu van der Poel s’imposa en 1 h 00 min 09 s. Emiel Verstrynge acaba segon a 34 segons i Michael Vanthourenhout, tercer. La classificació parcial manté Vanthourenhout líder del Trofeu X²O. Els deu primers i els temps publicats són provisionals fins que estigui disponible l’acta.",
+      "race": "x0101M",
+      "people": [
+        "MvdP",
+        "Memielverstrynge",
+        "10007155651"
+      ],
+      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
+    {
+      "id": "baal01resultsF27",
+      "date": "2027-01-01",
+      "tag": "Resultats",
+      "title": "Lucinda Brand arriba a les cent victòries d’elit",
+      "body": "La campiona del món guanya a Baal en 51 min 03 s, seguida de Ceylin del Carmen Alvarado i Fem van Empel. Brand té el primer lloc del Trofeu X²O; el detall de resultats i general és parcial, pendent de les actes definitives.",
+      "race": "x0101F",
+      "people": [
+        "10006605680",
+        "10009857305",
+        "10059824126"
+      ],
+      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
+      "checked": "2027-01-01",
+      "status": "provisional"
+    },
     {
       "id": "diegem30preview26",
       "date": "2026-12-30",
