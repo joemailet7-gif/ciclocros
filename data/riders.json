@@ -5305,5 +5305,59 @@
     "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
     "checked": "2026-12-31",
     "status": "confirmed"
+  },
+  {
+    "id": "10011147809",
+    "name": "Maxime Van Wynsberghe",
+    "nation": "BEL",
+    "cat": "M",
+    "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+    "checked": "2027-01-02",
+    "status": "confirmed"
+  },
+  {
+    "id": "10036165422",
+    "name": "Julian Huber",
+    "nation": "GER",
+    "cat": "M",
+    "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+    "checked": "2027-01-02",
+    "status": "confirmed"
+  },
+  {
+    "id": "10010946634",
+    "name": "Quentin Navarro",
+    "nation": "FRA",
+    "cat": "M",
+    "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+    "checked": "2027-01-02",
+    "status": "confirmed"
+  },
+  {
+    "id": "10011457603",
+    "name": "Andreas Thiel",
+    "nation": "GER",
+    "cat": "M",
+    "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+    "checked": "2027-01-02",
+    "status": "confirmed"
+  },
+  {
+    "id": "10156025995",
+    "name": "Iris Gray",
+    "nation": "GBR",
+    "cat": "F",
+    "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+    "checked": "2027-01-02",
+    "status": "confirmed"
+  },
+  {
+    "id": "10069899190",
+    "name": "Kenza Le Cavil",
+    "nation": "FRA",
+    "cat": "F",
+    "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+    "checked": "2027-01-02",
+    "status": "confirmed"
   }
 ]

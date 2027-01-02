@@ -1,35 +1,67 @@
 [
   {
+    "id": "gullegem02resultsF27",
+    "date": "2027-01-02",
+    "tag": "Resultats",
+    "title": "Gullegem tanca el Superprestige femení",
+    "body": "Puck Pieterse guanya la darrera màniga, amb Aniek Van Alphen i Kristýna Zemanová al podi. Els resultats disponibles són parcials i provisionals; la general anterior es conserva fins a la publicació de l’acta final.",
+    "race": "sp0102F",
+    "people": [
+      "10023433665",
+      "10015541303",
+      "10047782887"
+    ],
+    "url": "https://www.wielerflits.be/nieuws/puck-pieterse-grijpt-eerste-seizoenszege-in-gullegem-aniek-van-alphen-eindwinnares-superprestige/",
+    "checked": "2027-01-02",
+    "status": "provisional"
+  },
+  {
+    "id": "gullegem02resultsM27",
+    "date": "2027-01-02",
+    "tag": "Resultats",
+    "title": "Gullegem tanca el Superprestige masculí",
+    "body": "Joran Wyseure guanya la darrera màniga, amb Stefano Viezzi i Filippo Fontana al podi. Els resultats disponibles són parcials i provisionals; la general anterior es conserva fins a la publicació de l’acta final.",
+    "race": "sp0102M",
+    "people": [
+      "10064921777",
+      "Mstefanoviezzi",
+      "Mfilippofontana"
+    ],
+    "url": "https://www.wielerflits.be/nieuws/joran-wyseure-sluit-superprestige-in-stijl-af-met-zege-in-gullegem-twee-italianen-op-het-podium/",
+    "checked": "2027-01-02",
+    "status": "provisional"
+  },
+  {
     "id": "baal01resultsM27",
     "date": "2027-01-01",
     "tag": "Resultats",
     "title": "El GP Sven Nys obre el 2027 al Balenberg",
-    "body": "Mathieu van der Poel s’imposa en 1 h 00 min 09 s. Emiel Verstrynge acaba segon a 34 segons i Michael Vanthourenhout, tercer. Els deu primers i els temps publicats són provisionals fins que estigui disponible l’acta.",
+    "body": "Mathieu van der Poel s’imposa en 1 h 00 min 09 s. Emiel Verstrynge acaba segon a 34 segons i Michael Vanthourenhout, tercer. L’acta oficial registra 38 sortides, incloent-hi els abandonaments, sense comptar les no sortides.",
     "race": "x0101M",
     "people": [
       "MvdP",
       "Memielverstrynge",
       "10007155651"
     ],
-    "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
-    "checked": "2027-01-01",
-    "status": "provisional"
+    "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+    "checked": "2027-01-02",
+    "status": "confirmed"
   },
   {
     "id": "baal01resultsF27",
     "date": "2027-01-01",
     "tag": "Resultats",
-    "title": "Lucinda Brand arriba a les cent victòries d’elit",
-    "body": "La campiona del món guanya a Baal en 51 min 03 s, seguida de Ceylin del Carmen Alvarado i Fem van Empel. Classificació parcial, pendent de l’acta definitiva.",
+    "title": "Baal: resultat femení oficial",
+    "body": "La campiona del món guanya a Baal en 51 min 03 s, seguida de Ceylin del Carmen Alvarado i Fem van Empel. L’acta oficial registra 48 sortides, incloent-hi els abandonaments, sense comptar les no sortides.",
     "race": "x0101F",
     "people": [
       "10006605680",
       "10009857305",
       "10059824126"
     ],
-    "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
-    "checked": "2027-01-01",
-    "status": "provisional"
+    "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+    "checked": "2027-01-02",
+    "status": "confirmed"
   },
   {
     "id": "baal01generals27",
