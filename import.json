@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 20,
-  "changes": "01/01/2027 · Baal: deu primers d’elit masculina i femenina provisionals, notícia amb generals parcials i dos retrats amb crèdits; es conserva la classificació anterior fins a l’acta completa.",
+  "version": 21,
+  "changes": "02/01/2027 · Baal: 86 resultats de les actes oficials; Gullegem: 18 resultats provisionals i dues notícies. Generals pendents d’acta final.",
   "calendar": [
     {
       "id": "cup1127",
@@ -7747,6 +7747,60 @@
       "cat": "M",
       "url": "https://www.superprestigecyclocross.be/nl/files/c7a970df-0491-11f2-bd5d-0050569301fd/1798663456",
       "checked": "2026-12-31",
+      "status": "confirmed"
+    },
+    {
+      "id": "10011147809",
+      "name": "Maxime Van Wynsberghe",
+      "nation": "BEL",
+      "cat": "M",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "id": "10036165422",
+      "name": "Julian Huber",
+      "nation": "GER",
+      "cat": "M",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "id": "10010946634",
+      "name": "Quentin Navarro",
+      "nation": "FRA",
+      "cat": "M",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "id": "10011457603",
+      "name": "Andreas Thiel",
+      "nation": "GER",
+      "cat": "M",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "id": "10156025995",
+      "name": "Iris Gray",
+      "nation": "GBR",
+      "cat": "F",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "id": "10069899190",
+      "name": "Kenza Le Cavil",
+      "nation": "FRA",
+      "cat": "F",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
       "status": "confirmed"
     }
   ],
@@ -27568,9 +27622,9 @@
       "pos": 1,
       "time": "1:00:09",
       "gap": "-",
-      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101M",
@@ -27578,9 +27632,9 @@
       "pos": 2,
       "time": "1:00:43",
       "gap": "+0:34",
-      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101M",
@@ -27588,9 +27642,9 @@
       "pos": 3,
       "time": "1:01:46",
       "gap": "+1:37",
-      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101M",
@@ -27598,9 +27652,9 @@
       "pos": 4,
       "time": "1:01:52",
       "gap": "+1:43",
-      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101M",
@@ -27608,9 +27662,9 @@
       "pos": 5,
       "time": "1:02:04",
       "gap": "+1:55",
-      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101M",
@@ -27618,9 +27672,9 @@
       "pos": 6,
       "time": "1:02:10",
       "gap": "+2:01",
-      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101M",
@@ -27628,9 +27682,9 @@
       "pos": 7,
       "time": "1:02:30",
       "gap": "+2:21",
-      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101M",
@@ -27638,9 +27692,9 @@
       "pos": 8,
       "time": "1:03:32",
       "gap": "+3:23",
-      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101M",
@@ -27648,9 +27702,9 @@
       "pos": 9,
       "time": "1:03:54",
       "gap": "+3:45",
-      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101M",
@@ -27658,9 +27712,289 @@
       "pos": 10,
       "time": "1:04:10",
       "gap": "+4:01",
-      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "Mwoutjanssen",
+      "pos": 11,
+      "time": "1:04:47",
+      "gap": "+4:38",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "Mjarnobellens",
+      "pos": 12,
+      "time": "1:06:01",
+      "gap": "+5:52",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "Mtoonvandebosch",
+      "pos": 13,
+      "time": "1:06:17",
+      "gap": "+6:08",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "Mkaydebruyckere",
+      "pos": 14,
+      "time": "1:06:38",
+      "gap": "+6:29",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "Marnebaers",
+      "pos": 15,
+      "time": "1:07:06",
+      "gap": "+6:57",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "Marthursoontjens",
+      "pos": 16,
+      "time": "1:08:17",
+      "gap": "+8:08",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10059206154",
+      "pos": 17,
+      "time": "1:08:24",
+      "gap": "+8:15",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10006629326",
+      "pos": 18,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "Mtylerclark",
+      "pos": 19,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "Mmilandenys",
+      "pos": 20,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10065005542",
+      "pos": 21,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10059315480",
+      "pos": 22,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10011147809",
+      "pos": 23,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10036165422",
+      "pos": 24,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10009347346",
+      "pos": 25,
+      "time": "—",
+      "gap": "-4 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10086695146",
+      "pos": 26,
+      "time": "—",
+      "gap": "-4 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "Mthomasverheyen",
+      "pos": 27,
+      "time": "—",
+      "gap": "-4 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "Mmarkfagnan",
+      "pos": 28,
+      "time": "—",
+      "gap": "-4 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10065058890",
+      "pos": 29,
+      "time": "—",
+      "gap": "-4 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10011058889",
+      "pos": 30,
+      "time": "—",
+      "gap": "-5 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "Mthierrylaliberte",
+      "pos": 31,
+      "time": "—",
+      "gap": "-5 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10155206549",
+      "pos": 32,
+      "time": "—",
+      "gap": "-5 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10127163445",
+      "pos": 33,
+      "time": "—",
+      "gap": "-5 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10016322757",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "Mdavidhaverdings",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10010946634",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "10007945189",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101M",
+      "rider": "Mgiannivermeersch",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101F",
@@ -27668,9 +28002,9 @@
       "pos": 1,
       "time": "51:03",
       "gap": "-",
-      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101F",
@@ -27678,9 +28012,9 @@
       "pos": 2,
       "time": "52:38",
       "gap": "+1:35",
-      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101F",
@@ -27688,9 +28022,9 @@
       "pos": 3,
       "time": "53:28",
       "gap": "+2:25",
-      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101F",
@@ -27698,9 +28032,9 @@
       "pos": 4,
       "time": "53:56",
       "gap": "+2:53",
-      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101F",
@@ -27708,9 +28042,9 @@
       "pos": 5,
       "time": "54:03",
       "gap": "+3:00",
-      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101F",
@@ -27718,9 +28052,9 @@
       "pos": 6,
       "time": "54:55",
       "gap": "+3:52",
-      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101F",
@@ -27728,9 +28062,9 @@
       "pos": 7,
       "time": "55:03",
       "gap": "+4:00",
-      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101F",
@@ -27738,9 +28072,9 @@
       "pos": 8,
       "time": "55:32",
       "gap": "+4:29",
-      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101F",
@@ -27748,9 +28082,9 @@
       "pos": 9,
       "time": "55:33",
       "gap": "+4:30",
-      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "race": "x0101F",
@@ -27758,8 +28092,568 @@
       "pos": 10,
       "time": "55:49",
       "gap": "+4:46",
-      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
-      "checked": "2027-01-01",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fliserevol",
+      "pos": 11,
+      "time": "56:02",
+      "gap": "+4:59",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10008128984",
+      "pos": 12,
+      "time": "56:59",
+      "gap": "+5:56",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10014819964",
+      "pos": 13,
+      "time": "57:12",
+      "gap": "+6:09",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fjanadobbelaere",
+      "pos": 14,
+      "time": "57:22",
+      "gap": "+6:19",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fhopeinglis",
+      "pos": 15,
+      "time": "57:42",
+      "gap": "+6:39",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fbarborabukovska",
+      "pos": 16,
+      "time": "57:49",
+      "gap": "+6:46",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Femelinedetilleux",
+      "pos": 17,
+      "time": "58:36",
+      "gap": "+7:33",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fannakay",
+      "pos": 18,
+      "time": "59:27",
+      "gap": "+8:24",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Felliemitchinson",
+      "pos": 19,
+      "time": "59:59",
+      "gap": "+8:56",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Ffemkelenferink",
+      "pos": 20,
+      "time": "1:00:10",
+      "gap": "+9:07",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fnettecoppens",
+      "pos": 21,
+      "time": "1:00:45",
+      "gap": "+9:42",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Ffreyawhiteside",
+      "pos": 22,
+      "time": "1:00:59",
+      "gap": "+9:56",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Flaradefour",
+      "pos": 23,
+      "time": "1:01:31",
+      "gap": "+10:28",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Freginabruchner",
+      "pos": 24,
+      "time": "1:02:11",
+      "gap": "+11:08",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Flaylabarthels",
+      "pos": 25,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fadelehurteloup",
+      "pos": 26,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fjinsepeeters",
+      "pos": 27,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fcamilledevigne",
+      "pos": 28,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Ftheapersson",
+      "pos": 29,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fmillenielsen",
+      "pos": 30,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Ftessazwaenepoel",
+      "pos": 31,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fmeadowwillems",
+      "pos": 32,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10066657471",
+      "pos": 33,
+      "time": "—",
+      "gap": "-1 volta",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Flenaschartl",
+      "pos": 34,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Femilydecuyper",
+      "pos": 35,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fannaolesen",
+      "pos": 36,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fbarborasislova",
+      "pos": 37,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fclarawidell",
+      "pos": 38,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10143099636",
+      "pos": 39,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10011034237",
+      "pos": 40,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10156025995",
+      "pos": 41,
+      "time": "—",
+      "gap": "-2 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10115851427",
+      "pos": 42,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Faliciareynolds",
+      "pos": 43,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10109635848",
+      "pos": 44,
+      "time": "—",
+      "gap": "-3 voltes",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10009420704",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "Fidaullstrand",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10069899190",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "x0101F",
+      "rider": "10155604249",
+      "pos": 0,
+      "time": "DNF",
+      "gap": "-",
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
+    },
+    {
+      "race": "sp0102M",
+      "rider": "10064921777",
+      "pos": 1,
+      "time": "1:01:32",
+      "gap": "-",
+      "url": "https://www.wielerflits.be/nieuws/joran-wyseure-sluit-superprestige-in-stijl-af-met-zege-in-gullegem-twee-italianen-op-het-podium/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102M",
+      "rider": "Mstefanoviezzi",
+      "pos": 2,
+      "time": "1:01:45",
+      "gap": "+0:13",
+      "url": "https://www.wielerflits.be/nieuws/joran-wyseure-sluit-superprestige-in-stijl-af-met-zege-in-gullegem-twee-italianen-op-het-podium/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102M",
+      "rider": "Mfilippofontana",
+      "pos": 3,
+      "time": "1:02:09",
+      "gap": "+0:37",
+      "url": "https://www.wielerflits.be/nieuws/joran-wyseure-sluit-superprestige-in-stijl-af-met-zege-in-gullegem-twee-italianen-op-het-podium/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102M",
+      "rider": "10016519484",
+      "pos": 4,
+      "time": "1:02:29",
+      "gap": "+0:57",
+      "url": "https://www.wielerflits.be/nieuws/joran-wyseure-sluit-superprestige-in-stijl-af-met-zege-in-gullegem-twee-italianen-op-het-podium/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102M",
+      "rider": "10009004715",
+      "pos": 5,
+      "time": "1:02:38",
+      "gap": "+1:06",
+      "url": "https://www.wielerflits.be/nieuws/joran-wyseure-sluit-superprestige-in-stijl-af-met-zege-in-gullegem-twee-italianen-op-het-podium/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102M",
+      "rider": "Mlanderloockx",
+      "pos": 6,
+      "time": "1:02:42",
+      "gap": "+1:10",
+      "url": "https://www.wielerflits.be/nieuws/joran-wyseure-sluit-superprestige-in-stijl-af-met-zege-in-gullegem-twee-italianen-op-het-podium/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102M",
+      "rider": "10009746763",
+      "pos": 7,
+      "time": "1:02:50",
+      "gap": "+1:18",
+      "url": "https://www.wielerflits.be/nieuws/joran-wyseure-sluit-superprestige-in-stijl-af-met-zege-in-gullegem-twee-italianen-op-het-podium/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102M",
+      "rider": "Myordicorsus",
+      "pos": 8,
+      "time": "1:02:54",
+      "gap": "+1:22",
+      "url": "https://www.wielerflits.be/nieuws/joran-wyseure-sluit-superprestige-in-stijl-af-met-zege-in-gullegem-twee-italianen-op-het-podium/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102M",
+      "rider": "Mvictorvandeputte",
+      "pos": 9,
+      "time": "1:03:04",
+      "gap": "+1:32",
+      "url": "https://www.wielerflits.be/nieuws/joran-wyseure-sluit-superprestige-in-stijl-af-met-zege-in-gullegem-twee-italianen-op-het-podium/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102M",
+      "rider": "Mtimerlier",
+      "pos": 10,
+      "time": "1:03:08",
+      "gap": "+1:36",
+      "url": "https://www.wielerflits.be/nieuws/joran-wyseure-sluit-superprestige-in-stijl-af-met-zege-in-gullegem-twee-italianen-op-het-podium/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102F",
+      "rider": "10023433665",
+      "pos": 1,
+      "time": "54:00",
+      "gap": "-",
+      "url": "https://www.wielerflits.be/nieuws/puck-pieterse-grijpt-eerste-seizoenszege-in-gullegem-aniek-van-alphen-eindwinnares-superprestige/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102F",
+      "rider": "10015541303",
+      "pos": 2,
+      "time": "54:39",
+      "gap": "+0:39",
+      "url": "https://www.wielerflits.be/nieuws/puck-pieterse-grijpt-eerste-seizoenszege-in-gullegem-aniek-van-alphen-eindwinnares-superprestige/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102F",
+      "rider": "10047782887",
+      "pos": 3,
+      "time": "54:53",
+      "gap": "+0:53",
+      "url": "https://www.wielerflits.be/nieuws/puck-pieterse-grijpt-eerste-seizoenszege-in-gullegem-aniek-van-alphen-eindwinnares-superprestige/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102F",
+      "rider": "10007654694",
+      "pos": 4,
+      "time": "55:47",
+      "gap": "+1:47",
+      "url": "https://www.wielerflits.be/nieuws/puck-pieterse-grijpt-eerste-seizoenszege-in-gullegem-aniek-van-alphen-eindwinnares-superprestige/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102F",
+      "rider": "10010592885",
+      "pos": 5,
+      "time": "56:43",
+      "gap": "+2:43",
+      "url": "https://www.wielerflits.be/nieuws/puck-pieterse-grijpt-eerste-seizoenszege-in-gullegem-aniek-van-alphen-eindwinnares-superprestige/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102F",
+      "rider": "Frebekkaestermann",
+      "pos": 6,
+      "time": "57:11",
+      "gap": "+3:11",
+      "url": "https://www.wielerflits.be/nieuws/puck-pieterse-grijpt-eerste-seizoenszege-in-gullegem-aniek-van-alphen-eindwinnares-superprestige/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102F",
+      "rider": "10009876806",
+      "pos": 7,
+      "time": "57:15",
+      "gap": "+3:15",
+      "url": "https://www.wielerflits.be/nieuws/puck-pieterse-grijpt-eerste-seizoenszege-in-gullegem-aniek-van-alphen-eindwinnares-superprestige/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "race": "sp0102F",
+      "rider": "Felizabethgunsalus",
+      "pos": 8,
+      "time": "58:15",
+      "gap": "+4:15",
+      "url": "https://www.wielerflits.be/nieuws/puck-pieterse-grijpt-eerste-seizoenszege-in-gullegem-aniek-van-alphen-eindwinnares-superprestige/",
+      "checked": "2027-01-02",
       "status": "provisional"
     }
   ],
@@ -39800,36 +40694,68 @@
   ],
   "news": [
     {
+      "id": "gullegem02resultsF27",
+      "date": "2027-01-02",
+      "tag": "Resultats",
+      "title": "Gullegem tanca el Superprestige femení",
+      "body": "Puck Pieterse guanya la darrera màniga, amb Aniek Van Alphen i Kristýna Zemanová al podi. Els resultats disponibles són parcials i provisionals; la general anterior es conserva fins a la publicació de l’acta final.",
+      "race": "sp0102F",
+      "people": [
+        "10023433665",
+        "10015541303",
+        "10047782887"
+      ],
+      "url": "https://www.wielerflits.be/nieuws/puck-pieterse-grijpt-eerste-seizoenszege-in-gullegem-aniek-van-alphen-eindwinnares-superprestige/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
+      "id": "gullegem02resultsM27",
+      "date": "2027-01-02",
+      "tag": "Resultats",
+      "title": "Gullegem tanca el Superprestige masculí",
+      "body": "Joran Wyseure guanya la darrera màniga, amb Stefano Viezzi i Filippo Fontana al podi. Els resultats disponibles són parcials i provisionals; la general anterior es conserva fins a la publicació de l’acta final.",
+      "race": "sp0102M",
+      "people": [
+        "10064921777",
+        "Mstefanoviezzi",
+        "Mfilippofontana"
+      ],
+      "url": "https://www.wielerflits.be/nieuws/joran-wyseure-sluit-superprestige-in-stijl-af-met-zege-in-gullegem-twee-italianen-op-het-podium/",
+      "checked": "2027-01-02",
+      "status": "provisional"
+    },
+    {
       "id": "baal01resultsM27",
       "date": "2027-01-01",
       "tag": "Resultats",
       "title": "El GP Sven Nys obre el 2027 al Balenberg",
-      "body": "Mathieu van der Poel s’imposa en 1 h 00 min 09 s. Emiel Verstrynge acaba segon a 34 segons i Michael Vanthourenhout, tercer. Els deu primers i els temps publicats són provisionals fins que estigui disponible l’acta.",
+      "body": "Mathieu van der Poel s’imposa en 1 h 00 min 09 s. Emiel Verstrynge acaba segon a 34 segons i Michael Vanthourenhout, tercer. L’acta oficial registra 38 sortides, incloent-hi els abandonaments, sense comptar les no sortides.",
       "race": "x0101M",
       "people": [
         "MvdP",
         "Memielverstrynge",
         "10007155651"
       ],
-      "url": "https://www.eurosport.it/ciclocross/mathieu-van-der-poel-si-mangia-tutti-al-pranzo-di-capodanno-altro-show-del-campione-del-mondo-che-vince-la-28a-di-fila.-van-aert-si-ribalta-e-fa-5_sto23368866/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Men_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "id": "baal01resultsF27",
       "date": "2027-01-01",
       "tag": "Resultats",
-      "title": "Lucinda Brand arriba a les cent victòries d’elit",
-      "body": "La campiona del món guanya a Baal en 51 min 03 s, seguida de Ceylin del Carmen Alvarado i Fem van Empel. Classificació parcial, pendent de l’acta definitiva.",
+      "title": "Baal: resultat femení oficial",
+      "body": "La campiona del món guanya a Baal en 51 min 03 s, seguida de Ceylin del Carmen Alvarado i Fem van Empel. L’acta oficial registra 48 sortides, incloent-hi els abandonaments, sense comptar les no sortides.",
       "race": "x0101F",
       "people": [
         "10006605680",
         "10009857305",
         "10059824126"
       ],
-      "url": "https://www.eurosport.it/ciclocross/lucinda-brand-raggiunge-quota-100-vittorie-in-carriera-da-elite-sara-casasola-ancora-assente-primo-podio-per-van-empel_sto23368846/story.shtml",
-      "checked": "2027-01-01",
-      "status": "provisional"
+      "url": "https://cycling.vlaanderen/assets/uploads/pdfs/20270101_Baal_Women_Elite.pdf",
+      "checked": "2027-01-02",
+      "status": "confirmed"
     },
     {
       "id": "baal01generals27",
