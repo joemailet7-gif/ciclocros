@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked": "2026-12-28",
+  "checked": "2027-01-02",
   "races": {
     "cup1127F": [
       {
@@ -790,6 +790,54 @@
         "checked": "2026-12-30",
         "duration": "3 min 45 s",
         "note": "Resum en castellà; no és la cursa íntegra."
+      }
+    ],
+    "x0101M": [
+      {
+        "date": "2027-01-01",
+        "category": "M",
+        "event": "x0101",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/x%c2%b2o-badkamers-trophy-2027-6-baal-full-race/",
+        "title": "X²O Badkamers Trophy 2027 – 6 – Baal [FULL RACE]",
+        "checked": "2027-01-02"
+      }
+    ],
+    "x0101F": [
+      {
+        "date": "2027-01-01",
+        "category": "F",
+        "event": "x0101",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/x%c2%b2o-badkamers-trophy-2027-6-baal-full-race-ladies/",
+        "title": "X²O Badkamers Trophy 2027 – 6 – Baal [FULL RACE] (ladies)",
+        "checked": "2027-01-02"
+      }
+    ],
+    "sp1230M": [
+      {
+        "date": "2026-12-30",
+        "category": "M",
+        "event": "sp1230",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/superprestige-2027-7-diegem-full-race/",
+        "title": "Superprestige 2027 – 7 – Diegem [FULL RACE]",
+        "checked": "2027-01-02"
+      }
+    ],
+    "sp1230F": [
+      {
+        "date": "2026-12-30",
+        "category": "F",
+        "event": "sp1230",
+        "provider": "Tiz-Cycling",
+        "kind": "full",
+        "url": "https://tiz-cycling.tv/video/superprestige-2027-7-diegem-full-race-ladies/",
+        "title": "Superprestige 2027 – 7 – Diegem [FULL RACE] (ladies)",
+        "checked": "2027-01-02"
       }
     ]
   }
